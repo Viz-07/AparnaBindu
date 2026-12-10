@@ -10,11 +10,11 @@
 
 ### Paired comparison against `convnext_tiny`
 
-| Model | Δ macro-F1 (pts) [95% CI] | Δ accuracy (pts) | McNemar b / c | McNemar p | Verdict |
-| :--- | :---: | :---: | :---: | :---: | :--- |
-| aparnabindu | -0.48 [-1.88, +0.95] | -0.75 | 173 / 149 | 0.2 | no reliable difference |
-| efficientnet_b1 | -8.55 [-10.22, -6.86] | -6.81 | 373 / 155 | 9.34e-22 | worse than reference |
-| swin_tiny | -5.68 [-7.25, -4.09] | -4.16 | 286 / 153 | 2.18e-10 | worse than reference |
-| vit_small | -5.35 [-6.94, -3.84] | -4.53 | 302 / 157 | 1.22e-11 | worse than reference |
+| Model | Δ macro-F1 (pts) [95% CI] | Δ accuracy (pts) | McNemar b / c | McNemar p | Holm p | Verdict |
+| :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| aparnabindu | -0.48 [-1.88, +0.95] | -0.75 | 173 / 149 | 0.2 | 0.2 | no reliable difference |
+| efficientnet_b1 | -8.55 [-10.22, -6.86] | -6.81 | 373 / 155 | 9.34e-22 | 3.74e-21 | worse than reference |
+| swin_tiny | -5.68 [-7.25, -4.09] | -4.16 | 286 / 153 | 2.18e-10 | 4.37e-10 | worse than reference |
+| vit_small | -5.35 [-6.94, -3.84] | -4.53 | 302 / 157 | 1.22e-11 | 3.67e-11 | worse than reference |
 
-Note: with several models compared against one reference, apply a multiple-comparison correction (e.g. Holm) before claiming any single difference is significant.
+Note: McNemar p-values are Holm-Bonferroni adjusted over the 4 comparison(s) against `convnext_tiny` (family-wise error rate 0.05); the *Holm p* drives the verdict. A real difference needs both a Holm-significant McNemar test and a bootstrap Δ-CI that excludes 0 on the same side.

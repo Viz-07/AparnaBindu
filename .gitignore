@@ -30,6 +30,9 @@ dist/
 *.tmp
 *.bak
 
+# Manual duplicate-review material (moved duplicates for human verification)
+duplicate_review/
+
 # OS & editor files
 .DS_Store
 Thumbs.db

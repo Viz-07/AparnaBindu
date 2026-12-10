@@ -1,0 +1,5 @@
+model,reference,delta_macro_f1,ci_lo,ci_hi,delta_accuracy,mcnemar_b,mcnemar_c,mcnemar_p,holm_p,verdict
+aparnabindu,convnext_tiny,-0.4810,-1.8821,0.9478,-0.7502,173,149,0.199859,0.199859,no reliable difference
+efficientnet_b1,convnext_tiny,-8.5459,-10.2229,-6.8594,-6.8146,373,155,9.34418e-22,3.73767e-21,worse than reference
+swin_tiny,convnext_tiny,-5.6821,-7.2517,-4.0863,-4.1575,286,153,2.18318e-10,4.36636e-10,worse than reference
+vit_small,convnext_tiny,-5.3494,-6.9440,-3.8448,-4.5327,302,157,1.2247e-11,3.67409e-11,worse than reference

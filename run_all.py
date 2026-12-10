@@ -1,0 +1,87 @@
+"""
+One-command reproduction of the Kolam benchmark, in the canonical order.
+
+    duplicates  ->  audit  ->  benchmark  ->  diagnostics  ->  statistics
+
+Every number reported in the paper is produced by this chain from the raw image folders, so a
+reviewer can re-run it and get the same artifacts. The heavy step (kfold_benchmark.py) needs a
+GPU (Colab); the rest is CPU-only. Everything is written into --out_dir, and each stage records
+its inputs (see run_manifest.json written by kfold_benchmark.py).
+
+Run:
+    python run_all.py --data_dir kolam_folders --out_dir kolam_results_final
+    python run_all.py --data_dir kolam_folders --out_dir kolam_results_final --skip_benchmark
+        (re-run only the CPU analyses on an existing benchmark)
+"""
+import argparse
+import subprocess
+import sys
+from pathlib import Path
+
+DEFAULT_MODELS = ["aparnabindu", "convnext_tiny", "vit_small", "swin_tiny",
+                  "efficientnet_b1", "efficientnet_b4"]
+
+
+def run(cmd):
+    print("\n$ " + " ".join(str(c) for c in cmd), flush=True)
+    subprocess.run([str(c) for c in cmd], check=True)
+
+
+def complete_models(results_dir: Path, n_folds: int):
+    """Model folders that have all n_folds prediction dumps (used for the paired statistics)."""
+    names = []
+    for d in sorted(p for p in results_dir.iterdir() if p.is_dir()):
+        if len(list(d.glob("fold_*_data.npz"))) == n_folds:
+            names.append(d.name)
+    return names
+
+
+def main():
+    ap = argparse.ArgumentParser(description="Reproduce the full Kolam benchmark pipeline")
+    ap.add_argument("--data_dir", default="kolam_folders")
+    ap.add_argument("--out_dir", default="kolam_results_final")
+    ap.add_argument("--models", nargs="+", default=DEFAULT_MODELS)
+    ap.add_argument("--folds", type=int, default=5)
+    ap.add_argument("--reference", default="convnext_tiny")
+    ap.add_argument("--skip_benchmark", action="store_true",
+                    help="Skip the (GPU) training step; only re-run the CPU analyses")
+    ap.add_argument("--no_pretrained", action="store_true", help="Smoke test only (no weight download)")
+    args = ap.parse_args()
+
+    root = Path(__file__).resolve().parent
+    out = Path(args.out_dir)
+    out.mkdir(parents=True, exist_ok=True)
+    py = sys.executable
+
+    # 1. Detect near-duplicate / label-conflict clusters from the raw images.
+    run([py, root / "check_duplicates.py", "--data_dir", args.data_dir, "--out_dir", out])
+
+    # 2. Adjudicate class-spanning clusters (keeps conservative grouping elsewhere).
+    run([py, root / "duplicate_audit.py", "--data_dir", args.data_dir,
+         "--raw_groups_json", out / "duplicate_groups.json", "--out_dir", out])
+
+    # 3. Train + evaluate every architecture under identical conditions (GPU).
+    if not args.skip_benchmark:
+        bench = [py, root / "kfold_benchmark.py", "--data_dir", args.data_dir,
+                 "--output_dir", out, "--groups_json", out / "duplicate_groups.json",
+                 "--models", *args.models, "--folds", args.folds]
+        if args.no_pretrained:
+            bench.append("--no_pretrained")
+        run(bench)
+
+    # 4. Calibration / top-2 / supergroup diagnostics (CPU).
+    run([py, root / "diagnostics.py", "--results_dir", out, "--data_dir", args.data_dir])
+
+    # 5. Paired statistics with Holm correction (CPU).
+    done = complete_models(out, args.folds)
+    if not done:
+        sys.exit("[x] No model with a complete set of folds found; run without --skip_benchmark first.")
+    ref = args.reference if args.reference in done else done[0]
+    run([py, root / "compare_models.py", "--results_dir", out, "--reference", ref,
+         "--models", *done])
+
+    print(f"\n[✓] Pipeline complete. All artifacts in: {out.resolve()}")
+
+
+if __name__ == "__main__":
+    main()

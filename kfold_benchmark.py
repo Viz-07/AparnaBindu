@@ -22,6 +22,7 @@ import sys
 import time
 import json
 import random
+import hashlib
 import argparse
 from pathlib import Path
 from typing import Dict, List, Tuple
@@ -46,7 +47,7 @@ import timm
 from kolam_dataset import KolamAugmentationPolicy
 from kolam_hybrid_model import KolamConvNeXtViT
 from kolam_splits import (
-    dataset_fingerprint, load_groups, make_inner_split, make_outer_splits,
+    dataset_fingerprint, groups_fingerprint, load_groups, make_inner_split, make_outer_splits,
 )
 
 PROTOCOL_VERSION = "v2-nested"
@@ -675,6 +676,7 @@ def run_benchmark(
         "label_smoothing": label_smoothing, "patience": patience, "warmup_epochs": warmup_epochs,
         "min_delta": min_delta,
         "val_frac": val_frac, "seed": seed, "groups_json": groups_json, "pretrained": pretrained,
+        "groups_fingerprint": groups_fingerprint(groups_json),
         "img_size": img_size, "dataset_fingerprint": dataset_fingerprint(rel_paths),
     }
 
@@ -824,6 +826,9 @@ def run_benchmark(
     (out_path / "benchmark_table.md").write_text(md_table)
     print("\n" + md_table)
     generate_tsne_plot(tsne_data, dataset.classes, out_path)
+    write_run_manifest(out_path, config=config, dataset=dataset, targets=targets,
+                       groups_json=groups_json, groups=groups, outer_splits=outer_splits,
+                       models_to_test=models_to_test, all_results=all_results, n_cls=n_cls)
     print(f"\n[done] Results in: {out_path.resolve()}\n       Next: python compare_models.py --results_dir {out_path}")
     return all_results
 
@@ -843,6 +848,89 @@ def generate_markdown_table(results: Dict[str, dict]) -> str:
             f"{pm(s, 'macro_precision')} | {pm(s, 'macro_recall')} | {pm(s, 'weighted_f1')} | "
             f"{pm(s, 'weighted_precision')} | {pm(s, 'weighted_recall')} | {pm(s, 'macro_auc')} | {s['best_epoch_mean']} |")
     return "\n".join(lines)
+
+
+def _sha256_indices(arr) -> str:
+    """Short, stable hash of an index array (lets a reviewer re-derive the held-out folds)."""
+    return hashlib.sha256(np.asarray(arr, dtype=np.int64).tobytes()).hexdigest()[:16]
+
+
+def _library_versions() -> Dict[str, str]:
+    import platform
+    versions = {"python": platform.python_version()}
+    for mod in ("numpy", "torch", "torchvision", "timm", "sklearn", "matplotlib", "PIL"):
+        try:
+            m = __import__(mod)
+            versions[mod] = getattr(m, "__version__", "unknown")
+        except Exception:
+            versions[mod] = "not installed"
+    return versions
+
+
+def _git_commit() -> str:
+    try:
+        import subprocess
+        rev = subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=True, timeout=5)
+        commit = rev.stdout.strip() or "unknown"
+        dirty = subprocess.run(["git", "status", "--porcelain"], capture_output=True, text=True, timeout=5)
+        return commit + ("+dirty" if dirty.stdout.strip() else "")
+    except Exception:
+        return "unknown"
+
+
+def write_run_manifest(out_path: Path, *, config: Dict, dataset, targets: np.ndarray,
+                       groups_json, groups, outer_splits, models_to_test: List[str],
+                       all_results: Dict, n_cls: int) -> Path:
+    """Write run_manifest.json: the provenance record that makes the numbers checkable.
+
+    It pins everything a reviewer needs to reproduce the run - the exact dataset (file-list
+    fingerprint + per-class counts), the exact duplicate grouping (content SHA-256), the fold
+    definition (per-fold held-out index hashes) and the software/commit - so no result can be
+    silently attributed to a different dataset or grouping.
+    """
+    from collections import Counter
+    n_images = int(len(dataset))
+    if groups is not None:
+        counts = Counter(np.asarray(groups).tolist())
+        clusters = {g: c for g, c in counts.items() if c > 1}
+    else:
+        clusters = {}
+    manifest = {
+        "protocol": PROTOCOL_VERSION,
+        "generated_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "git_commit": _git_commit(),
+        "library_versions": _library_versions(),
+        "dataset": {
+            "dir": str(getattr(dataset, "data_root", "")),
+            "n_images": n_images,
+            "n_classes": int(n_cls),
+            "classes": list(dataset.classes),
+            "per_class_counts": dict(zip(dataset.classes, np.bincount(targets, minlength=n_cls).tolist())),
+            "fingerprint": config.get("dataset_fingerprint"),
+        },
+        "duplicate_grouping": {
+            "enabled": groups is not None,
+            "path": groups_json,
+            "sha256": config.get("groups_fingerprint"),
+            "n_clusters_ge2": len(clusters),
+            "n_images_in_clusters": int(sum(clusters.values())),
+        },
+        "split": {
+            "method": "StratifiedGroupKFold" if groups is not None else "StratifiedKFold",
+            "n_folds": len(outer_splits),
+            "seed": config.get("seed"),
+            "fold_test_index_sha256": {f"fold_{i + 1}": _sha256_indices(te)
+                                       for i, (_, te) in enumerate(outer_splits)},
+            "fold_test_sizes": [int(len(te)) for _, te in outer_splits],
+        },
+        "models_requested": list(models_to_test),
+        "models_with_results": sorted(all_results.keys()),
+        "config": config,
+    }
+    path = out_path / "run_manifest.json"
+    path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
+    print(f"[+] Wrote provenance manifest: {path}")
+    return path
 
 
 if __name__ == "__main__":

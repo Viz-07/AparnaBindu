@@ -15,10 +15,31 @@ not support calling one model better than the other.  Bootstrap treats images as
 if near-duplicates remain in the data the CIs are too narrow (run check_duplicates.py).
 """
 import argparse
+import csv
+import sys
 from pathlib import Path
 
 import numpy as np
 from scipy.stats import binomtest
+
+try:  # Windows consoles default to cp1252 and choke on Δ etc.
+    sys.stdout.reconfigure(encoding="utf-8")
+except Exception:
+    pass
+
+
+def holm_adjust(pvals):
+    """Holm-Bonferroni step-down adjusted p-values (monotone, capped at 1)."""
+    m = len(pvals)
+    if m == 0:
+        return np.array([])
+    order = np.argsort(pvals)
+    adj = np.empty(m, dtype=float)
+    running = 0.0
+    for rank, i in enumerate(order):
+        running = max(running, min(1.0, (m - rank) * pvals[i]))
+        adj[i] = running
+    return adj
 
 
 def macro_f1(y, p, k):
@@ -100,8 +121,9 @@ def main():
                      f"{m['fold_f1'].mean():.2f} ± {m['fold_f1'].std(ddof=1) if len(m['fold_f1']) > 1 else 0:.2f} |")
 
     lines += ["", f"### Paired comparison against `{ref}`", "",
-              "| Model | Δ macro-F1 (pts) [95% CI] | Δ accuracy (pts) | McNemar b / c | McNemar p | Verdict |",
-              "| :--- | :---: | :---: | :---: | :---: | :--- |"]
+              "| Model | Δ macro-F1 (pts) [95% CI] | Δ accuracy (pts) | McNemar b / c | McNemar p | Holm p | Verdict |",
+              "| :--- | :---: | :---: | :---: | :---: | :---: | :--- |"]
+    comps = []
     for n in names:
         if n == ref:
             continue
@@ -110,20 +132,38 @@ def main():
         b = int((stats[ref]["correct"] & ~stats[n]["correct"]).sum())   # ref right, model wrong
         c = int((~stats[ref]["correct"] & stats[n]["correct"]).sum())   # ref wrong, model right
         p = binomtest(min(b, c), b + c, 0.5).pvalue if (b + c) > 0 else 1.0
-        if lo > 0 and p < 0.05:
+        comps.append({"n": n, "df1": stats[n]["f1"] - stats[ref]["f1"], "lo": float(lo), "hi": float(hi),
+                      "dacc": stats[n]["acc"] - stats[ref]["acc"], "b": b, "c": c, "p": float(p)})
+
+    # Holm-Bonferroni step-down correction over the family of comparisons against the reference.
+    holm = holm_adjust([c["p"] for c in comps])
+    for c, adj in zip(comps, holm):
+        adj = float(adj)
+        if c["lo"] > 0 and adj < 0.05:
             verdict = "better than reference"
-        elif hi < 0 and p < 0.05:
+        elif c["hi"] < 0 and adj < 0.05:
             verdict = "worse than reference"
         else:
             verdict = "no reliable difference"
-        lines.append(f"| {n} | {stats[n]['f1'] - stats[ref]['f1']:+.2f} [{lo:+.2f}, {hi:+.2f}] | "
-                     f"{stats[n]['acc'] - stats[ref]['acc']:+.2f} | {b} / {c} | {p:.3g} | {verdict} |")
-    lines += ["", "Note: with several models compared against one reference, apply a multiple-comparison "
-              "correction (e.g. Holm) before claiming any single difference is significant."]
+        c["holm"], c["verdict"] = adj, verdict
+        lines.append(f"| {c['n']} | {c['df1']:+.2f} [{c['lo']:+.2f}, {c['hi']:+.2f}] | {c['dacc']:+.2f} | "
+                     f"{c['b']} / {c['c']} | {c['p']:.3g} | {adj:.3g} | {verdict} |")
+    lines += ["", f"Note: McNemar p-values are Holm-Bonferroni adjusted over the {len(comps)} "
+              f"comparison(s) against `{ref}` (family-wise error rate 0.05); the *Holm p* drives the "
+              "verdict. A real difference needs both a Holm-significant McNemar test and a bootstrap "
+              "Δ-CI that excludes 0 on the same side."]
+
+    with open(root / "model_comparison.csv", "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["model", "reference", "delta_macro_f1", "ci_lo", "ci_hi", "delta_accuracy",
+                    "mcnemar_b", "mcnemar_c", "mcnemar_p", "holm_p", "verdict"])
+        for c in comps:
+            w.writerow([c["n"], ref, f"{c['df1']:.4f}", f"{c['lo']:.4f}", f"{c['hi']:.4f}",
+                        f"{c['dacc']:.4f}", c["b"], c["c"], f"{c['p']:.6g}", f"{c['holm']:.6g}", c["verdict"]])
 
     report = "\n".join(lines)
     print(report)
-    (root / "model_comparison.md").write_text(report)
+    (root / "model_comparison.md").write_text(report, encoding="utf-8")
     print(f"\n[+] Saved {root / 'model_comparison.md'}")
 
 

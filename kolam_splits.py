@@ -24,6 +24,18 @@ def dataset_fingerprint(rel_paths: List[str]) -> str:
     return h.hexdigest()[:12]
 
 
+def groups_fingerprint(groups_json: Optional[str]) -> Optional[str]:
+    """SHA-256 of the groups file *contents* (not its path).
+
+    The checkpoint must depend on the actual duplicate grouping, not on where the file
+    happens to live: two runs that point at different files with the same name, or at the
+    same file after it was regenerated, are NOT comparable and must not silently resume.
+    """
+    if not groups_json:
+        return None
+    return hashlib.sha256(Path(groups_json).read_bytes()).hexdigest()
+
+
 def load_groups(groups_json: Optional[str], rel_paths: List[str]) -> Optional[np.ndarray]:
     """Map every image to a duplicate-group id (written by check_duplicates.py)."""
     if not groups_json:
