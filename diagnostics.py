@@ -16,7 +16,7 @@ model, the metrics that matter once macro-AUC is saturated:
     * per-class recall with a 95% bootstrap confidence interval,
     * a reliability diagram (diagnostics_reliability.png).
 
-Run:  python diagnostics.py --results_dir kolam_results_v2 --data_dir kolam_folders
+Run:  python diagnostics.py --results_dir kolam_results_final --data_dir kolam_folders
 """
 import argparse
 import json
@@ -103,7 +103,7 @@ def supergroup_of(idx, group_by_index):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--results_dir", default="kolam_results_v2")
+    ap.add_argument("--results_dir", default="kolam_results_final")
     ap.add_argument("--data_dir", default="kolam_folders")
     ap.add_argument("--n_boot", type=int, default=2000)
     ap.add_argument("--min_folds", type=int, default=0, help="Skip models with fewer folds than this")

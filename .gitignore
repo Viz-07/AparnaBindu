@@ -33,6 +33,9 @@ dist/
 # Manual duplicate-review material (moved duplicates for human verification)
 duplicate_review/
 
+# Archived / superseded material staged for removal
+_archive/
+
 # OS & editor files
 .DS_Store
 Thumbs.db
