@@ -82,9 +82,9 @@ the same image never carries two labels.
 ## Resolution applied (duplicates removed)
 
 The 7 label-conflict clusters were resolved by keeping **one** copy and moving the 9 redundant
-copies out of the dataset into [`../duplicate_review/`](../duplicate_review/README.md) (side-by-side
-contact sheets + `manifest.csv` for manual verification). The dataset is now **3190 images** and
-`duplicate_groups.json` was regenerated on it:
+copies out of the dataset into a review folder (side-by-side contact sheets + `manifest.csv` for
+manual verification; now archived under `_archive/duplicate_review/`). The dataset is now
+**3190 images** and `duplicate_groups.json` was regenerated on it:
 
 | | After audit (3199 imgs) | After removal (3190 imgs) |
 | :--- | :---: | :---: |
