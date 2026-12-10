@@ -473,6 +473,12 @@ def create_kolam_dataloaders(
 # EXAMPLE USAGE AND VISUALIZATION
 # ============================================================================
 if __name__ == "__main__":
+    import sys
+    try:  # Windows consoles default to cp1252 and cannot print ✓ / ⚠
+        sys.stdout.reconfigure(encoding="utf-8")
+    except Exception:
+        pass
+
     from torchvision.utils import make_grid, save_image
 
     train_loader, val_loader, test_loader, class_weights = create_kolam_dataloaders(

@@ -37,7 +37,7 @@ def groups_fingerprint(groups_json: Optional[str]) -> Optional[str]:
 
 
 def load_groups(groups_json: Optional[str], rel_paths: List[str]) -> Optional[np.ndarray]:
-    """Map every image to a duplicate-group id (written by check_duplicates.py)."""
+    """Map every image to a duplicate-group id (written by kolam_pipeline.duplicates.check_duplicates)."""
     if not groups_json:
         return None
     mapping = json.loads(Path(groups_json).read_text())

@@ -8,10 +8,10 @@ become meaningless.  This script:
      also against horizontally flipped thumbnails),
   2. reports clusters that span several classes (label conflicts) or several of your
      original train/val/test folders (leakage in the current split),
-  3. writes duplicate_groups.json, which kfold_benchmark.py can use via --groups_json to keep
+  3. writes duplicate_groups.json, which kfold_benchmark can use via --groups_json to keep
      every cluster inside a single fold.
 
-Run:   python check_duplicates.py --data_dir /content/drive/MyDrive/kolam_processed
+Run:   python -m kolam_pipeline.duplicates.check_duplicates --data_dir kolam_folders --out_dir <dir>
 Then LOOK at duplicate_clusters.csv - the threshold is a heuristic, and thin-line drawings on
 blank backgrounds can look alike at 32x32.  Raise --min_sim if distinct kolams are grouped.
 """

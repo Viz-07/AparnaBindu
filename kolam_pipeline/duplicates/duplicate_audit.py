@@ -1,7 +1,7 @@
 """
 Duplicate-group audit and regeneration (numpy + Pillow only; no GPU).
 
-check_duplicates.py clusters near-identical images by *single-linkage* at --min_sim.  A low
+check_duplicates clusters near-identical images by *single-linkage* at --min_sim.  A low
 threshold plus single linkage lets thin line-drawings on blank backgrounds chain together
 (A~B~C~D) even though A and D are completely different motifs.  A high threshold, on the other
 hand, loses genuine re-uploads that carry a watermark, an extra crop or a re-compression
@@ -16,9 +16,8 @@ Surviving cross-class clusters are the real *label conflicts* and are written to
 duplicate_label_conflicts.csv for human adjudication.
 
 Run:
-  python duplicate_audit.py --data_dir kolam_folders \
-      --raw_groups_json kolam_results_v2/duplicate_groups.json \
-      --out_dir kolam_results_v2
+  python -m kolam_pipeline.duplicates.duplicate_audit --data_dir kolam_folders \
+      --raw_groups_json <dir>/duplicate_groups.json --out_dir <dir>
 """
 import argparse
 import csv
@@ -27,7 +26,7 @@ from pathlib import Path
 
 import numpy as np
 
-from check_duplicates import collect, thumb, normalise  # reuse the exact same thumbnail metric
+from kolam_pipeline.duplicates.check_duplicates import collect, thumb, normalise  # same thumbnail metric
 
 
 def cluster_members(n, sim_pairs, threshold):
@@ -54,7 +53,7 @@ def cluster_members(n, sim_pairs, threshold):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data_dir", required=True)
-    ap.add_argument("--raw_groups_json", required=True, help="duplicate_groups.json from check_duplicates.py")
+    ap.add_argument("--raw_groups_json", required=True, help="duplicate_groups.json from kolam_pipeline.duplicates.check_duplicates")
     ap.add_argument("--out_dir", default=".")
     ap.add_argument("--strict_sim", type=float, default=0.995,
                     help="Re-cluster threshold applied only to class-spanning clusters")
@@ -108,7 +107,7 @@ def main():
     out_groups = Path(args.out_dir) / "duplicate_groups.json"
     raw_path = Path(args.raw_groups_json)
     if raw_path.resolve() == out_groups.resolve():
-        # In-place audit: keep the raw check_duplicates.py output for reproducibility.
+        # In-place audit: keep the raw check_duplicates output for reproducibility.
         (Path(args.out_dir) / "duplicate_groups.pre_audit.json").write_text(raw_path.read_text())
     out_groups.write_text(json.dumps(mapping))
 

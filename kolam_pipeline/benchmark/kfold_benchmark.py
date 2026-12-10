@@ -10,12 +10,12 @@ Protocol (identical for every architecture):
                  It drives early stopping (patience) and best-checkpoint selection (macro-F1).
   * Same optimiser, schedule, warm-up, label smoothing, class weights, drop-out / drop-path,
     batch size, seed and splits for every model.  Only the architecture differs.
-  * Optional duplicate-aware splitting (--groups_json from check_duplicates.py) so that
+  * Optional duplicate-aware splitting (--groups_json from the duplicate check) so that
     near-identical scraped images never straddle train / test.
   * Per-fold checkpointing: re-running the same command resumes after a Colab disconnect.
 
 Saved per fold: confusion matrix, penultimate features, true labels, predictions, class
-probabilities and the held-out indices (so compare_models.py can run paired statistics).
+probabilities and the held-out indices (so compare_models can run paired statistics).
 """
 
 import sys
@@ -44,11 +44,16 @@ import seaborn as sns
 from PIL import Image
 import timm
 
-from kolam_dataset import KolamAugmentationPolicy
-from kolam_hybrid_model import KolamConvNeXtViT
-from kolam_splits import (
+from kolam_pipeline.data.kolam_dataset import KolamAugmentationPolicy
+from kolam_pipeline.data.kolam_splits import (
     dataset_fingerprint, groups_fingerprint, load_groups, make_inner_split, make_outer_splits,
 )
+from kolam_pipeline.models.kolam_hybrid_model import KolamConvNeXtViT
+
+try:  # Windows consoles default to cp1252 and cannot print ± / ✓
+    sys.stdout.reconfigure(encoding="utf-8")
+except Exception:
+    pass
 
 PROTOCOL_VERSION = "v2-nested"
 
@@ -628,7 +633,7 @@ def generate_tsne_plot(tsne_data: dict, class_names: list, out_path: Path):
 # -------------------------------------------------------------
 def run_benchmark(
     data_dir: str,
-    output_dir: str = "benchmark_results_v2",
+    output_dir: str = "kolam_results_final",
     models_to_test: List[str] = None,
     num_folds: int = 5,
     epochs: int = 30,
@@ -829,7 +834,8 @@ def run_benchmark(
     write_run_manifest(out_path, config=config, dataset=dataset, targets=targets,
                        groups_json=groups_json, groups=groups, outer_splits=outer_splits,
                        models_to_test=models_to_test, all_results=all_results, n_cls=n_cls)
-    print(f"\n[done] Results in: {out_path.resolve()}\n       Next: python compare_models.py --results_dir {out_path}")
+    print(f"\n[done] Results in: {out_path.resolve()}\n"
+          f"       Next: python -m kolam_pipeline.benchmark.compare_models --results_dir {out_path}")
     return all_results
 
 
@@ -936,7 +942,7 @@ def write_run_manifest(out_path: Path, *, config: Dict, dataset, targets: np.nda
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description="Nested k-fold benchmark for Kolam classification")
     ap.add_argument("--data_dir", type=str, default="kolam_processed")
-    ap.add_argument("--output_dir", type=str, default="benchmark_results_v2")
+    ap.add_argument("--output_dir", type=str, default="kolam_results_final")
     ap.add_argument("--models", nargs="+", default=["aparnabindu", "convnext_tiny", "vit_small", "swin_tiny", "efficientnet_b1", "efficientnet_b4"])
     ap.add_argument("--folds", type=int, default=5)
     ap.add_argument("--epochs", type=int, default=30, help="Maximum epochs (early stopping usually ends sooner)")
@@ -950,7 +956,7 @@ if __name__ == "__main__":
     ap.add_argument("--label_smoothing", type=float, default=0.1)
     ap.add_argument("--val_frac", type=float, default=0.15, help="Inner-val fraction of each outer-training set")
     ap.add_argument("--seed", type=int, default=42)
-    ap.add_argument("--groups_json", type=str, default=None, help="Output of check_duplicates.py (duplicate-aware splits)")
+    ap.add_argument("--groups_json", type=str, default=None, help="Output of kolam_pipeline.duplicates.check_duplicates (duplicate-aware splits)")
     ap.add_argument("--workers", type=int, default=2)
     ap.add_argument("--save_weights", action="store_true")
     ap.add_argument("--no_pretrained", action="store_true", help="Smoke tests only (no weight download)")

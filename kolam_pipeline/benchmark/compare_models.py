@@ -1,7 +1,7 @@
 """
 Paired statistical comparison of the benchmarked models (numpy / scipy only, no GPU).
 
-Reads fold_k_data.npz from every model folder in --results_dir (written by kfold_benchmark.py),
+Reads fold_k_data.npz from every model folder in --results_dir (written by kfold_benchmark),
 pools the held-out predictions of all folds (every image is predicted exactly once, by a model
 that never trained on it), and reports for each model:
 
@@ -12,7 +12,8 @@ that never trained on it), and reports for each model:
 
 Interpretation guide: if the CI of a difference contains 0 (or McNemar p > 0.05), the data do
 not support calling one model better than the other.  Bootstrap treats images as independent;
-if near-duplicates remain in the data the CIs are too narrow (run check_duplicates.py).
+if near-duplicates remain in the data the CIs are too narrow (run
+kolam_pipeline.duplicates.check_duplicates).
 """
 import argparse
 import csv
@@ -67,7 +68,7 @@ def load_model(model_dir: Path):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--results_dir", default="benchmark_results_v2")
+    ap.add_argument("--results_dir", default="kolam_results_final")
     ap.add_argument("--reference", default="convnext_tiny", help="Model every other model is compared against")
     ap.add_argument("--models", nargs="+", default=None, help="Only compare these model folders (skip unfinished ones)")
     ap.add_argument("--n_boot", type=int, default=2000)
@@ -83,7 +84,8 @@ def main():
         if m is not None:
             models[d.name] = m
     if not models:
-        raise SystemExit("No fold_*_data.npz with predictions found. Re-run kfold_benchmark.py (v2).")
+        raise SystemExit("No fold_*_data.npz with predictions found. "
+                         "Re-run kolam_pipeline.benchmark.kfold_benchmark first.")
 
     names = list(models)
     ref_idx = models[names[0]]["idx"]

@@ -1,7 +1,7 @@
 """
 Post-hoc diagnostics for the Kolam benchmark (numpy / scipy / scikit-learn; no GPU).
 
-Consumes the per-fold prediction dumps written by kfold_benchmark.py
+Consumes the per-fold prediction dumps written by the benchmark (kfold_benchmark)
 (<results_dir>/<model>/fold_*_data.npz -> labels, preds, probs, test_idx) and reports, for every
 model, the metrics that matter once macro-AUC is saturated:
 
@@ -16,7 +16,7 @@ model, the metrics that matter once macro-AUC is saturated:
     * per-class recall with a 95% bootstrap confidence interval,
     * a reliability diagram (diagnostics_reliability.png).
 
-Run:  python diagnostics.py --results_dir kolam_results_final --data_dir kolam_folders
+Run:  python -m kolam_pipeline.benchmark.diagnostics --results_dir kolam_results_final --data_dir kolam_folders
 """
 import argparse
 import json
@@ -125,7 +125,8 @@ def main():
         if m is not None:
             models[d.name] = m
     if not models:
-        raise SystemExit("No fold_*_data.npz with predictions found. Run kfold_benchmark.py first.")
+        raise SystemExit("No fold_*_data.npz with predictions found. "
+                         "Run kolam_pipeline.benchmark.kfold_benchmark first.")
 
     max_folds = max(m["n_folds"] for m in models.values())
     complete = [n for n, m in models.items() if m["n_folds"] == max_folds]

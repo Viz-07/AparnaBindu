@@ -4,13 +4,13 @@ One-command reproduction of the Kolam benchmark, in the canonical order.
     duplicates  ->  audit  ->  benchmark  ->  diagnostics  ->  statistics
 
 Every number reported in the paper is produced by this chain from the raw image folders, so a
-reviewer can re-run it and get the same artifacts. The heavy step (kfold_benchmark.py) needs a
-GPU (Colab); the rest is CPU-only. Everything is written into --out_dir, and each stage records
-its inputs (see run_manifest.json written by kfold_benchmark.py).
+reviewer can re-run it and get the same artifacts. The heavy step (the nested k-fold benchmark)
+needs a GPU (Colab); the rest is CPU-only. Everything is written into --out_dir, and each stage
+records its inputs (see run_manifest.json written by the benchmark).
 
-Run:
-    python run_all.py --data_dir kolam_folders --out_dir kolam_results_final
-    python run_all.py --data_dir kolam_folders --out_dir kolam_results_final --skip_benchmark
+Run from the repository root:
+    python -m kolam_pipeline.run_all --data_dir kolam_folders --out_dir kolam_results_final
+    python -m kolam_pipeline.run_all --data_dir kolam_folders --out_dir kolam_results_final --skip_benchmark
         (re-run only the CPU analyses on an existing benchmark)
 """
 import argparse
@@ -18,13 +18,23 @@ import subprocess
 import sys
 from pathlib import Path
 
+try:  # Windows consoles default to cp1252 and cannot print the ✓ below
+    sys.stdout.reconfigure(encoding="utf-8")
+except Exception:
+    pass
+
 DEFAULT_MODELS = ["aparnabindu", "convnext_tiny", "vit_small", "swin_tiny",
                   "efficientnet_b1", "efficientnet_b4"]
 
+# Repository root = the folder that contains the kolam_pipeline/ package.
+REPO_ROOT = Path(__file__).resolve().parents[1]
 
-def run(cmd):
-    print("\n$ " + " ".join(str(c) for c in cmd), flush=True)
-    subprocess.run([str(c) for c in cmd], check=True)
+
+def run(module: str, *args):
+    """Run one pipeline module as a subprocess (cwd = repo root so -m and relative paths work)."""
+    cmd = [sys.executable, "-m", module, *[str(a) for a in args]]
+    print("\n$ " + " ".join(cmd), flush=True)
+    subprocess.run(cmd, check=True, cwd=REPO_ROOT)
 
 
 def complete_models(results_dir: Path, n_folds: int):
@@ -48,39 +58,37 @@ def main():
     ap.add_argument("--no_pretrained", action="store_true", help="Smoke test only (no weight download)")
     args = ap.parse_args()
 
-    root = Path(__file__).resolve().parent
-    out = Path(args.out_dir)
+    out = Path(args.out_dir).resolve()
     out.mkdir(parents=True, exist_ok=True)
-    py = sys.executable
 
     # 1. Detect near-duplicate / label-conflict clusters from the raw images.
-    run([py, root / "check_duplicates.py", "--data_dir", args.data_dir, "--out_dir", out])
+    run("kolam_pipeline.duplicates.check_duplicates", "--data_dir", args.data_dir, "--out_dir", out)
 
     # 2. Adjudicate class-spanning clusters (keeps conservative grouping elsewhere).
-    run([py, root / "duplicate_audit.py", "--data_dir", args.data_dir,
-         "--raw_groups_json", out / "duplicate_groups.json", "--out_dir", out])
+    run("kolam_pipeline.duplicates.duplicate_audit", "--data_dir", args.data_dir,
+        "--raw_groups_json", out / "duplicate_groups.json", "--out_dir", out)
 
     # 3. Train + evaluate every architecture under identical conditions (GPU).
     if not args.skip_benchmark:
-        bench = [py, root / "kfold_benchmark.py", "--data_dir", args.data_dir,
+        bench = ["kolam_pipeline.benchmark.kfold_benchmark", "--data_dir", args.data_dir,
                  "--output_dir", out, "--groups_json", out / "duplicate_groups.json",
                  "--models", *args.models, "--folds", args.folds]
         if args.no_pretrained:
             bench.append("--no_pretrained")
-        run(bench)
+        run(*bench)
 
     # 4. Calibration / top-2 / supergroup diagnostics (CPU).
-    run([py, root / "diagnostics.py", "--results_dir", out, "--data_dir", args.data_dir])
+    run("kolam_pipeline.benchmark.diagnostics", "--results_dir", out, "--data_dir", args.data_dir)
 
     # 5. Paired statistics with Holm correction (CPU).
     done = complete_models(out, args.folds)
     if not done:
         sys.exit("[x] No model with a complete set of folds found; run without --skip_benchmark first.")
     ref = args.reference if args.reference in done else done[0]
-    run([py, root / "compare_models.py", "--results_dir", out, "--reference", ref,
-         "--models", *done])
+    run("kolam_pipeline.benchmark.compare_models", "--results_dir", out,
+        "--reference", ref, "--models", *done)
 
-    print(f"\n[✓] Pipeline complete. All artifacts in: {out.resolve()}")
+    print(f"\n[✓] Pipeline complete. All artifacts in: {out}")
 
 
 if __name__ == "__main__":

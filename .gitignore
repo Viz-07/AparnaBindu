@@ -30,10 +30,7 @@ dist/
 *.tmp
 *.bak
 
-# Manual duplicate-review material (moved duplicates for human verification)
-duplicate_review/
-
-# Archived / superseded material staged for removal
+# Archived / superseded material staged for removal (not part of the repo)
 _archive/
 
 # OS & editor files
