@@ -73,7 +73,8 @@ def main():
 
     # Raw clusters: reconstruct from the mapping itself (the CSV cluster column is re-sorted by
     # size and does NOT equal the ids stored in duplicate_groups.json).
-    mapping = {k: int(v) for k, v in json.loads(Path(args.raw_groups_json).read_text()).items()}
+    mapping = {k: int(v) for k, v in
+               json.loads(Path(args.raw_groups_json).read_text(encoding="utf-8")).items()}
     raw_by_gid = {}
     for p, g in mapping.items():
         raw_by_gid.setdefault(g, []).append(p)
@@ -108,8 +109,9 @@ def main():
     raw_path = Path(args.raw_groups_json)
     if raw_path.resolve() == out_groups.resolve():
         # In-place audit: keep the raw check_duplicates output for reproducibility.
-        (Path(args.out_dir) / "duplicate_groups.pre_audit.json").write_text(raw_path.read_text())
-    out_groups.write_text(json.dumps(mapping))
+        (Path(args.out_dir) / "duplicate_groups.pre_audit.json").write_text(
+            raw_path.read_text(encoding="utf-8"), encoding="utf-8")
+    out_groups.write_text(json.dumps(mapping), encoding="utf-8")
 
     # Recompute the final grouping to report surviving cross-class clusters
     final = {}

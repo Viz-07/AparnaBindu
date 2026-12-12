@@ -23,8 +23,9 @@ try:  # Windows consoles default to cp1252 and cannot print the ✓ below
 except Exception:
     pass
 
-DEFAULT_MODELS = ["aparnabindu", "convnext_tiny", "vit_small", "swin_tiny",
-                  "efficientnet_b1", "efficientnet_b4"]
+from kolam_pipeline.models.custom_models import PAPER_ROSTER
+
+DEFAULT_MODELS = list(PAPER_ROSTER)
 
 # Repository root = the folder that contains the kolam_pipeline/ package.
 REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -78,6 +79,8 @@ def main():
         run(*bench)
 
     # 4. Calibration / top-2 / supergroup diagnostics (CPU).
+    if not any(out.glob("*/fold_*_data.npz")):
+        sys.exit(f"[x] No benchmark predictions in {out}; run once without --skip_benchmark first.")
     run("kolam_pipeline.benchmark.diagnostics", "--results_dir", out, "--data_dir", args.data_dir)
 
     # 5. Paired statistics with Holm correction (CPU).

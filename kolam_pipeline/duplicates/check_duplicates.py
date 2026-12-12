@@ -114,7 +114,7 @@ def main():
     mapping = {items[i][0]: gid[find(i)] for i in range(n)}
     out_dir = Path(args.out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
-    (out_dir / "duplicate_groups.json").write_text(json.dumps(mapping))
+    (out_dir / "duplicate_groups.json").write_text(json.dumps(mapping), encoding="utf-8")
 
     n_in_clusters = sum(len(c) for c in clusters)
     cross_class = [c for c in clusters if len({items[i][1] for i in c}) > 1]

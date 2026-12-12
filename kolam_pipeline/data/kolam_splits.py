@@ -40,7 +40,7 @@ def load_groups(groups_json: Optional[str], rel_paths: List[str]) -> Optional[np
     """Map every image to a duplicate-group id (written by kolam_pipeline.duplicates.check_duplicates)."""
     if not groups_json:
         return None
-    mapping = json.loads(Path(groups_json).read_text())
+    mapping = json.loads(Path(groups_json).read_text(encoding="utf-8"))
     groups, next_id, missing = [], 10_000_000, 0
     for p in rel_paths:
         if p in mapping:

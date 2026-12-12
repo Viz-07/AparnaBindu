@@ -49,6 +49,7 @@ from kolam_pipeline.data.kolam_splits import (
     dataset_fingerprint, groups_fingerprint, load_groups, make_inner_split, make_outer_splits,
 )
 from kolam_pipeline.models.kolam_hybrid_model import KolamConvNeXtViT
+from kolam_pipeline.models.custom_models import build_custom_model, PAPER_ROSTER
 
 try:  # Windows consoles default to cp1252 and cannot print ± / ✓
     sys.stdout.reconfigure(encoding="utf-8")
@@ -192,16 +193,54 @@ class FoldDataset(Dataset):
 # -------------------------------------------------------------
 # Helpers
 # -------------------------------------------------------------
+# Explicit per-model input resolution (the 224 resolution control must stay exactly 224).
+_INPUT_SIZES = {
+    # baselines
+    "convnext_tiny": 380, "convnext_nano": 380, "convnext_atto": 380, "convnext_tiny_224": 224,
+    "vit_small": 384, "swin_tiny": 224,
+    "efficientnet_b0": 224, "efficientnet_b1": 240, "efficientnet_b4": 380,
+    # hybrids
+    "aparnabindu": 380, "aparnabindu_nano": 380, "aparnabindu_atto": 380, "aparnabindu_vitinit": 380,
+    # prior-work re-creations
+    "festivalnet_style": 224, "kolamnetv2_style": 380,
+    # exotic designs
+    "sym_convnext": 380, "msstat_convnext": 380, "gabor_convnext": 380,
+    "taxo_convnext": 380, "dca_convnext": 380, "kolamnext_full": 380,
+}
+
+# timm model names for the plain baselines.
+_TIMM_ALIASES = {
+    "convnext_tiny": "convnext_tiny", "convnext_nano": "convnext_nano", "convnext_atto": "convnext_atto",
+    "convnext_tiny_224": "convnext_tiny",
+    "vit_small": "vit_small_patch16_384", "swin_tiny": "swin_tiny_patch4_window7_224",
+    "efficientnet_b0": "efficientnet_b0", "efficientnet_b1": "efficientnet_b1",
+    "efficientnet_b4": "efficientnet_b4",
+}
+
+# hybrid variants differ only by their backbone width.
+_HYBRID_BACKBONES = {
+    "aparnabindu": "convnext_tiny", "aparnabindu_nano": "convnext_nano", "aparnabindu_atto": "convnext_atto",
+}
+
+
 def get_model_input_size(model_name: str) -> int:
+    """Per-model input resolution (kept explicit so the 224 resolution control is exact)."""
     name = model_name.lower()
+    if name in _INPUT_SIZES:
+        return _INPUT_SIZES[name]
+    # tolerant fallbacks for ad-hoc names
     if "swin" in name:
         return 224
-    elif "vit" in name:
-        return 384
-    elif "b1" in name:
-        return 240
-    elif "b4" in name or "aparnabindu" in name or "convnext" in name:
+    if "convnext" in name:
         return 380
+    if "vit" in name:
+        return 384
+    if "b4" in name:
+        return 380
+    if "b1" in name:
+        return 240
+    if "b0" in name:
+        return 224
     return 380
 
 
@@ -251,23 +290,36 @@ def _timm(name: str, num_classes: int, pretrained: bool) -> nn.Module:
 
 def build_model(model_name: str, num_classes: int, pretrained: bool = True) -> nn.Module:
     name = model_name.lower()
-    if "aparnabindu" in name or "hybrid" in name:
+    # 1. custom / re-created architectures (see models/custom_models.py)
+    custom = build_custom_model(name, num_classes, pretrained, HEAD_DROP, DROP_PATH)
+    if custom is not None:
+        return custom
+    # 2. plain timm baselines
+    if name in _TIMM_ALIASES:
+        return _timm(_TIMM_ALIASES[name], num_classes, pretrained)
+    # 3. legacy / tolerant matching
+    if name in _HYBRID_BACKBONES:
+        return KolamConvNeXtViT(
+            num_classes=num_classes, backbone_name=_HYBRID_BACKBONES[name],
+            head_dropout=HEAD_DROP, drop_path_rate=DROP_PATH, pretrained=pretrained,
+        )
+    if "hybrid" in name or "aparnabindu" in name:
         return KolamConvNeXtViT(
             num_classes=num_classes, backbone_name="convnext_tiny",
             head_dropout=HEAD_DROP, drop_path_rate=DROP_PATH, pretrained=pretrained,
         )
-    elif "convnext" in name:
+    if "convnext" in name:
         return _timm("convnext_tiny", num_classes, pretrained)
-    elif "vit" in name:
+    if "vit" in name:
         try:
             return _timm("vit_small_patch16_384", num_classes, pretrained)
         except Exception:
             return _timm("vit_small_patch16_224", num_classes, pretrained)
-    elif "swin" in name:
+    if "swin" in name:
         return _timm("swin_tiny_patch4_window7_224", num_classes, pretrained)
-    elif "efficientnet_b1" in name or "efficient_b1" in name:
+    if "efficientnet_b1" in name or "efficient_b1" in name:
         return _timm("efficientnet_b1", num_classes, pretrained)
-    elif "efficientnet_b4" in name or "efficient_b4" in name:
+    if "efficientnet_b4" in name or "efficient_b4" in name:
         return _timm("efficientnet_b4", num_classes, pretrained)
     raise ValueError(f"Unknown model architecture: {model_name}")
 
@@ -654,7 +706,7 @@ def run_benchmark(
     img_size: int = 380,
 ):
     if models_to_test is None:
-        models_to_test = ["aparnabindu", "convnext_tiny", "vit_small", "swin_tiny", "efficientnet_b1", "efficientnet_b4"]
+        models_to_test = list(PAPER_ROSTER)
 
     seed_everything(seed)
     out_path = Path(output_dir)
@@ -688,7 +740,7 @@ def run_benchmark(
     checkpoint_file = out_path / "benchmark_checkpoint.json"
     saved_state = {}
     if checkpoint_file.exists():
-        saved_state = json.loads(checkpoint_file.read_text())
+        saved_state = json.loads(checkpoint_file.read_text(encoding="utf-8"))
         if saved_state.get("protocol") != PROTOCOL_VERSION:
             legacy = out_path / "benchmark_checkpoint_legacy.json"
             checkpoint_file.rename(legacy)
@@ -702,7 +754,7 @@ def run_benchmark(
     saved_state["config"] = config
 
     def _dump():
-        checkpoint_file.write_text(json.dumps(saved_state, indent=2))
+        checkpoint_file.write_text(json.dumps(saved_state, indent=2), encoding="utf-8")
 
     all_results = saved_state.get("all_results", {})
     tsne_data = {}
@@ -794,7 +846,8 @@ def run_benchmark(
             if device.type == "cuda":
                 torch.cuda.empty_cache()
 
-        summary = {"params_m": round(params_m, 2), "latency_ms": round(latency_ms, 2), "fps": round(fps, 1)}
+        summary = {"params_m": round(params_m, 2), "img_size": model_img_size,
+                   "latency_ms": round(latency_ms, 2), "fps": round(fps, 1)}
         for k in fold_metrics[0].keys():
             vals = [fm[k] for fm in fold_metrics]
             summary[f"{k}_mean"] = round(float(np.mean(vals)), 2)
@@ -821,14 +874,14 @@ def run_benchmark(
         prec = tp / np.maximum(avg_cm.sum(axis=0), 1)
         rec = tp / np.maximum(avg_cm.sum(axis=1), 1)
         f1 = 2 * prec * rec / np.maximum(prec + rec, 1e-12)
-        with open(out_path / "per_class" / f"{model_name}.csv", "w") as f:
+        with open(out_path / "per_class" / f"{model_name}.csv", "w", encoding="utf-8") as f:
             f.write("class,support,precision,recall,f1\n")
             for i, c in enumerate(dataset.classes):
                 f.write(f"{c},{int(avg_cm[i].sum())},{prec[i]:.4f},{rec[i]:.4f},{f1[i]:.4f}\n")
 
-    (out_path / "benchmark_summary.json").write_text(json.dumps(all_results, indent=2))
+    (out_path / "benchmark_summary.json").write_text(json.dumps(all_results, indent=2), encoding="utf-8")
     md_table = generate_markdown_table(all_results)
-    (out_path / "benchmark_table.md").write_text(md_table)
+    (out_path / "benchmark_table.md").write_text(md_table, encoding="utf-8")
     print("\n" + md_table)
     generate_tsne_plot(tsne_data, dataset.classes, out_path)
     write_run_manifest(out_path, config=config, dataset=dataset, targets=targets,
@@ -843,14 +896,14 @@ def generate_markdown_table(results: Dict[str, dict]) -> str:
     lines = [
         "### Nested 5-Fold Cross-Validation (held-out folds, mean ± std over folds)",
         "",
-        "| Architecture | Params (M) | Latency (ms) | Accuracy (%) | Macro F1 | Macro P | Macro R | Weighted F1 | Weighted P | Weighted R | Macro AUC | Best epoch |",
-        "| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |",
+        "| Architecture | Res | Params (M) | Latency (ms) | Accuracy (%) | Macro F1 | Macro P | Macro R | Weighted F1 | Weighted P | Weighted R | Macro AUC | Best epoch |",
+        "| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |",
     ]
     def pm(s, k):
         return f"{s[k + '_mean']} ± {s[k + '_std']}"
     for name, s in results.items():
         lines.append(
-            f"| **{name}** | {s['params_m']} | {s['latency_ms']} | {pm(s, 'accuracy')} | {pm(s, 'macro_f1')} | "
+            f"| **{name}** | {s.get('img_size', '')} | {s['params_m']} | {s['latency_ms']} | {pm(s, 'accuracy')} | {pm(s, 'macro_f1')} | "
             f"{pm(s, 'macro_precision')} | {pm(s, 'macro_recall')} | {pm(s, 'weighted_f1')} | "
             f"{pm(s, 'weighted_precision')} | {pm(s, 'weighted_recall')} | {pm(s, 'macro_auc')} | {s['best_epoch_mean']} |")
     return "\n".join(lines)
@@ -943,7 +996,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(description="Nested k-fold benchmark for Kolam classification")
     ap.add_argument("--data_dir", type=str, default="kolam_processed")
     ap.add_argument("--output_dir", type=str, default="kolam_results_final")
-    ap.add_argument("--models", nargs="+", default=["aparnabindu", "convnext_tiny", "vit_small", "swin_tiny", "efficientnet_b1", "efficientnet_b4"])
+    ap.add_argument("--models", nargs="+", default=list(PAPER_ROSTER))
     ap.add_argument("--folds", type=int, default=5)
     ap.add_argument("--epochs", type=int, default=30, help="Maximum epochs (early stopping usually ends sooner)")
     ap.add_argument("--patience", type=int, default=6, help="Epochs without inner-val improvement before stopping")
