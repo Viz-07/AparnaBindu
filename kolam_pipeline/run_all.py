@@ -31,6 +31,15 @@ DEFAULT_MODELS = list(PAPER_ROSTER)
 REPO_ROOT = Path(__file__).resolve().parents[1]
 
 
+def cuda_available() -> bool:
+    """True if this interpreter can actually run torch on a GPU."""
+    try:
+        import torch
+        return torch.cuda.is_available()
+    except Exception:
+        return False
+
+
 def run(module: str, *args):
     """Run one pipeline module as a subprocess (cwd = repo root so -m and relative paths work)."""
     cmd = [sys.executable, "-m", module, *[str(a) for a in args]]
@@ -57,6 +66,8 @@ def main():
     ap.add_argument("--skip_benchmark", action="store_true",
                     help="Skip the (GPU) training step; only re-run the CPU analyses")
     ap.add_argument("--no_pretrained", action="store_true", help="Smoke test only (no weight download)")
+    ap.add_argument("--require_cuda", action="store_true",
+                    help="Fail fast instead of training on CPU (use whenever --skip_benchmark is off)")
     args = ap.parse_args()
 
     out = Path(args.out_dir).resolve()
@@ -71,11 +82,18 @@ def main():
 
     # 3. Train + evaluate every architecture under identical conditions (GPU).
     if not args.skip_benchmark:
+        if args.require_cuda and not cuda_available():
+            sys.exit("[x] --require_cuda was given but no CUDA device is available to this Python.\n"
+                     "    In Colab: Runtime > Change runtime type > Hardware accelerator > GPU.\n"
+                     "    Check `torch.cuda.is_available()` and `torch.version.cuda` (a CPU-only torch build\n"
+                     "    reports cuda=None even on a GPU machine).")
         bench = ["kolam_pipeline.benchmark.kfold_benchmark", "--data_dir", args.data_dir,
                  "--output_dir", out, "--groups_json", out / "duplicate_groups.json",
                  "--models", *args.models, "--folds", args.folds]
         if args.no_pretrained:
             bench.append("--no_pretrained")
+        if args.require_cuda:
+            bench.append("--require_cuda")
         run(*bench)
 
     # 4. Calibration / top-2 / supergroup diagnostics (CPU).

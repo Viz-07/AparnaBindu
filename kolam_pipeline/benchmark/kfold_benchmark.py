@@ -714,7 +714,15 @@ def run_benchmark(
     for sub in ("learning_curves", "roc_auc", "confusion_matrix", "per_class"):
         (out_path / sub).mkdir(parents=True, exist_ok=True)
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    print(f"[*] Device: {device} | protocol: {PROTOCOL_VERSION}")
+    if device.type == "cuda":
+        props = torch.cuda.get_device_properties(0)
+        print(f"[*] Device: cuda ({torch.cuda.get_device_name(0)}, "
+              f"{props.total_memory / 2**30:.1f} GB) | torch {torch.__version__} | "
+              f"protocol: {PROTOCOL_VERSION}")
+    else:
+        print(f"[*] Device: cpu | torch {torch.__version__} | protocol: {PROTOCOL_VERSION}")
+        print("[!] No CUDA device: every epoch is ~30-70x slower than on a GPU. "
+              "A full 21-model x 5-fold run is not practical here.")
 
     dataset = KolamFullDataset(data_dir, img_size=img_size, preload=True)
     n_cls = len(dataset.classes)
@@ -959,6 +967,11 @@ def write_run_manifest(out_path: Path, *, config: Dict, dataset, targets: np.nda
         "generated_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         "git_commit": _git_commit(),
         "library_versions": _library_versions(),
+        "hardware": {
+            "device": "cuda" if torch.cuda.is_available() else "cpu",
+            "gpu": torch.cuda.get_device_name(0) if torch.cuda.is_available() else None,
+            "torch_cuda": torch.version.cuda if torch.cuda.is_available() else None,
+        },
         "dataset": {
             "dir": str(getattr(dataset, "data_root", "")),
             "n_images": n_images,
@@ -1013,7 +1026,14 @@ if __name__ == "__main__":
     ap.add_argument("--workers", type=int, default=2)
     ap.add_argument("--save_weights", action="store_true")
     ap.add_argument("--no_pretrained", action="store_true", help="Smoke tests only (no weight download)")
+    ap.add_argument("--require_cuda", action="store_true",
+                    help="Refuse to start without a GPU (a 21-model x 5-fold run takes days on CPU)")
     args = ap.parse_args()
+
+    if args.require_cuda and not torch.cuda.is_available():
+        sys.exit("[x] --require_cuda was given but no CUDA device is available.\n"
+                 "    In Colab: Runtime > Change runtime type > Hardware accelerator > GPU, then re-run.\n"
+                 "    (Installed torch may also be a CPU-only build: check torch.version.cuda.)")
 
     run_benchmark(
         data_dir=args.data_dir, output_dir=args.output_dir, models_to_test=args.models,
