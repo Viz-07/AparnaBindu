@@ -1,0 +1,7 @@
+model,reference,delta_macro_f1,ci_lo,ci_hi,delta_accuracy,mcnemar_b,mcnemar_c,mcnemar_p,holm_p,verdict
+convnext_nano,msstat_convnext,-1.1061,-2.2943,0.0592,-0.5253,142,125,0.327496,0.982488,no reliable difference
+convnext_tiny,msstat_convnext,-2.0043,-3.2766,-0.7900,-1.7305,180,124,0.00156529,0.00939176,worse than reference
+dca_convnext,msstat_convnext,-0.5892,-1.7115,0.5730,-0.2163,135,128,0.711476,1,no reliable difference
+gabor_convnext,msstat_convnext,-0.6646,-1.8656,0.5108,-0.3708,145,133,0.509496,1,no reliable difference
+sym_convnext,msstat_convnext,-0.7155,-1.9899,0.5509,-0.7108,158,135,0.198621,0.794483,no reliable difference
+taxo_convnext,msstat_convnext,-1.2267,-2.4788,0.0353,-0.8035,169,143,0.156856,0.78428,no reliable difference

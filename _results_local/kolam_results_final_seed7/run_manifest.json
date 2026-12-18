@@ -1,0 +1,109 @@
+{
+  "protocol": "v2-nested",
+  "generated_utc": "2026-12-17T10:40:17Z",
+  "git_commit": "unknown",
+  "library_versions": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "timm": "1.0.31",
+    "sklearn": "1.6.1",
+    "matplotlib": "3.10.0",
+    "PIL": "13.0.0"
+  },
+  "hardware": {
+    "device": "cuda",
+    "gpu": "Tesla T4",
+    "torch_cuda": "13.0"
+  },
+  "dataset": {
+    "dir": "/content/kolam_folders",
+    "n_images": 3236,
+    "n_classes": 12,
+    "classes": [
+      "butterfly",
+      "cow",
+      "creeper",
+      "elephant",
+      "fish",
+      "flower",
+      "footprint",
+      "geometric",
+      "kambi",
+      "loops",
+      "om",
+      "peacock"
+    ],
+    "per_class_counts": {
+      "butterfly": 104,
+      "cow": 288,
+      "creeper": 347,
+      "elephant": 252,
+      "fish": 146,
+      "flower": 512,
+      "footprint": 287,
+      "geometric": 290,
+      "kambi": 145,
+      "loops": 449,
+      "om": 105,
+      "peacock": 311
+    },
+    "fingerprint": "f1bf61ca11e5"
+  },
+  "duplicate_grouping": {
+    "enabled": true,
+    "path": "/content/drive/MyDrive/kolam_results_final/duplicate_groups.json",
+    "sha256": "5252161b53e3b50392bfc6d72ce392f80bbb7151c0a2c40a637740d4674ed438",
+    "n_clusters_ge2": 117,
+    "n_images_in_clusters": 244
+  },
+  "split": {
+    "method": "StratifiedGroupKFold",
+    "n_folds": 5,
+    "seed": 7,
+    "fold_test_index_sha256": {
+      "fold_1": "7254377fb4bf0a2f",
+      "fold_2": "6853cf14b0bbda89",
+      "fold_3": "5bb5e1392951f58b",
+      "fold_4": "d34d445024c62528",
+      "fold_5": "7b6ffa5b8222dad5"
+    },
+    "fold_test_sizes": [
+      647,
+      641,
+      652,
+      646,
+      650
+    ]
+  },
+  "models_requested": [
+    "msstat_convnext",
+    "dca_convnext",
+    "convnext_tiny"
+  ],
+  "models_with_results": [
+    "convnext_tiny",
+    "dca_convnext",
+    "msstat_convnext"
+  ],
+  "config": {
+    "num_folds": 5,
+    "epochs": 30,
+    "batch_size": 32,
+    "lr": 5e-05,
+    "head_lr_mult": 5.0,
+    "weight_decay": 0.05,
+    "label_smoothing": 0.1,
+    "patience": 6,
+    "warmup_epochs": 1,
+    "min_delta": 0.5,
+    "val_frac": 0.15,
+    "seed": 7,
+    "groups_json": "/content/drive/MyDrive/kolam_results_final/duplicate_groups.json",
+    "pretrained": true,
+    "groups_fingerprint": "5252161b53e3b50392bfc6d72ce392f80bbb7151c0a2c40a637740d4674ed438",
+    "img_size": 380,
+    "dataset_fingerprint": "f1bf61ca11e5"
+  }
+}

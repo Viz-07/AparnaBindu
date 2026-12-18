@@ -1,0 +1,17 @@
+model,true_group,pred_group,count
+convnext_tiny,animal,animal,1035
+convnext_tiny,animal,floral,29
+convnext_tiny,animal,geometric,24
+convnext_tiny,animal,symbol,13
+convnext_tiny,floral,animal,47
+convnext_tiny,floral,floral,693
+convnext_tiny,floral,geometric,100
+convnext_tiny,floral,symbol,19
+convnext_tiny,geometric,animal,18
+convnext_tiny,geometric,floral,51
+convnext_tiny,geometric,geometric,802
+convnext_tiny,geometric,symbol,13
+convnext_tiny,symbol,animal,11
+convnext_tiny,symbol,floral,30
+convnext_tiny,symbol,geometric,22
+convnext_tiny,symbol,symbol,329

@@ -1,0 +1,9 @@
+model,image,true,pred,confidence,cluster
+msstat_convnext,flower/kolam_0354.jpg,flower,kambi,0.984498918056488,1528
+msstat_convnext,loops/kolam_04334.jpg,loops,butterfly,0.9763298034667969,2597
+msstat_convnext,loops/kolam_0399.jpg,loops,kambi,0.9753722548484802,2591
+msstat_convnext,geometric/kolam_0160 (4).jpg,geometric,kambi,0.9675297737121582,2010
+msstat_convnext,flower/kolam_0259.jpg,flower,butterfly,0.9647814631462097,1470
+msstat_convnext,butterfly/butterfly_symmetry_black_white_outline.jpg,butterfly,loops,0.9635661244392395,67
+msstat_convnext,flower/kolam_0370.jpg,flower,kambi,0.9611535668373108,1538
+msstat_convnext,geometric/kolam_0214.jpg,geometric,butterfly,0.9604501128196716,2034

@@ -1,0 +1,118 @@
+cluster,size,classes,splits,files
+0,6,elephant|fish|flower|peacock,,elephant/elephant_lamp_black_white.jpg ; elephant/elephantrangoli_0030.jpg ; fish/fish_coloured_fin.jpg ; fish/fish_geometric_kolam_0029.jpg ; flower/kolam_0305.jpg ; peacock/peacock_black_white_deepa.jpg
+1,3,butterfly|cow,,butterfly/butterfly_symmetry_white_background_black.jpg ; cow/cow_white_yellow_cow_kalash_pongal.jpg ; cow/cowrangoli_0066.jpg
+2,3,cow,,cow/cow_blue_orange_lamp_cow_diya(1).jpg ; cow/cow_blue_orange_lamp_cow_diya.jpg ; cow/cowrangoli_0042.jpg
+3,3,cow,,cow/cow_red_white_cow_swan_harvest.jpg ; cow/cowrangoli_0007.jpg ; cow/cowrangoli_0061.jpg
+4,3,creeper,,creeper/creeper_loops_curves_patterns.jpg ; creeper/creeper_rangoli_0026.jpg ; creeper/kolam_0226 (2).jpg
+5,3,creeper,,creeper/creeper_rangoli_0037.jpg ; creeper/creeper_rangoli_0108.jpg ; creeper/creeper_white_purple_flowers.jpg
+6,3,elephant,,elephant/elephant_orange_meroon_yellow_om.jpg ; elephant/elephantrangoli_0039.jpg ; elephant/ganesha1rangoli_0041.jpg
+7,3,footprint,,footprint/footprintrangoli_0002.jpg ; footprint/kolam_0042.jpg ; footprint/kolam_0095 (2).jpg
+8,3,footprint,,footprint/footprintrangoli_0030 (2).jpg ; footprint/footprintrangoli_0066.jpg ; footprint/kolam_0048 (2).jpg
+9,3,loops,,loops/chikkurangoli_0089.jpg ; loops/kolam_0072.jpg ; loops/sikkurangoli_0025.jpg
+10,3,loops,,loops/kolam_0033 (3).jpg ; loops/kolam_0077.jpg ; loops/sikkurangoli_0001.jpg
+11,3,peacock,,peacock/elephantrangoli_0041.jpg ; peacock/peacock_colourful_detailed.jpg ; peacock/peacock_colourful_green_yellow_pink.jpg
+12,2,butterfly,,butterfly/butterfly_black_body_wings_red_orange_green_blue_dots_background_white(1).jpg ; butterfly/butterfly_black_body_wings_red_orange_green_blue_dots_background_white.jpg
+13,2,butterfly,,butterfly/butterfly_dual_white_outline_pink_red_black_dots_green_wings_brown(1).jpg ; butterfly/butterfly_dual_white_outline_pink_red_black_dots_green_wings_brown.jpg
+14,2,cow,,cow/cow_blue_orange_parrot_swan_bird.jpg ; cow/cowrangoli_0020.jpg
+15,2,cow,,cow/cow_blue_red_cow_pongal_kalash.jpg ; cow/cowrangoli_0031.jpg
+16,2,cow,,cow/cow_green_pink_cow_moon_harvest.jpg ; cow/cowrangoli_0026.jpg
+17,2,cow,,cow/cow_orange_blue_cow_elephant_wheel.jpg ; cow/cowrangoli_0047.jpg
+18,2,cow,,cow/cow_orange_red_cow_harvest_pongal.jpg ; cow/cowrangoli_0042 (2).jpg
+19,2,cow,,cow/cow_orange_yellow_cow_lotus_swan.jpg ; cow/cowrangoli_0001.jpg
+20,2,cow,,cow/cow_orange_yellow_feet_saraswati_weave.jpg ; cow/cowrangoli_0009.jpg
+21,2,cow,,cow/cow_red_white_parrot_harvest_diya.jpg ; cow/cowrangoli_0030.jpg
+22,2,cow,,cow/cow_white_pink_cow_pongal_sankranti.jpg ; cow/cowrangoli_0028 (2).jpg
+23,2,cow,,cow/cow_white_yellow_cow_pongal_harvest.jpg ; cow/cowrangoli_0040.jpg
+24,2,cow,,cow/cow_yellow_orange_cow_pongal_festival.jpg ; cow/cowrangoli_0064.jpg
+25,2,creeper,,creeper/creeper_coloured_semi circle.jpg ; creeper/kolam_0086 (2).jpg
+26,2,creeper,,creeper/creeper_flowers_petals_white_red.jpg ; creeper/creeper_orange_white_curved_border_petal.jpg
+27,2,creeper,,creeper/creeper_flowers_yellow_coiled_white.jpg ; creeper/creeper_rangoli_0080.jpg
+28,2,creeper,,creeper/creeper_gold_lotus_loops.jpg ; creeper/creeper_white_orange_goddess_curved_petal.jpg
+29,2,creeper,,creeper/creeper_leaves_coils_white_outline.jpg ; creeper/creeper_rangoli_0073.jpg
+30,2,creeper,,creeper/creeper_leaves_outline_white.jpg ; creeper/creeper_rangoli_0120.jpg
+31,2,creeper,,creeper/creeper_line_white_design.jpg ; creeper/creeper_orange_red_curved_spiral_wave.jpg
+32,2,creeper,,creeper/creeper_orange_red_bow_curved_diamond.jpg ; creeper/creeper_rangoli_0050.jpg
+33,2,creeper,,creeper/creeper_orange_yellow_curved_feet_spiral.jpg ; creeper/creeper_orange_yellow_feet_cow_curved.jpg
+34,2,creeper,,creeper/creeper_rangoli_0095.jpg ; creeper/creeper_white_orange_curved_vine_interlocking.jpg
+35,2,creeper,,creeper/creeper_red_yellow_green_flower_half.jpg ; creeper/creeper_redflower_green.jpg
+36,2,creeper,,creeper/creeper_white_leaf_design.jpg ; creeper/kolam_0158 (2).jpg
+37,2,elephant,,elephant/elepahnt_orange_ganesh_square.jpg ; elephant/ganesha1rangoli_0017.jpg
+38,2,elephant,,elephant/elephant_black_white.jpg ; elephant/elephantrangoli_0022.jpg
+39,2,elephant,,elephant/elephant_blue_green_orange_flame_lotus.jpg ; elephant/elephantrangoli_0025.jpg
+40,2,elephant,,elephant/elephant_circle_darkblue_pink_green_orange_flower.jpg ; elephant/elephant_green_red_blue_flowers.jpg
+41,2,elephant,,elephant/elephant_ganesha_colourful.jpg ; elephant/ganesha1rangoli_0014.jpg
+42,2,elephant,,elephant/elephant_green_pink_blue_red_circle.jpg ; elephant/elephantrangoli_0014.jpg
+43,2,elephant,,elephant/elephant_green_pink_white_meroon_gold_coin.jpg ; elephant/elephantrangoli_0011.jpg
+44,2,elephant,,elephant/elephant_purple_white_mehndic_head.jpg ; elephant/elephant_rangoli_0090.jpg
+45,2,elephant,,elephant/elephant_rangoli_0006.jpg ; elephant/ganesha1rangoli_0020.jpg
+46,2,elephant,,elephant/elephant_rangoli_0008.jpg ; elephant/ganesha1rangoli_0031.jpg
+47,2,elephant,,elephant/elephant_rangoli_0034.jpg ; elephant/elephantrangoli_0024.jpg
+48,2,elephant,,elephant/elephant_rangoli_0043.jpg ; elephant/elephantrangoli_0019.jpg
+49,2,elephant,,elephant/elephant_rangoli_0058.jpg ; elephant/elephant_white_red_ganesh.jpg
+50,2,elephant,,elephant/elephant_rangoli_0068.jpg ; elephant/elephantrangoli_0045.jpg
+51,2,elephant,,elephant/elephant_rangoli_0082.jpg ; elephant/elephant_white_black_ganesh_om_hand.jpg
+52,2,elephant,,elephant/elephant_white_balck_ganesh.jpg ; elephant/elephant_white_brown_ganesh_.jpg
+53,2,elephant,,elephant/elephant_white_brown_ganesh_sitting2.jpg ; elephant/ganesharangoli_0056.jpg
+54,2,elephant,,elephant/elephant_white_purpule_pink_orange_pot_lotus.jpg ; elephant/elephantrangoli_0044.jpg
+55,2,fish,,fish/fish_black_orange.jpg ; fish/fish_geometric_kolam_0009.jpg
+56,2,fish,,fish/fish_blue_lotus_circle_yellow.jpg ; fish/fish_geometric_kolam_0074.jpg
+57,2,fish,,fish/fish_blue_orange.jpg ; fish/fish_geometric_kolam_0003.jpg
+58,2,fish,,fish/fish_drum.jpg ; fish/fish_geometric_kolam_0019.jpg
+59,2,fish,,fish/fish_flower_leaf_drawing.jpg ; fish/fish_geometric_kolam_0022.jpg
+60,2,fish,,fish/fish_four_white.jpg ; fish/fish_geometric_kolam_0069.jpg
+61,2,fish,,fish/fish_geometric_darkyellow.jpg ; fish/fish_geometric_kolam_0001.jpg
+62,2,fish,,fish/fish_geometric_four.jpg ; fish/fish_geometric_kolam_0038.jpg
+63,2,fish,,fish/fish_geometric_kolam_0010.jpg ; fish/kolam_0155.jpg
+64,2,fish,,fish/fish_geometric_kolam_0023.jpg ; fish/fish_yellow_lotus.jpg
+65,2,fish,,fish/fish_geometric_kolam_0036.jpg ; fish/fish_two_lamp_lotus.jpg
+66,2,fish,,fish/fish_geometric_kolam_0039.jpg ; fish/fish_yellow_orange_purple.jpg
+67,2,flower,,flower/flower_red_yellow_blue_white_brown.jpg ; flower/kolam_0116.jpg
+68,2,flower,,flower/kolam_0006.jpg ; flower/kolam_0034.jpg
+69,2,flower,,flower/kolam_0093.jpg ; flower/kolam_0129 (2).jpg
+70,2,footprint,,footprint/footprintrangoli_0007.jpg ; footprint/footprintrangoli_0024.jpg
+71,2,footprint,,footprint/footprintrangoli_0011.jpg ; footprint/kolam_0028 (2).jpg
+72,2,footprint,,footprint/footprintrangoli_0022.jpg ; footprint/footprintrangoli_0072.jpg
+73,2,footprint,,footprint/footprintrangoli_0025.jpg ; footprint/kolam_0019.jpg
+74,2,footprint,,footprint/footprintrangoli_0027 (2).jpg ; footprint/kolam_0044.jpg
+75,2,footprint,,footprint/footprintrangoli_0027.jpg ; footprint/kolam_0047.jpg
+76,2,footprint,,footprint/footprintrangoli_0034.jpg ; footprint/footprintrangoli_0100.jpg
+77,2,footprint,,footprint/footprintrangoli_0038.jpg ; footprint/kolam_0026.jpg
+78,2,footprint,,footprint/footprintrangoli_0043.jpg ; footprint/kolam_0060.jpg
+79,2,footprint,,footprint/footprintrangoli_0044 (2).jpg ; footprint/kolam_0011.jpg
+80,2,footprint,,footprint/footprintrangoli_0046.jpg ; footprint/kolam_0122.jpg
+81,2,footprint,,footprint/footprintrangoli_0050.jpg ; footprint/kolam_0144.jpg
+82,2,footprint,,footprint/footprintrangoli_0061.jpg ; footprint/kolam_0017.jpg
+83,2,footprint,,footprint/footprintrangoli_0062.jpg ; footprint/kolam_0155 (2).jpg
+84,2,footprint,,footprint/footprintrangoli_0064.jpg ; footprint/kolam_0001 (2).jpg
+85,2,footprint,,footprint/footprintrangoli_0068.jpg ; footprint/kolam_0082.jpg
+86,2,footprint,,footprint/footprintrangoli_0069.jpg ; footprint/kolam_0166 (2).jpg
+87,2,footprint,,footprint/footprintrangoli_0072 (2).jpg ; footprint/kolam_0022.jpg
+88,2,footprint,,footprint/footprintrangoli_0073.jpg ; footprint/kolam_0015.jpg
+89,2,footprint,,footprint/footprintrangoli_0075.jpg ; footprint/kolam_0090.jpg
+90,2,footprint,,footprint/footprintrangoli_0076.jpg ; footprint/kolam_0062 (2).jpg
+91,2,footprint,,footprint/footprintrangoli_0082.jpg ; footprint/kolam_0072 (2).jpg
+92,2,footprint,,footprint/footprintrangoli_0083 (2).jpg ; footprint/kolam_0033.jpg
+93,2,footprint,,footprint/footprintrangoli_0083.jpg ; footprint/kolam_0031.jpg
+94,2,footprint,,footprint/footprintrangoli_0086.jpg ; footprint/kolam_0035.jpg
+95,2,footprint,,footprint/footprintrangoli_0097.jpg ; footprint/kolam_0094.jpg
+96,2,footprint,,footprint/footprintrangoli_0099 (2).jpg ; footprint/kolam_0159.jpg
+97,2,footprint,,footprint/kolam_0005 (2).jpg ; footprint/kolam_0048 (3).jpg
+98,2,footprint,,footprint/kolam_0006.jpg ; footprint/kolam_0021.jpg
+99,2,footprint,,footprint/kolam_0014 (2).jpg ; footprint/kolam_0029.jpg
+100,2,footprint,,footprint/kolam_0153 (2).jpg ; footprint/kolam_0187.jpg
+101,2,footprint,,footprint/kolam_0165 (2).jpg ; footprint/kolam_0245.jpg
+102,2,geometric,,geometric/cowrangoli_0039.jpg ; geometric/kolam_0059 (4).jpg
+103,2,geometric,,geometric/kolam_0008 (2).jpg ; geometric/kolam_0232 (2)1.jpg
+104,2,loops,,loops/chikkurangoli_0009.jpg ; loops/sikkurangoli_0035.jpg
+105,2,loops,,loops/chikkurangoli_0015.jpg ; loops/sikkurangoli_0053.jpg
+106,2,loops,,loops/chikkurangoli_0030.jpg ; loops/sikkurangoli_0010.jpg
+107,2,loops,,loops/chikkurangoli_0038.jpg ; loops/kolam_0078 (3).jpg
+108,2,loops,,loops/chikkurangoli_0044.jpg ; loops/sikkurangoli_0038.jpg
+109,2,loops,,loops/chikkurangoli_0068.jpg ; loops/kolam_0156 (5).jpg
+110,2,loops,,loops/chikkurangoli_0084.jpg ; loops/kolam_0170 (4).jpg
+111,2,loops,,loops/creeper_rangoli_0105.jpg ; loops/kolam_0088 (3).jpg
+112,2,loops,,loops/kolam_0144.jpg ; loops/kolam_0220 (2).jpg
+113,2,loops,,loops/kolam_0184 (4).jpg ; loops/sikkurangoli_0018.jpg
+114,2,peacock,,peacock/kolam_0103.jpg ; peacock/peacock_spiral_white.jpg
+115,2,peacock,,peacock/kolam_0268.jpg ; peacock/peacock_black_outlines.jpg
+116,2,peacock,,peacock/peacock_outlines_sketch.jpg ; peacock/peacock_white_outlines.jpg

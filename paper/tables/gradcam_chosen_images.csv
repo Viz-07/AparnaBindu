@@ -1,0 +1,41 @@
+group,fold,image,true,model,pred,confidence,correct
+fold1,1,butterfly/butterfly_white_blue_butterfly_creeper_petal.jpg,butterfly,convnext_tiny,butterfly,0.9756,True
+fold1,1,butterfly/butterfly_white_blue_butterfly_creeper_petal.jpg,butterfly,msstat_convnext,butterfly,0.9829,True
+fold1,1,butterfly/butterfly_white_blue_butterfly_creeper_petal.jpg,butterfly,kolam_hybrid,butterfly,0.9764,True
+fold1,1,flower/kolam_0354.jpg,flower,convnext_tiny,kambi,0.9542,False
+fold1,1,flower/kolam_0354.jpg,flower,msstat_convnext,kambi,0.9845,False
+fold1,1,flower/kolam_0354.jpg,flower,kolam_hybrid,kambi,0.9504,False
+fold1,1,geometric/kolam_0041 (2).jpg,geometric,convnext_tiny,geometric,0.9037,True
+fold1,1,geometric/kolam_0041 (2).jpg,geometric,msstat_convnext,geometric,0.9824,True
+fold1,1,geometric/kolam_0041 (2).jpg,geometric,kolam_hybrid,geometric,0.9133,True
+fold1,1,kambi/kolam_0255.jpg,kambi,convnext_tiny,kambi,0.9601,True
+fold1,1,kambi/kolam_0255.jpg,kambi,msstat_convnext,kambi,0.9713,True
+fold1,1,kambi/kolam_0255.jpg,kambi,kolam_hybrid,kambi,0.9452,True
+fold1,1,om/kolam_0001 (2).jpg,om,convnext_tiny,om,0.9558,True
+fold1,1,om/kolam_0001 (2).jpg,om,msstat_convnext,om,0.9665,True
+fold1,1,om/kolam_0001 (2).jpg,om,kolam_hybrid,om,0.9767,True
+fold4,4,butterfly/butterfly_white_red_butterfly_petal_bow_2.jpg,butterfly,sym_convnext,butterfly,0.9899,True
+fold4,4,butterfly/butterfly_white_red_butterfly_petal_bow_2.jpg,butterfly,taxo_convnext,butterfly,0.97,True
+fold4,4,butterfly/butterfly_white_red_butterfly_petal_bow_2.jpg,butterfly,dca_convnext,butterfly,0.972,True
+fold4,4,butterfly/butterfly_white_red_butterfly_petal_bow_2.jpg,butterfly,gabor_convnext,butterfly,0.9713,True
+fold4,4,butterfly/butterfly_white_red_butterfly_petal_bow_2.jpg,butterfly,convnext_nano,butterfly,0.9688,True
+fold4,4,geometric/kolam_0009.jpg,geometric,sym_convnext,geometric,0.9481,True
+fold4,4,geometric/kolam_0009.jpg,geometric,taxo_convnext,geometric,0.8921,True
+fold4,4,geometric/kolam_0009.jpg,geometric,dca_convnext,geometric,0.9499,True
+fold4,4,geometric/kolam_0009.jpg,geometric,gabor_convnext,geometric,0.9414,True
+fold4,4,geometric/kolam_0009.jpg,geometric,convnext_nano,geometric,0.8936,True
+fold4,4,kambi/geometric_red_white_detailed_floor.jpg,kambi,sym_convnext,kambi,0.9657,True
+fold4,4,kambi/geometric_red_white_detailed_floor.jpg,kambi,taxo_convnext,kambi,0.9314,True
+fold4,4,kambi/geometric_red_white_detailed_floor.jpg,kambi,dca_convnext,kambi,0.9741,True
+fold4,4,kambi/geometric_red_white_detailed_floor.jpg,kambi,gabor_convnext,kambi,0.9608,True
+fold4,4,kambi/geometric_red_white_detailed_floor.jpg,kambi,convnext_nano,kambi,0.9513,True
+fold4,4,om/kolam_0038 (2).jpg,om,sym_convnext,om,0.9865,True
+fold4,4,om/kolam_0038 (2).jpg,om,taxo_convnext,om,0.9614,True
+fold4,4,om/kolam_0038 (2).jpg,om,dca_convnext,om,0.9866,True
+fold4,4,om/kolam_0038 (2).jpg,om,gabor_convnext,om,0.9876,True
+fold4,4,om/kolam_0038 (2).jpg,om,convnext_nano,om,0.9557,True
+fold4,4,peacock/kolam_0117 (3).jpg,peacock,sym_convnext,flower,0.3814,False
+fold4,4,peacock/kolam_0117 (3).jpg,peacock,taxo_convnext,flower,0.4523,False
+fold4,4,peacock/kolam_0117 (3).jpg,peacock,dca_convnext,kambi,0.9849,False
+fold4,4,peacock/kolam_0117 (3).jpg,peacock,gabor_convnext,kambi,0.9683,False
+fold4,4,peacock/kolam_0117 (3).jpg,peacock,convnext_nano,kambi,0.6072,False

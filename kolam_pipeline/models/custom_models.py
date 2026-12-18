@@ -11,9 +11,10 @@ so a single uniform training loop can drive all of them.
 
 Naming / honesty notes
 ----------------------
-* ``festivalnet_style`` and ``kolamnetv2_style`` are **our approximations** of the prior work,
-  reimplemented from the described method (not the authors' code). They are deliberately tuned
-  with the same recipe as every other model so the comparison is fair.
+* ``festivalnet_style`` and ``kolamnetv2_style`` are re-implementations of the prior work from
+  their published equations, tables and architecture figures (not the authors' code).  They are
+  tuned with the same recipe as every other model so the comparison is fair.  The docstrings of
+  the two classes list exactly which details are taken from the paper and which are our choices.
 * ``sym_convnext`` (M1) .. ``kolamnext_full`` (M7) are the "exotic" designs from the roster;
   each targets a specific, measured failure mode (see the module-level docstrings).
 * Supergroup indices for the taxonomy models assume the dataset's class order, i.e.
@@ -28,6 +29,11 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 import timm
+
+try:  # timm >= 0.9
+    from timm.layers import DropPath as _DropPath
+except ImportError:  # pragma: no cover - older timm
+    from timm.models.layers import DropPath as _DropPath
 
 from kolam_pipeline.models.kolam_hybrid_model import KolamConvNeXtViT
 
@@ -67,19 +73,6 @@ def _conv_bn_act(cin, cout, k=3, s=1, p=None):
                          nn.BatchNorm2d(cout), nn.SiLU(inplace=True))
 
 
-class _SE(nn.Module):
-    """Squeeze-and-excitation channel gate."""
-    def __init__(self, c, r=16):
-        super().__init__()
-        hidden = max(8, c // r)
-        self.fc = nn.Sequential(nn.Linear(c, hidden), nn.SiLU(inplace=True), nn.Linear(hidden, c))
-
-    def forward(self, x):  # x: [B,C,H,W]
-        s = x.mean((2, 3))
-        s = torch.sigmoid(self.fc(s))
-        return x * s.unsqueeze(-1).unsqueeze(-1)
-
-
 class _CBAM(nn.Module):
     """Channel + spatial attention (CBAM-style)."""
     def __init__(self, c, r=16):
@@ -95,19 +88,6 @@ class _CBAM(nn.Module):
         spa = torch.sigmoid(self.spatial(torch.cat([x.mean(1, keepdim=True),
                                                     torch.amax(x, dim=1, keepdim=True)], 1)))
         return x * spa
-
-
-class _ResBlock(nn.Module):
-    def __init__(self, cin, cout, stride=1):
-        super().__init__()
-        self.conv1 = _conv_bn_act(cin, cout, 3, stride)
-        self.conv2 = nn.Sequential(nn.Conv2d(cout, cout, 3, 1, 1, bias=False), nn.BatchNorm2d(cout))
-        self.short = (nn.Sequential(nn.Conv2d(cin, cout, 1, stride, bias=False), nn.BatchNorm2d(cout))
-                      if (cin != cout or stride != 1) else nn.Identity())
-        self.act = nn.SiLU(inplace=True)
-
-    def forward(self, x):
-        return self.act(self.conv2(self.conv1(x)) + self.short(x))
 
 
 def _gabor_kernel(ksize, sigma, theta, lambd, gamma=0.5):
@@ -155,6 +135,10 @@ def _ms_stat_features(fmap, proj, scales):
 class BaseCustomModel(nn.Module):
     """Shared plumbing: logits via ``classify(forward_features(x))`` and backbone/head LR groups."""
 
+    # Parameter-name prefix marking pretrained feature-extractor weights. Models trained from
+    # scratch set this to ``()`` so every weight uses the (higher) head learning rate.
+    feature_prefixes = ("backbone",)
+
     def forward_features(self, x) -> torch.Tensor:  # pragma: no cover - overridden
         raise NotImplementedError
 
@@ -170,7 +154,7 @@ class BaseCustomModel(nn.Module):
         for name, p in self.named_parameters():
             if not p.requires_grad:
                 continue
-            (backbone if "backbone" in name else head).append(p)
+            (backbone if name.startswith(self.feature_prefixes) else head).append(p)
         groups = []
         if backbone:
             groups.append({"params": backbone, "lr": backbone_lr, "weight_decay": weight_decay})
@@ -179,49 +163,361 @@ class BaseCustomModel(nn.Module):
 
 
 # --------------------------------------------------------------------------- #
-# prior-work re-creations
+# prior-work re-implementations
 # --------------------------------------------------------------------------- #
-class FestivalNetStyle(BaseCustomModel):
-    """Approximate re-creation of FestivalNet: a compact scratch CNN with CBAM attention.
+# FestivalNet - Sasithradevi A. et al., "FestivalNet: a deep learning architecture to classify
+#               the Indian heritage art-rangoli", npj Heritage Science 13:687 (2025),
+#               doi:10.1038/s40494-025-02229-1.
+# KolamNetV2  - Sasithradevi A. et al., "KolamNetV2: efficient attention-based deep learning
+#               network for tamil heritage art-kolam classification", Heritage Science 12:60
+#               (2024), doi:10.1186/s40494-024-01167-8.
+#
+# These are OUR re-implementations, not the authors' released models: they are trained from the
+# papers' equations and architecture figures under this repo's identical recipe.  The canonical
+# CLI names are therefore mechanism-based (multiscale_dcca, dcam_net) and the paper names appear
+# only in this citation block and the class docstrings.
+# The building blocks below follow the papers' equations and their architecture figures; the
+# class docstrings record every place where the papers are ambiguous or self-contradictory.
 
-    Trained from scratch (no ImageNet weights), matching the original's from-scratch setting.
+
+def _conv1x1_bn(cin, cout):
+    return nn.Sequential(nn.Conv2d(cin, cout, 1, bias=False), nn.BatchNorm2d(cout))
+
+
+class _ChannelGate(nn.Module):
+    """Squeeze-and-excitation gate: GAP -> FC -> ReLU -> FC -> sigmoid, applied per channel.
+
+    FestivalNet Eq. (2) (SE block) and Eqs. (7)-(8) (channel attention); both are written with
+    ReLU (``delta``) in the paper, hence the explicit ReLU instead of the module-level SiLU.
     """
-    def __init__(self, num_classes, pretrained=False, head_drop=0.2, drop_path=0.1,
-                 widths=(32, 64, 128, 256)):
+
+    def __init__(self, channels, reduction=16):
         super().__init__()
-        self.stem = nn.Sequential(_conv_bn_act(3, widths[0], 3, 2), _conv_bn_act(widths[0], widths[0], 3, 1))
-        self.stage1 = _ResBlock(widths[0], widths[1], 2)
-        self.stage2 = _ResBlock(widths[1], widths[2], 2)
-        self.stage3 = _ResBlock(widths[2], widths[3], 2)
-        self.attn = _CBAM(widths[3])
+        hidden = max(8, channels // reduction)
+        self.fc1 = nn.Linear(channels, hidden)
+        self.fc2 = nn.Linear(hidden, channels)
+
+    def forward(self, x):  # x: [B, C, H, W]
+        s = self.fc2(F.relu(self.fc1(x.mean((2, 3)))))
+        return x * torch.sigmoid(s).unsqueeze(-1).unsqueeze(-1)
+
+
+class _FusedMBConv(nn.Module):
+    """FestivalNet Fused-MBConv, Eqs. (1)-(5) and Fig. 2.
+
+    3x3 conv (+BN, Swish) -> SE recalibration -> 1x1 conv (+BN) -> add the block input.
+    Eq. (5) is ``Y_MB = Y_1x1 + X`` with no activation after the sum, so none is added here.
+    A 1x1 projection shortcut is only used when the width or stride changes (never happens in
+    the paper's layout, where every fused block keeps 32 channels).
+    """
+
+    def __init__(self, cin, cout, stride=1, expansion=1.0, reduction=16, drop_path=0.0):
+        super().__init__()
+        mid = max(8, int(round(cout * expansion)))
+        self.conv3 = _conv_bn_act(cin, mid, 3, stride)
+        self.se = _ChannelGate(mid, reduction)
+        self.conv1 = _conv1x1_bn(mid, cout)
+        self.shortcut = (nn.Identity() if cin == cout and stride == 1 else
+                         nn.Sequential(nn.Conv2d(cin, cout, 1, stride, bias=False),
+                                       nn.BatchNorm2d(cout)))
+        self.drop = _DropPath(drop_path) if drop_path > 0 else nn.Identity()
+
+    def forward(self, x):
+        y = self.conv1(self.se(self.conv3(x)))
+        return self.drop(y) + self.shortcut(x)
+
+
+class _CCBlock(nn.Module):
+    """One "CC Block" of a FestivalNet dense attention block (Fig. 3, right panel).
+
+    1x1 conv + Swish (Eq. 6) -> channel attention (Eqs. 7-8) -> residual add of the input.
+    The residual is what keeps the projected feature ``Y_1`` and the recalibrated ``Y_CA``
+    distinct instead of overwriting one with the other, matching both Fig. 3 and Eqs. (8)-(10).
+    """
+
+    def __init__(self, cin, cout, reduction=16, drop_path=0.0):
+        super().__init__()
+        self.project = nn.Sequential(nn.Conv2d(cin, cout, 1, bias=False),
+                                     nn.BatchNorm2d(cout), nn.SiLU(inplace=True))
+        self.gate = _ChannelGate(cout, reduction)
+        self.shortcut = nn.Identity() if cin == cout else _conv1x1_bn(cin, cout)
+        self.drop = _DropPath(drop_path) if drop_path > 0 else nn.Identity()
+
+    def forward(self, x):
+        return self.drop(self.gate(self.project(x))) + self.shortcut(x)
+
+
+class _DCCA(nn.Module):
+    """FestivalNet dense custom channel attention block, Eqs. (6)-(11) and Fig. 3.
+
+    Three iteratively refined CC blocks with dense (all previous outputs) connectivity, then
+    ``Concat(Y_1, Y_2, Y_3)`` (Eq. 10) and the fusion convolution (Eq. 11).
+
+    Eq. (11) specifies a 3x3 fusion kernel while Fig. 3 labels the box "Conv 1x1"; the equation
+    is followed by default and ``fusion_kernel=1`` reproduces the figure variant.
+    """
+
+    def __init__(self, cin, cout, reduction=16, fusion_kernel=3, drop_path=0.0):
+        super().__init__()
+        self.stage1 = _CCBlock(cin, cout, reduction, drop_path)
+        self.stage2 = _CCBlock(cout, cout, reduction, drop_path)
+        self.stage3 = _CCBlock(2 * cout, cout, reduction, drop_path)
+        self.fusion = nn.Sequential(
+            nn.Conv2d(3 * cout, cout, fusion_kernel, padding=fusion_kernel // 2, bias=False),
+            nn.BatchNorm2d(cout))
+
+    def forward(self, x):
+        y1 = self.stage1(x)
+        y2 = self.stage2(y1)
+        y3 = self.stage3(torch.cat([y1, y2], dim=1))    # dense: sees both earlier stages
+        return self.fusion(torch.cat([y1, y2, y3], dim=1))
+
+
+class _ParallelSpatialChannelAttention(nn.Module):
+    """Parallel channel + spatial attention (KolamNetV2 PSCM, Eqs. (3)-(4) and Fig. 6).
+
+    CAM: average *and* maximum pooled descriptors through one shared MLP (Eq. 3).
+    SAM: channel-wise average *and* maximum maps through a single convolution (Eq. 4).
+    The branches are computed independently -- the paper explicitly replaces the usual
+    sequential CAM->SAM order with a parallel one -- and their re-weighted maps are summed.
+    ``residual=True`` additionally adds the pre-attention feature, as drawn in Fig. 6.
+    """
+
+    def __init__(self, channels, reduction=16, kernel_size=7, residual=False):
+        super().__init__()
+        hidden = max(8, channels // reduction)
+        self.mlp = nn.Sequential(nn.Linear(channels, hidden), nn.ReLU(inplace=True),
+                                 nn.Linear(hidden, channels))
+        self.spatial = nn.Conv2d(2, 1, kernel_size, padding=kernel_size // 2, bias=False)
+        self.residual = residual
+
+    def forward(self, x):
+        avg, mx = x.mean((2, 3)), torch.amax(x, dim=(2, 3))
+        channel = torch.sigmoid(self.mlp(avg) + self.mlp(mx)).unsqueeze(-1).unsqueeze(-1)
+        spatial = torch.sigmoid(self.spatial(torch.cat([x.mean(1, keepdim=True),
+                                                        torch.amax(x, dim=1, keepdim=True)], 1)))
+        out = x * channel + x * spatial
+        return out + x if self.residual else out
+
+
+class MultiscaleDCCANet(BaseCustomModel):
+    """Re-creation of FestivalNet (npj Heritage Science, 2025), trained from scratch.
+
+    Layout taken from Fig. 1: conv stem (224 -> 112, 32ch) -> two fused MBConv blocks at
+    112 -> max-pool 2x2 (-> 56) -> one fused MBConv -> max-pool 2x2 (-> 28) -> two DCCA (128ch)
+    -> max-pool 2x2 (-> 14) -> two DCCA (128ch) -> two DCCA (192ch, same resolution)
+    -> max-pool 2x2 (-> 7) -> two DCCA (256ch) -> dual attention -> GAP -> FC.
+
+    Paper caveats, kept explicit:
+      * the prose describes the attention stages as 2 + 4 + 2 while Fig. 1 shows four groups of
+        two with an extra 192-channel stage at 14x14.  Both readings total eight blocks; the
+        figure is followed here because it also fixes the widths/resolutions.  The per-stage
+        depth is exposed as ``dcca_depths`` so the prose variant can be explored.
+      * the dual-attention internals are only described as "spatial + channel"; the parallel
+        CAM/SAM form used for PSCM (same authors) is reused and documented as our choice.
+      * the original trains from scratch at 256x256 with Adam (lr 1e-3); the harness supplies
+        its own from-scratch recipe and input size, so only the architecture is reproduced.
+    """
+
+    feature_prefixes = ()          # trained from scratch: every weight uses the head LR
+
+    def __init__(self, num_classes, pretrained=False, head_drop=0.2, drop_path=0.1,
+                 widths=(128, 128, 192, 256), dcca_depths=(2, 2, 2, 2), reduction=16,
+                 fusion_kernel=3):
+        super().__init__()
+        assert len(widths) == len(dcca_depths) == 4, "FestivalNet has four attention stages"
+        assert all(d >= 1 for d in dcca_depths), "every attention stage needs at least one block"
+
+        self.stem = _conv_bn_act(3, 32, 3, 2)                      # 224 -> 112
+        self.mb1 = _FusedMBConv(32, 32, drop_path=drop_path)
+        self.mb2 = _FusedMBConv(32, 32, drop_path=drop_path)
+        self.pool1 = nn.MaxPool2d(2)                               # 112 -> 56
+        self.mb3 = _FusedMBConv(32, 32, drop_path=drop_path)
+        self.pool2 = nn.MaxPool2d(2)                               #  56 -> 28
+
+        cin = 32
+        stages = []
+        for cout, depth in zip(widths, dcca_depths):
+            stages.append(nn.Sequential(*[
+                _DCCA(cin if i == 0 else cout, cout, reduction, fusion_kernel, drop_path)
+                for i in range(depth)]))
+            cin = cout
+        self.stages = nn.ModuleList(stages)
+        self.down = nn.ModuleList([nn.MaxPool2d(2),      # 28 -> 14
+                                   nn.Identity(),        # 14 -> 14 (128 -> 192 channels)
+                                   nn.MaxPool2d(2)])     # 14 -> 7
+
+        self.dual_attention = _ParallelSpatialChannelAttention(cin, reduction, residual=False)
         self.drop = nn.Dropout(head_drop)
-        self.head = nn.Linear(widths[3], num_classes)
+        self.head = nn.Linear(cin, num_classes)
 
     def forward_features(self, x):
-        f = self.attn(self.stage3(self.stage2(self.stage1(self.stem(x)))))
-        return f.mean((2, 3))
+        x = self.stem(x)
+        x = self.mb2(self.mb1(x))
+        x = self.mb3(self.pool1(x))
+        for i, stage in enumerate(self.stages):
+            if i:
+                x = self.down[i - 1](x)
+            x = stage(x)
+        x = self.dual_attention(x)
+        return x.mean((2, 3))
 
     def classify(self, feats):
         return self.head(self.drop(feats))
 
+    def get_parameter_groups(self, backbone_lr: float = 1e-5, head_lr: float = 2e-4,
+                             weight_decay: float = 0.05):
+        """One group at the (higher) head LR: there is no pretrained body to freeze."""
+        params = [p for p in self.parameters() if p.requires_grad]
+        return [{"params": params, "lr": head_lr, "weight_decay": weight_decay}]
 
-class KolamNetV2Style(BaseCustomModel):
-    """Approximate re-creation of KolamNetV2: EfficientNet-B4 backbone + SE attention head."""
-    def __init__(self, num_classes, pretrained=True, head_drop=0.2, drop_path=0.1):
+
+class _Unit3(nn.Module):
+    """KolamNetV2 Unit 3 (Fig. 5): GAP -> BN -> Conv2D -> Conv2D on the 1x1 descriptor.
+
+    The two convolutions operate on the squeezed channel vector, so the unit is a learned
+    channel gate.  Fig. 6 always places it inside a residual sum -- ``x + Unit3(f(x))`` --
+    which is the only dimensionally valid way to read the diagram.
+    """
+
+    def __init__(self, channels, reduction=4):
         super().__init__()
-        self.backbone = timm.create_model("efficientnet_b4", pretrained=pretrained, num_classes=0,
-                                          drop_rate=head_drop, drop_path_rate=drop_path)
-        c = self.backbone.num_features
-        self.attn = _SE(c)
-        self.norm = nn.LayerNorm(c)
-        self.head = nn.Linear(c, num_classes)
+        hidden = max(8, channels // reduction)
+        self.norm = nn.BatchNorm2d(channels)
+        self.fc1 = nn.Conv2d(channels, hidden, 1)
+        self.fc2 = nn.Conv2d(hidden, channels, 1)
+
+    def forward(self, x):
+        d = self.norm(F.adaptive_avg_pool2d(x, 1))
+        return x * torch.sigmoid(self.fc2(F.relu(self.fc1(d))))
+
+
+class _ProjectionShortcut(nn.Module):
+    """Identity when shapes already match, otherwise 1x1 conv + BN and nearest resampling.
+
+    Fig. 6 draws plain identity skips, but EfficientNet stages change both resolution and
+    width, so a projection is required for those skips to be valid.
+    """
+
+    def __init__(self, cin, cout):
+        super().__init__()
+        self.op = nn.Identity() if cin == cout else _conv1x1_bn(cin, cout)
+
+    def forward(self, x, ref):
+        y = self.op(x)
+        if y.shape[-2:] != ref.shape[-2:]:
+            y = F.interpolate(y, size=ref.shape[-2:], mode="nearest")
+        return y
+
+
+class _DCAM(nn.Module):
+    """KolamNetV2 dense channel attention module (Eq. 2, Figs. 4/6, Table 2).
+
+    Every 1x1-conv layer receives the concatenation of *all* earlier feature maps (Eq. 2), the
+    resulting dense block is recalibrated by channel attention and compressed back to the
+    paper's 512-channel representation.
+    """
+
+    def __init__(self, channels=512, growth_rate=128, layers=3, reduction=16):
+        super().__init__()
+        self.layers = nn.ModuleList()
+        for i in range(layers):
+            cin = channels + i * growth_rate
+            self.layers.append(nn.Sequential(nn.Conv2d(cin, growth_rate, 1, bias=False),
+                                             nn.BatchNorm2d(growth_rate),
+                                             nn.ReLU(inplace=True)))
+        total = channels + layers * growth_rate
+        self.gate = _ChannelGate(total, reduction)
+        self.compress = nn.Sequential(nn.Conv2d(total, channels, 1, bias=False),
+                                      nn.BatchNorm2d(channels), nn.SiLU(inplace=True))
+
+    def forward(self, x):
+        feats = [x]
+        for layer in self.layers:
+            feats.append(layer(torch.cat(feats, dim=1)))
+        return self.compress(self.gate(torch.cat(feats, dim=1)))
+
+
+class DCAMNet(BaseCustomModel):
+    """Re-creation of KolamNetV2 (Heritage Science, 2024) with a pretrained EfficientNet-B4.
+
+    Follows Fig. 6 and Table 2: the seven EfficientNet-B4 stages form the seven blocks, each
+    followed by Unit-3 channel gates inside the residual sums drawn in Fig. 6; the last stage is
+    projected to 512 channels at 7x7, refined by two DCAMs, then by the parallel CAM/SAM PSCM,
+    globally pooled and classified.
+
+    Paper caveats, kept explicit:
+      * the prose mentions "two DCAMs at each level ... decoder output after the up sampling
+        process"; neither Fig. 4, Fig. 6 nor Table 2 contains a decoder, an upsampling step or
+        more than the two final 7x7 DCAMs, so the figures/table are implemented.
+      * Fig. 5's Unit 3 only produces a channel descriptor, hence its use as a gate.
+      * growth rate (128) and the number of dense layers (3) inside a DCAM are not specified.
+      * the original reports 13 classes and 224x224 inputs; the head follows ``num_classes``
+        (12 for this dataset) and the B4-native 380x380 input is used, with adaptive pooling to
+        the 7x7 attention grid of Table 2.
+    """
+
+    feature_prefixes = ("backbone.",)
+
+    def __init__(self, num_classes, pretrained=True, head_drop=0.2, drop_path=0.1,
+                 attention_channels=512, attention_size=7, growth_rate=128, dense_layers=3,
+                 reduction=16, spatial_kernel=7):
+        super().__init__()
+        self.backbone = timm.create_model("efficientnet_b4", pretrained=pretrained,
+                                          num_classes=0, global_pool="", drop_path_rate=drop_path)
+        stem_ch, stage_ch = self._probe_channels()
+
+        self.unit3 = nn.ModuleList([_Unit3(c) for c in stage_ch])
+        self.skip = nn.ModuleList([_ProjectionShortcut(cin, cout) for cin, cout
+                                   in zip([stem_ch] + stage_ch[:-1], stage_ch)])
+        # Blocks 2-7 carry a second Unit 3 with its own residual (Fig. 6).
+        self.unit3_extra = nn.ModuleList([_Unit3(c) for c in stage_ch[1:]])
+
+        self.attention_size = attention_size
+        self.project = nn.Sequential(nn.Conv2d(stage_ch[-1], attention_channels, 1, bias=False),
+                                     nn.BatchNorm2d(attention_channels), nn.SiLU(inplace=True))
+        self.dense_attention = nn.Sequential(
+            _DCAM(attention_channels, growth_rate, dense_layers, reduction),
+            _DCAM(attention_channels, growth_rate, dense_layers, reduction))
+        self.pscm = _ParallelSpatialChannelAttention(attention_channels, reduction,
+                                                     spatial_kernel, residual=True)
+        self.norm = nn.LayerNorm(attention_channels)
+        self.drop = nn.Dropout(head_drop)
+        self.head = nn.Linear(attention_channels, num_classes)
+
+    @torch.no_grad()
+    def _probe_channels(self):
+        """Widths of the stem and of the seven backbone stages (resolution-independent)."""
+        was_training = self.backbone.training
+        self.backbone.eval()
+        x = self.backbone.bn1(self.backbone.conv_stem(torch.zeros(1, 3, 64, 64)))
+        stem_ch = x.shape[1]
+        stage_ch = []
+        for block in self.backbone.blocks:
+            x = block(x)
+            stage_ch.append(x.shape[1])
+        self.backbone.train(was_training)
+        return stem_ch, stage_ch
+
+    def _features(self, x):
+        x = self.backbone.bn1(self.backbone.conv_stem(x))
+        for i, block in enumerate(self.backbone.blocks):
+            f = block(x)
+            x = self.skip[i](x, f) + self.unit3[i](f)
+            if i:
+                x = x + self.unit3_extra[i - 1](x)
+        return x
 
     def forward_features(self, x):
-        f = self.attn(self.backbone.forward_features(x))
-        return self.norm(self.backbone.forward_head(f, pre_logits=True))
+        x = self._features(x)
+        x = F.adaptive_avg_pool2d(x, (self.attention_size, self.attention_size))
+        x = self.project(x)
+        x = self.dense_attention(x)
+        x = self.pscm(x)
+        return self.norm(x.mean((2, 3)))
 
     def classify(self, feats):
-        return self.head(feats)
+        return self.head(self.drop(feats))
 
 
 # --------------------------------------------------------------------------- #
@@ -342,7 +638,11 @@ class DcaConvNeXt(BaseCustomModel):
 
 
 class KolamNextFull(BaseCustomModel):
-    """M7 - M1 + M2 + M4 combined (symmetry + multi-scale stats + hierarchical head)."""
+    """M7 - M1 + M2 + M4 combined (symmetry + multi-scale stats + hierarchical head).
+
+    Deliberately not in ``PAPER_ROSTER``: it has no published counterpart, so it is only an
+    optional "everything on" ablation and should not compete for a main-table column.
+    """
     def __init__(self, num_classes, pretrained=True, head_drop=0.2, drop_path=0.1,
                  proj_dim=256, scales=(1, 2), fft_bins=64, n_groups=N_GROUPS):
         super().__init__()
@@ -418,32 +718,45 @@ def _init_blocks_from_vit_small(model):
 # --------------------------------------------------------------------------- #
 # name -> (class, kwargs) with signature (num_classes, pretrained, head_drop, drop_path)
 CUSTOM_MODELS: Dict[str, type] = {
-    "festivalnet_style": FestivalNetStyle,
-    "kolamnetv2_style": KolamNetV2Style,
+    "multiscale_dcca": MultiscaleDCCANet,
+    "dcam_net": DCAMNet,
     "sym_convnext": SymConvNeXt,
     "msstat_convnext": MsStatConvNeXt,
     "gabor_convnext": GaborConvNeXt,
     "taxo_convnext": TaxoConvNeXt,
     "dca_convnext": DcaConvNeXt,
+    # Not in PAPER_ROSTER: M1+M2+M4 combined, kept for the optional combined ablation.
     "kolamnext_full": KolamNextFull,
 }
-# Ordered roster for the paper: essential anchors + novelty first, filler/small baselines last,
-# so a checkpoint-resumed run always has the important comparisons done earliest.
+# Old names -> canonical names.  Keeps stale notebook cells / shell history working while making
+# it obvious that the published architectures are re-implementations rather than released weights.
+DEPRECATED_NAMES: Dict[str, str] = {
+    "festivalnet_style": "multiscale_dcca",
+    "kolamnetv2_style": "dcam_net",
+    "aparnabindu": "kolam_hybrid",
+}
+# Ordered roster for the paper: anchors + showcase candidates first, breadth baselines last, so a
+# checkpoint-resumed run always has the important comparisons done earliest.
 PAPER_ROSTER = [
-    # core comparison set (run first)
-    "convnext_tiny", "efficientnet_b0", "festivalnet_style", "kolamnetv2_style",
-    "taxo_convnext", "msstat_convnext", "sym_convnext", "dca_convnext",
-    # extended set
-    "convnext_nano", "convnext_atto", "convnext_tiny_224", "efficientnet_b1", "efficientnet_b4",
-    "vit_small", "swin_tiny", "gabor_convnext", "aparnabindu_vitinit", "kolamnext_full",
-    "aparnabindu", "aparnabindu_nano", "aparnabindu_atto",
+    # anchors + showcase candidates (run first)
+    "convnext_tiny", "kolam_hybrid", "dcam_net", "multiscale_dcca",
+    # resolution control
+    "convnext_tiny_224",
+    # in-house designs (M1-M5; names unchanged)
+    "sym_convnext", "msstat_convnext", "gabor_convnext", "taxo_convnext", "dca_convnext",
+    # architecture breadth / efficiency
+    "convnext_nano", "efficientnet_b0", "efficientnet_b4", "vit_small",
 ]
 
 
 def build_custom_model(model_name: str, num_classes: int, pretrained: bool = True,
                        head_drop: float = 0.2, drop_path: float = 0.1):
-    """Build a custom / re-created model by CLI name, or return None if unknown."""
+    """Build a custom / re-implemented model by CLI name, or return None if unknown."""
     name = model_name.lower()
+    resolved = DEPRECATED_NAMES.get(name)
+    if resolved is not None and resolved != name:
+        print(f"[!] Model '{model_name}' was renamed to '{resolved}'; using '{resolved}'.")
+        name = resolved
     if name == "aparnabindu_vitinit":
         return build_aparnabindu_vitinit(num_classes, pretrained, head_drop, drop_path)
     cls = CUSTOM_MODELS.get(name)

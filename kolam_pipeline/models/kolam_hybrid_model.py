@@ -98,13 +98,14 @@ class TransformerBlock(nn.Module):
 
 
 # ---------------------------------------------
-# ConvNeXt-Tiny + ViT Hybrid for Kolam (Aparnabindu)
+# ConvNeXt + ViT hybrid for Kolam (CLI name: kolam_hybrid)
 # ---------------------------------------------
 class KolamConvNeXtViT(nn.Module):
     """
-    Aparnabindu Hybrid Architecture:
-      - ConvNeXt-Tiny backbone (ImageNet pretrained) as hierarchical CNN feature extractor
-      - Lightweight ViT-style Transformer on top of feature map (11x11 tokens for 380x380 input; ConvNeXt stride is 32 with floor rounding)
+    ConvNeXt-ViT hybrid architecture:
+      - ConvNeXt backbone (ImageNet pretrained) as hierarchical CNN feature extractor
+      - Lightweight ViT-style Transformer on top of the feature map (11x11 tokens for 380x380
+        input; ConvNeXt stride is 32 with floor rounding)
       - Classification head for Kolam categories with Attention Rollout explainability
     """
 

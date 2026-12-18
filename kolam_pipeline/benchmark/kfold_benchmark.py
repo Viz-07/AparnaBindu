@@ -12,18 +12,22 @@ Protocol (identical for every architecture):
     batch size, seed and splits for every model.  Only the architecture differs.
   * Optional duplicate-aware splitting (--groups_json from the duplicate check) so that
     near-identical scraped images never straddle train / test.
-  * Per-fold checkpointing: re-running the same command resumes after a Colab disconnect.
+  * Per-fold and mid-fold checkpointing: re-running the same command resumes after a Colab
+    disconnect (mid-fold resume state is written every --ckpt_every epochs).
 
 Saved per fold: confusion matrix, penultimate features, true labels, predictions, class
 probabilities and the held-out indices (so compare_models can run paired statistics).
 """
 
 import sys
+import os
 import time
 import json
 import random
+import pickle
 import hashlib
 import argparse
+import tempfile
 from pathlib import Path
 from typing import Dict, List, Tuple
 
@@ -49,7 +53,7 @@ from kolam_pipeline.data.kolam_splits import (
     dataset_fingerprint, groups_fingerprint, load_groups, make_inner_split, make_outer_splits,
 )
 from kolam_pipeline.models.kolam_hybrid_model import KolamConvNeXtViT
-from kolam_pipeline.models.custom_models import build_custom_model, PAPER_ROSTER
+from kolam_pipeline.models.custom_models import build_custom_model, PAPER_ROSTER, DEPRECATED_NAMES
 
 try:  # Windows consoles default to cp1252 and cannot print ± / ✓
     sys.stdout.reconfigure(encoding="utf-8")
@@ -70,6 +74,12 @@ def seed_everything(seed: int):
     torch.manual_seed(seed)
     torch.cuda.manual_seed_all(seed)
 
+
+def _atomic_torch_save(obj, path: Path) -> None:
+    """Write a checkpoint via a temp file so a disconnect cannot leave a half-written .pth."""
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    torch.save(obj, tmp)
+    os.replace(tmp, path)
 
 
 # -------------------------------------------------------------
@@ -101,21 +111,78 @@ class KolamFullDataset(Dataset):
             ToTensorV2()
         ])
         
-        # Preload into RAM if requested (~3000 images is < 1.5 GB in memory)
+        # Preload into RAM if requested (~3000 images is < 1.5 GB in memory).
+        # Decoding 3.2k images straight off Drive costs minutes, and every model cell
+        # would pay it again, so the decoded arrays are cached on local disk.
         self.preloaded_images = []
         if preload:
-            print(f"[*] Preloading {len(self.samples)} images into memory for maximum GPU throughput...")
-            for fpath, _, _ in self.samples:
-                with Image.open(fpath) as img:
-                    img = img.convert("RGB")
-                    w, h = img.size
-                    scale = img_size / max(w, h)
-                    if scale < 1.0:  # downscale once; the pipeline resizes to img_size anyway
-                        img = img.resize((max(1, round(w * scale)), max(1, round(h * scale))), Image.Resampling.LANCZOS)
-                    self.preloaded_images.append(np.array(img))
-            print("[+] Preloading complete!")
+            cache_path = self._preload_cache_path()
+            cached = False
+            if cache_path.exists():
+                try:
+                    t0 = time.time()
+                    with open(cache_path, "rb") as fh:
+                        self.preloaded_images = pickle.load(fh)
+                    if len(self.preloaded_images) == len(self.samples):
+                        cached = True
+                        print(f"[+] Preloaded {len(self.preloaded_images)} images from cache "
+                              f"in {time.time() - t0:.1f}s: {cache_path}")
+                    else:
+                        print(f"[!] Preload cache holds {len(self.preloaded_images)} images, "
+                              f"expected {len(self.samples)}; rebuilding.")
+                        self.preloaded_images = []
+                except Exception as exc:
+                    print(f"[!] Preload cache unusable ({exc}); rebuilding.")
+                    self.preloaded_images = []
+
+            if not cached:
+                print(f"[*] Preloading {len(self.samples)} images into memory for maximum GPU throughput...")
+                t0 = time.time()
+                for i, (fpath, _, _) in enumerate(self.samples, 1):
+                    with Image.open(fpath) as img:
+                        img = img.convert("RGB")
+                        w, h = img.size
+                        scale = img_size / max(w, h)
+                        if scale < 1.0:  # downscale once; the pipeline resizes to img_size anyway
+                            img = img.resize((max(1, round(w * scale)), max(1, round(h * scale))), Image.Resampling.LANCZOS)
+                        self.preloaded_images.append(np.array(img))
+                    if i % 250 == 0 or i == len(self.samples):
+                        elapsed = time.time() - t0
+                        remaining = elapsed / i * (len(self.samples) - i)
+                        print(f"    {i}/{len(self.samples)} decoded "
+                              f"({elapsed:.0f}s elapsed, ~{remaining:.0f}s left)", flush=True)
+                print("[+] Preloading complete!")
+                self._write_preload_cache(cache_path)
         else:
             self.preloaded_images = None
+
+    @staticmethod
+    def _preload_cache_root() -> Path:
+        """Local (non-Drive) scratch dir for the decoded-image cache."""
+        root = os.environ.get("KOLAM_PRELOAD_CACHE")
+        if root:
+            return Path(root)
+        return Path(tempfile.gettempdir()) / "kolam_preload_cache"
+
+    def _preload_cache_path(self) -> Path:
+        """One cache file per (image list, resolution). Never shared across resolutions."""
+        h = hashlib.sha1()
+        h.update(f"v1|img_size={self.img_size}|n={len(self.samples)}".encode("utf-8"))
+        for fpath, _, _ in self.samples:
+            h.update(Path(fpath).relative_to(self.data_root).as_posix().encode("utf-8"))
+        return self._preload_cache_root() / f"preload_{self.img_size}_{h.hexdigest()[:12]}.pkl"
+
+    def _write_preload_cache(self, cache_path: Path) -> None:
+        try:
+            cache_path.parent.mkdir(parents=True, exist_ok=True)
+            tmp = cache_path.with_name(cache_path.name + ".tmp")
+            with open(tmp, "wb") as fh:
+                pickle.dump(self.preloaded_images, fh, protocol=pickle.HIGHEST_PROTOCOL)
+            os.replace(tmp, cache_path)
+            size_mb = cache_path.stat().st_size / 2**20
+            print(f"[+] Cached decoded images ({size_mb:.0f} MB) -> {cache_path}")
+        except Exception as exc:  # a cache is an optimisation; never fail the run for it
+            print(f"[!] Could not write preload cache ({exc}); continuing without it.")
 
     def _scan_images(self):
         valid_exts = {".jpg", ".jpeg", ".png", ".bmp"}
@@ -195,17 +262,24 @@ class FoldDataset(Dataset):
 # -------------------------------------------------------------
 # Explicit per-model input resolution (the 224 resolution control must stay exactly 224).
 _INPUT_SIZES = {
-    # baselines
-    "convnext_tiny": 380, "convnext_nano": 380, "convnext_atto": 380, "convnext_tiny_224": 224,
-    "vit_small": 384, "swin_tiny": 224,
-    "efficientnet_b0": 224, "efficientnet_b1": 240, "efficientnet_b4": 380,
-    # hybrids
-    "aparnabindu": 380, "aparnabindu_nano": 380, "aparnabindu_atto": 380, "aparnabindu_vitinit": 380,
-    # prior-work re-creations
-    "festivalnet_style": 224, "kolamnetv2_style": 380,
-    # exotic designs
+    # baselines in the paper roster
+    "convnext_tiny": 380, "convnext_tiny_224": 224, "convnext_nano": 380,
+    "vit_small": 384, "efficientnet_b0": 224, "efficientnet_b4": 380,
+    # showcase hybrid
+    "kolam_hybrid": 380,
+    # prior-work re-implementations
+    # multiscale_dcca: 224 (its Fig. 1 grid starts at 224).  dcam_net: 380 because EfficientNet-B4
+    # is ImageNet-pretrained at 380; its 7x7 DCAM representation is enforced by adaptive pooling
+    # (Table 2), so the attention stage is the same at either resolution.
+    "multiscale_dcca": 224, "dcam_net": 380,
+    # in-house designs
     "sym_convnext": 380, "msstat_convnext": 380, "gabor_convnext": 380,
     "taxo_convnext": 380, "dca_convnext": 380, "kolamnext_full": 380,
+    # legacy names kept buildable for old notebooks / shell history
+    "festivalnet_style": 224, "kolamnetv2_style": 380,
+    "convnext_atto": 380, "efficientnet_b1": 240, "swin_tiny": 224,
+    "aparnabindu": 380, "aparnabindu_nano": 380, "aparnabindu_atto": 380,
+    "aparnabindu_vitinit": 380,
 }
 
 # timm model names for the plain baselines.
@@ -219,6 +293,8 @@ _TIMM_ALIASES = {
 
 # hybrid variants differ only by their backbone width.
 _HYBRID_BACKBONES = {
+    "kolam_hybrid": "convnext_tiny",
+    # legacy aliases (old result folders / shell history)
     "aparnabindu": "convnext_tiny", "aparnabindu_nano": "convnext_nano", "aparnabindu_atto": "convnext_atto",
 }
 
@@ -289,8 +365,8 @@ def _timm(name: str, num_classes: int, pretrained: bool) -> nn.Module:
 
 
 def build_model(model_name: str, num_classes: int, pretrained: bool = True) -> nn.Module:
-    name = model_name.lower()
-    # 1. custom / re-created architectures (see models/custom_models.py)
+    name = DEPRECATED_NAMES.get(model_name.lower(), model_name.lower())
+    # 1. custom / re-implemented architectures (see models/custom_models.py)
     custom = build_custom_model(name, num_classes, pretrained, HEAD_DROP, DROP_PATH)
     if custom is not None:
         return custom
@@ -439,6 +515,8 @@ def train_and_eval_fold(
     patience: int,
     min_delta: float,
     warmup_epochs: int,
+    ckpt_path: Path = None,
+    ckpt_every: int = 5,
 ) -> Dict:
     optimizer = build_optimizer(model, lr, head_lr_mult, weight_decay)
     scheduler = build_scheduler(optimizer, epochs, warmup_epochs)
@@ -448,8 +526,52 @@ def train_and_eval_fold(
     history = {"train_loss": [], "val_loss": [], "train_acc": [], "val_acc": [], "val_macro_f1": []}
     best_f1, best_epoch, best_weights, bad_epochs = None, 0, None, 0
     stopped_early = False
+    start_epoch = 1
 
-    for epoch in range(1, epochs + 1):
+    # Mid-fold resume: a Colab disconnect costs at most `ckpt_every` epochs of one fold.
+    if ckpt_path is not None and ckpt_path.exists():
+        try:
+            ckpt = torch.load(ckpt_path, map_location="cpu", weights_only=False)
+        except Exception as exc:
+            # A runtime killed mid-write (or a half-copied Drive file) leaves a truncated
+            # checkpoint; torch then raises EOFError. Start the fold fresh instead of dying.
+            print(f"  [!] Ignoring unreadable checkpoint {ckpt_path.name} ({type(exc).__name__}: {exc}); "
+                  f"starting fold {1} from scratch.")
+            try:
+                ckpt_path.unlink()
+            except OSError:
+                pass
+            ckpt = None
+        if ckpt is not None:
+            model.load_state_dict(ckpt["model"])
+            optimizer.load_state_dict(ckpt["optimizer"])
+            scheduler.load_state_dict(ckpt["scheduler"])
+            if scaler is not None and ckpt.get("scaler") is not None:
+                scaler.load_state_dict(ckpt["scaler"])
+            history = ckpt["history"]
+            best_f1, best_epoch = ckpt["best_f1"], ckpt["best_epoch"]
+            best_weights, bad_epochs = ckpt["best_weights"], ckpt["bad_epochs"]
+            start_epoch = int(ckpt["epoch"]) + 1
+            print(f"  [~] Resumed {ckpt_path.name}: epoch {ckpt['epoch']} already done, "
+                  f"best inner-val F1 {best_f1:.2f}; continuing at {start_epoch}/{epochs}")
+
+    def _save_ckpt():
+        if ckpt_path is None:
+            return
+        _atomic_torch_save({
+            "model": model.state_dict(),
+            "optimizer": optimizer.state_dict(),
+            "scheduler": scheduler.state_dict(),
+            "scaler": scaler.state_dict() if scaler is not None else None,
+            "epoch": epoch,
+            "history": history,
+            "best_f1": best_f1,
+            "best_epoch": best_epoch,
+            "best_weights": best_weights,
+            "bad_epochs": bad_epochs,
+        }, ckpt_path)
+
+    for epoch in range(start_epoch, epochs + 1):
         t0 = time.time()
         model.train()
         loss_sum, correct, total = 0.0, 0, 0
@@ -502,7 +624,11 @@ def train_and_eval_fold(
         if bad_epochs >= patience:
             stopped_early = True
             print(f"  [!] Early stopping at epoch {epoch}; restoring epoch {best_epoch}.")
+            _save_ckpt()
             break
+
+        if ckpt_path is not None and ckpt_every > 0 and epoch % ckpt_every == 0:
+            _save_ckpt()
 
     model.load_state_dict({k: v.to(device) for k, v in best_weights.items()})
 
@@ -703,10 +829,13 @@ def run_benchmark(
     workers: int = 2,
     pretrained: bool = True,
     save_weights: bool = False,
+    ckpt_every: int = 5,
     img_size: int = 380,
 ):
     if models_to_test is None:
         models_to_test = list(PAPER_ROSTER)
+    # Old names resolve to the canonical ones so folders, sizes and resume keys stay consistent.
+    models_to_test = [DEPRECATED_NAMES.get(str(m).lower(), m) for m in models_to_test]
 
     seed_everything(seed)
     out_path = Path(output_dir)
@@ -722,7 +851,7 @@ def run_benchmark(
     else:
         print(f"[*] Device: cpu | torch {torch.__version__} | protocol: {PROTOCOL_VERSION}")
         print("[!] No CUDA device: every epoch is ~30-70x slower than on a GPU. "
-              "A full 21-model x 5-fold run is not practical here.")
+              "A full 14-model x 5-fold run is not practical here.")
 
     dataset = KolamFullDataset(data_dir, img_size=img_size, preload=True)
     n_cls = len(dataset.classes)
@@ -796,6 +925,9 @@ def run_benchmark(
 
             if fold <= len(fold_metrics) and fold_file.exists():
                 print(f"[✓] Fold {fold}/{num_folds} already done; loading.")
+                stale = model_dir / f"fold_{fold}_last.pth"
+                if stale.exists():
+                    stale.unlink()
                 d = np.load(fold_file)
                 all_fold_cms.append(d["cm"])
                 if saved_feats is None:
@@ -825,7 +957,8 @@ def run_benchmark(
             res = train_and_eval_fold(
                 model, _loader(fit_idx, True), _loader(inner_idx, False), _loader(test_idx, False),
                 criterion, device, model_img_size, epochs, lr, head_lr_mult, weight_decay,
-                patience, min_delta, warmup_epochs)
+                patience, min_delta, warmup_epochs,
+                ckpt_path=model_dir / f"fold_{fold}_last.pth", ckpt_every=ckpt_every)
             m = res["metrics"]
             print(f"--> Fold {fold} held-out | Acc {m['accuracy']:.2f}% | Macro-F1 {m['macro_f1']:.2f}% "
                   f"| best epoch {m['best_epoch']}/{m['epochs_run']} run")
@@ -833,7 +966,8 @@ def run_benchmark(
             if fold == 1:
                 plot_learning_curves(res["history"], model_name, out_path / "learning_curves" / f"{model_name}.png", res["best_epoch"])
                 plot_roc_auc_curves(res["labels"], res["probs"], dataset.classes, model_name, out_path / "roc_auc" / f"{model_name}.png")
-                if "aparnabindu" in model_name.lower() and res["sample_tensor"] is not None:
+                if ("kolam_hybrid" in model_name.lower() or "aparnabindu" in model_name.lower()) \
+                        and res["sample_tensor"] is not None:
                     plot_attention_rollout_analysis(model, res["sample_tensor"], out_path / "attention_rollout_analysis.png")
                     generate_class_attention_maps(model, dataset, test_idx, dataset.classes, out_path / "attention_maps_3_per_class.png")
                 json.dump(res["history"], open(model_dir / "fold_1_history.json", "w"))
@@ -842,6 +976,10 @@ def run_benchmark(
                                 preds=res["preds"], probs=res["probs"], test_idx=test_idx)
             if save_weights:
                 torch.save(model.state_dict(), model_dir / f"model_fold_{fold}.pth")
+            # The fold is durable now; the mid-fold resume file is no longer needed.
+            resume_file = model_dir / f"fold_{fold}_last.pth"
+            if resume_file.exists():
+                resume_file.unlink()
 
             fold_metrics.append(m)
             all_fold_cms.append(res["cm"])
@@ -888,7 +1026,7 @@ def run_benchmark(
                 f.write(f"{c},{int(avg_cm[i].sum())},{prec[i]:.4f},{rec[i]:.4f},{f1[i]:.4f}\n")
 
     (out_path / "benchmark_summary.json").write_text(json.dumps(all_results, indent=2), encoding="utf-8")
-    md_table = generate_markdown_table(all_results)
+    md_table = generate_markdown_table(all_results, num_folds)
     (out_path / "benchmark_table.md").write_text(md_table, encoding="utf-8")
     print("\n" + md_table)
     generate_tsne_plot(tsne_data, dataset.classes, out_path)
@@ -900,9 +1038,9 @@ def run_benchmark(
     return all_results
 
 
-def generate_markdown_table(results: Dict[str, dict]) -> str:
+def generate_markdown_table(results: Dict[str, dict], num_folds: int = 5) -> str:
     lines = [
-        "### Nested 5-Fold Cross-Validation (held-out folds, mean ± std over folds)",
+        f"### Nested {num_folds}-Fold Cross-Validation (held-out folds, mean ± std over folds)",
         "",
         "| Architecture | Res | Params (M) | Latency (ms) | Accuracy (%) | Macro F1 | Macro P | Macro R | Weighted F1 | Weighted P | Weighted R | Macro AUC | Best epoch |",
         "| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |",
@@ -1024,7 +1162,9 @@ if __name__ == "__main__":
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--groups_json", type=str, default=None, help="Output of kolam_pipeline.duplicates.check_duplicates (duplicate-aware splits)")
     ap.add_argument("--workers", type=int, default=2)
-    ap.add_argument("--save_weights", action="store_true")
+    ap.add_argument("--save_weights", action="store_true", help="Keep per-fold final model weights")
+    ap.add_argument("--ckpt_every", type=int, default=5,
+                    help="Write a mid-fold resume checkpoint every N epochs (0 disables)")
     ap.add_argument("--no_pretrained", action="store_true", help="Smoke tests only (no weight download)")
     ap.add_argument("--require_cuda", action="store_true",
                     help="Refuse to start without a GPU (a 21-model x 5-fold run takes days on CPU)")
@@ -1043,5 +1183,5 @@ if __name__ == "__main__":
         min_delta=args.min_delta,
         warmup_epochs=args.warmup_epochs, val_frac=args.val_frac, seed=args.seed,
         groups_json=args.groups_json, workers=args.workers, pretrained=not args.no_pretrained,
-        save_weights=args.save_weights,
+        save_weights=args.save_weights, ckpt_every=args.ckpt_every,
     )

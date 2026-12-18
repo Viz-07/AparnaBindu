@@ -1,0 +1,14 @@
+model,reference,delta_macro_f1,ci_lo,ci_hi,delta_accuracy,mcnemar_b,mcnemar_c,mcnemar_p,holm_p,verdict
+convnext_nano,convnext_tiny,0.8982,-0.4557,2.2329,1.2052,153,192,0.0406158,0.203079,no reliable difference
+convnext_tiny_224,convnext_tiny,-1.9181,-3.4019,-0.5038,-1.0507,208,174,0.0911985,0.331852,no reliable difference
+dca_convnext,convnext_tiny,1.4151,0.1866,2.6667,1.5142,131,180,0.00640016,0.0448011,better than reference
+dcam_net,convnext_tiny,-9.0843,-10.8267,-7.3354,-7.3239,412,175,5.14305e-23,5.65735e-22,worse than reference
+efficientnet_b0,convnext_tiny,-22.4987,-24.4237,-20.6557,-19.4067,759,131,3.41942e-108,4.10331e-107,worse than reference
+efficientnet_b4,convnext_tiny,-8.7184,-10.4744,-7.0963,-6.8912,385,162,6.01794e-22,6.01794e-21,worse than reference
+gabor_convnext,convnext_tiny,1.3397,0.0473,2.6208,1.3597,127,171,0.0126108,0.075665,no reliable difference
+kolam_hybrid,convnext_tiny,-0.2763,-1.6726,1.1354,-0.1854,185,179,0.79331,0.79331,no reliable difference
+msstat_convnext,convnext_tiny,2.0043,0.7900,3.2766,1.7305,124,180,0.00156529,0.0125224,better than reference
+multiscale_dcca,convnext_tiny,-60.8632,-62.6738,-58.9847,-56.8603,1896,56,0,0,worse than reference
+sym_convnext,convnext_tiny,1.2888,-0.0158,2.6687,1.0198,154,187,0.082963,0.331852,no reliable difference
+taxo_convnext,convnext_tiny,0.7776,-0.5933,2.2553,0.9271,168,198,0.129443,0.331852,no reliable difference
+vit_small,convnext_tiny,-5.1418,-6.8158,-3.5335,-3.8010,306,183,2.93366e-08,2.6403e-07,worse than reference

@@ -66,6 +66,10 @@ def main():
     ap.add_argument("--skip_benchmark", action="store_true",
                     help="Skip the (GPU) training step; only re-run the CPU analyses")
     ap.add_argument("--no_pretrained", action="store_true", help="Smoke test only (no weight download)")
+    ap.add_argument("--no_save_weights", action="store_true",
+                    help="Do not keep per-fold final weights (mid-fold resume checkpoints are always written)")
+    ap.add_argument("--ckpt_every", type=int, default=5,
+                    help="Mid-fold resume checkpoint interval in epochs (0 disables)")
     ap.add_argument("--require_cuda", action="store_true",
                     help="Fail fast instead of training on CPU (use whenever --skip_benchmark is off)")
     args = ap.parse_args()
@@ -89,9 +93,12 @@ def main():
                      "    reports cuda=None even on a GPU machine).")
         bench = ["kolam_pipeline.benchmark.kfold_benchmark", "--data_dir", args.data_dir,
                  "--output_dir", out, "--groups_json", out / "duplicate_groups.json",
-                 "--models", *args.models, "--folds", args.folds]
+                 "--models", *args.models, "--folds", args.folds,
+                 "--ckpt_every", args.ckpt_every]
         if args.no_pretrained:
             bench.append("--no_pretrained")
+        if not args.no_save_weights:
+            bench.append("--save_weights")
         if args.require_cuda:
             bench.append("--require_cuda")
         run(*bench)
