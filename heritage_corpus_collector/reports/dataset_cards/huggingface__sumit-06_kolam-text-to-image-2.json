@@ -1,0 +1,65 @@
+{
+  "repo_id": "sumit-06/kolam-text-to-image-2",
+  "sha": "3be59948831b30fa91f710863d8562263b97a387",
+  "card_data": {
+    "dataset_info": {
+      "features": [
+        {
+          "name": "image",
+          "dtype": "image"
+        },
+        {
+          "name": "text",
+          "dtype": "string"
+        }
+      ],
+      "splits": [
+        {
+          "name": "train",
+          "num_bytes": 258170,
+          "num_examples": 9
+        },
+        {
+          "name": "validation",
+          "num_bytes": 57055,
+          "num_examples": 2
+        }
+      ],
+      "download_size": 295037,
+      "dataset_size": 315225
+    },
+    "configs": [
+      {
+        "config_name": "default",
+        "data_files": [
+          {
+            "split": "train",
+            "path": "data/train-*"
+          },
+          {
+            "split": "validation",
+            "path": "data/validation-*"
+          }
+        ]
+      }
+    ]
+  },
+  "tags": [
+    "size_categories:n<1K",
+    "format:parquet",
+    "format:optimized-parquet",
+    "modality:image",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:polars",
+    "library:mlcroissant",
+    "region:us"
+  ],
+  "downloads": 5,
+  "author": "sumit-06",
+  "last_modified": "2025-09-21 18:40:11+00:00",
+  "citation": "",
+  "readme": "---\ndataset_info:\n  features:\n  - name: image\n    dtype: image\n  - name: text\n    dtype: string\n  splits:\n  - name: train\n    num_bytes: 258170\n    num_examples: 9\n  - name: validation\n    num_bytes: 57055\n    num_examples: 2\n  download_size: 295037\n  dataset_size: 315225\nconfigs:\n- config_name: default\n  data_files:\n  - split: train\n    path: data/train-*\n  - split: validation\n    path: data/validation-*\n---\n",
+  "saved": "2026-12-25T13:45:38Z"
+}

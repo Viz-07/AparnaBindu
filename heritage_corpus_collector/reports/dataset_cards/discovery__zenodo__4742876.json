@@ -1,0 +1,172 @@
+{
+  "created": "2021-05-07T17:51:48.674391+00:00",
+  "modified": "2024-07-19T03:51:22.951836+00:00",
+  "id": 4742876,
+  "conceptrecid": "4742875",
+  "doi": "10.5281/zenodo.4742876",
+  "conceptdoi": "10.5281/zenodo.4742875",
+  "doi_url": "https://doi.org/10.5281/zenodo.4742876",
+  "metadata": {
+    "title": "FIGURE 4 in Geographical distribution of Emesis Fabricius (Lepidoptera: Riodinidae) in Mexico: Updated checklist and temporal patterns",
+    "doi": "10.5281/zenodo.4742876",
+    "publication_date": "2021-04-23",
+    "description": "FIGURE 4. Geographic distribution of Emesis (Mandania) mandana furor in Mexico. Specimens in dorsal (left) and ventral (right) views.",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Trujano-Ortega, Marysol",
+        "affiliation": null
+      },
+      {
+        "name": "Callaghan, Curtis J.",
+        "affiliation": null
+      },
+      {
+        "name": "Arellano-Covarrubias, Arturo",
+        "affiliation": null
+      },
+      {
+        "name": "Luis-Martínez, Armando",
+        "affiliation": null
+      },
+      {
+        "name": "Ávalos-Hernández, Omar",
+        "affiliation": null
+      },
+      {
+        "name": "Llorente-Bousquets, Jorge",
+        "affiliation": null
+      }
+    ],
+    "keywords": [
+      "Biodiversity",
+      "Taxonomy"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "10.11646/zootaxa.4964.3.1",
+        "relation": "isPartOf",
+        "resource_type": "publication-article",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "urn:lsid:plazi.org:pub:35029D68CF255B61FFB4FFC6FFD85976",
+        "relation": "isPartOf",
+        "resource_type": "publication-article",
+        "scheme": "lsid"
+      },
+      {
+        "identifier": "https://zenodo.org/record/4742868",
+        "relation": "isPartOf",
+        "resource_type": "publication-article",
+        "scheme": "url"
+      }
+    ],
+    "resource_type": {
+      "title": "Figure",
+      "type": "image",
+      "subtype": "figure"
+    },
+    "journal": {
+      "issue": "3",
+      "pages": "401-442",
+      "title": "Zootaxa",
+      "volume": "4964"
+    },
+    "license": {
+      "id": "notspecified"
+    },
+    "communities": [
+      {
+        "id": "biosyslit"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "4742875"
+          }
+        }
+      ]
+    },
+    "notes": "Published as part of <i>Trujano-Ortega, Marysol, Callaghan, Curtis J., Arellano-Covarrubias, Arturo, Luis-Martínez, Armando, Ávalos-Hernández, Omar &amp; Llorente-Bousquets, Jorge, 2021, Geographical distribution of Emesis Fabricius (Lepidoptera: Riodinidae) in Mexico: Updated checklist and temporal patterns, pp. 401-442 in Zootaxa 4964 (3)</i> on page 410, DOI: 10.11646/zootaxa.4964.3.1, <a href=\"http://zenodo.org/record/4742868\">http://zenodo.org/record/4742868</a>"
+  },
+  "title": "FIGURE 4 in Geographical distribution of Emesis Fabricius (Lepidoptera: Riodinidae) in Mexico: Updated checklist and temporal patterns",
+  "links": {
+    "self": "https://zenodo.org/api/records/4742876",
+    "self_html": "https://zenodo.org/records/4742876",
+    "preview_html": "https://zenodo.org/records/4742876?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.4742876",
+    "self_doi": "https://doi.org/10.5281/zenodo.4742876",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.4742876",
+    "reserve_doi": "https://zenodo.org/api/records/4742876/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/4742875",
+    "parent_html": "https://zenodo.org/records/4742875",
+    "parent_doi": "https://doi.org/10.5281/zenodo.4742875",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.4742875",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:4742876/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:4742876/sequence/default",
+    "files": "https://zenodo.org/api/records/4742876/files",
+    "media_files": "https://zenodo.org/api/records/4742876/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:4742876:figure.png/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:4742876:figure.png/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:4742876:figure.png/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:4742876:figure.png/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:4742876:figure.png/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:4742876:figure.png/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/4742876/versions/latest",
+    "latest_html": "https://zenodo.org/records/4742876/latest",
+    "versions": "https://zenodo.org/api/records/4742876/versions",
+    "draft": "https://zenodo.org/api/records/4742876/draft",
+    "access_links": "https://zenodo.org/api/records/4742876/access/links",
+    "access_grants": "https://zenodo.org/api/records/4742876/access/grants",
+    "access_users": "https://zenodo.org/api/records/4742876/access/users",
+    "access_request": "https://zenodo.org/api/records/4742876/access/request",
+    "access": "https://zenodo.org/api/records/4742876/access",
+    "communities": "https://zenodo.org/api/records/4742876/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/4742876/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/4742876/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/4742876/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/4742876/quota-increase",
+    "requests": "https://zenodo.org/api/records/4742876/requests"
+  },
+  "updated": "2024-07-19T03:51:22.951836+00:00",
+  "recid": "4742876",
+  "revision": 4,
+  "files": [
+    {
+      "id": "5671adfb-ba5b-4458-afbf-76973e1a1d5a",
+      "key": "figure.png",
+      "size": 1069043,
+      "checksum": "md5:e5e0f53c93221cc10d97995d59719a95",
+      "links": {
+        "self": "https://zenodo.org/api/records/4742876/files/figure.png/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "1161"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 16,
+    "unique_downloads": 16,
+    "views": 56,
+    "unique_views": 56,
+    "version_downloads": 16,
+    "version_unique_downloads": 16,
+    "version_unique_views": 56,
+    "version_views": 56
+  },
+  "state": "done",
+  "submitted": true
+}

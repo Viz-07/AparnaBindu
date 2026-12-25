@@ -1,0 +1,42 @@
+{
+  "ref": "ashish369/rangoli-images",
+  "metadata": {
+    "info": {
+      "datasetId": 1305102,
+      "datasetSlug": "rangoli-images",
+      "ownerUser": "ashish369",
+      "usabilityRating": 0.4375,
+      "totalViews": 1455,
+      "totalVotes": 2,
+      "totalDownloads": 154,
+      "title": "rangoli_images",
+      "subtitle": "collection of handmade rangoli images (256x256)",
+      "description": "",
+      "keywords": [
+        "culture and humanities",
+        "india",
+        "religion and belief systems",
+        "image",
+        "holidays and cultural events"
+      ],
+      "licenses": [
+        {
+          "name": "unknown"
+        }
+      ],
+      "expectedUpdateFrequency": "not specified",
+      "userSpecifiedSources": "scrapped from image search engines"
+    }
+  },
+  "title": "rangoli_images",
+  "subtitle": "collection of handmade rangoli images (256x256)",
+  "license_name": "Unknown",
+  "total_bytes": 544352673,
+  "last_updated": "2021-04-29 16:06:29.047000",
+  "usability_rating": 0.4375,
+  "download_count": 154,
+  "creator_name": "ashish",
+  "url": "https://www.kaggle.com/datasets/ashish369/rangoli-images",
+  "current_version_number": 1,
+  "saved": "2026-12-25T14:05:58Z"
+}

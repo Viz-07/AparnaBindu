@@ -1,0 +1,142 @@
+{
+  "created": "2026-06-29T22:29:05.809089+00:00",
+  "modified": "2026-06-29T22:29:06.187903+00:00",
+  "id": 21048530,
+  "conceptrecid": "21048529",
+  "doi": "10.5281/zenodo.21048530",
+  "conceptdoi": "10.5281/zenodo.21048529",
+  "doi_url": "https://doi.org/10.5281/zenodo.21048530",
+  "metadata": {
+    "title": "The Journey of Braj Sanjhi: From Stencils to Chords",
+    "doi": "10.5281/zenodo.21048530",
+    "publication_date": "2026-06-30",
+    "description": "<p class=\"MsoNormal\"><span>Sanjhi is a distinctive ritual and artistic tradition of the Braj region that integrates visual art, literature, music as devotional practice. Originating from folk customs associated with unmarried girls during Pitra Paksha and later refined within the Vaishnava temple tradition (includes variation as jal sanjhi, pushp sanjhi, rang sanjhi and rhythmic devotional poetry), Sanjhi evolved into a sophisticated form of stencil-based devotional art centered on the divine pastimes of Radha and Krishna. This paper look into the historical development, cultural significance, and artistic diversity of Braj Sanjhi through its folk and temple manifestations. Drawing upon manuscripts, literary sources, field interviews, and temple traditions, the study explores the various forms of Sanjhi, including Gobar Sanjhi, Pushp Sanjhi, Rang Sanjhi, and Jal Sanjhi. It further highlights the close relationship between Sanjhi and Braj Bhasha literature, and Samaj Gayan (the musical representation of sanjhi), demonstrating how the tradition functions as a synthesis of visual and performing arts. The paper also includes the geographical spread of Sanjhi beyond Braj and discusses contemporary challenges posed by modernization and commercialization. This paper underscores its importance as a living expression of Braj's religious, artistic, and cultural identity.</span></p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Maheshwari, Pragya",
+        "affiliation": "Research Scholar, Department of History, CCS University, Meerut."
+      },
+      {
+        "name": "Sharma, Krishna Kant",
+        "affiliation": "Prof. & Head, Department of History, CCS University, Meerut"
+      }
+    ],
+    "keywords": [
+      "Sanjhi, Stencil Art, Braj, Lord Krishna, Indian Folk Art, Ritual Art, Devotional Music."
+    ],
+    "dates": [
+      {
+        "type": "issued",
+        "description": "Published"
+      }
+    ],
+    "references": [
+      "•\tInterview: Shri Vibhu Bhatt (Goswami and Sanjhi Artist), Raghunath Bhatt Goswami Peeth, Bhatt ji Temple, Vrindavan on 04/07/2025 •\tManuscript:  \tNagridas (Sawant Singh) ki Vaani, Vrindavan Research Institute, Vrindavan \tVarshotsav ke pad by Surdas Ji, Yashoda Nandan Temple, Vrindavan \tSanjhi Padawali by Biharindas ji, Radha Vallabh Temple, Vrindavan •\tAgarwal, R. N., & Bansal, N. C. (n.d.). Braj ki lok gathaen aur katha geet (Part II). •\tBhatiya, H. N. (n.d.). Braj lok kala. p. 117 •\tBhatiya, M. S. (n.d.). Lok kala sanjhi: Anek roop anek kathaen. •\tBiharindas. (n.d.). Sanjhi padawali [Manuscript]. Radha Vallabh Temple, Vrindavan. •\tMeetal, P. D. (n.d.). Sanjhi ka lokotsav. Braj Sanskriti Sodh Sansthan, Vrindavan. •\tNagridas (Sawant Singh). (n.d.). Nagridas ki vaani [Manuscript]. Vrindavan Research Institute, Vrindavan. •\tSharma, M. N. (n.d.). Braj ki sanjhi. Vrindavan Shodh Sansthan, Vrindavan. •\tSurdas. (n.d.). Sanjhi leela. •\tSurdas. (n.d.). Varshotsav ke pad [Manuscript]. Yashoda Nandan Temple, Vrindavan."
+    ],
+    "language": "eng",
+    "custom": {
+      "code:codeRepository": "https://www.cognitivethinking.in/"
+    },
+    "resource_type": {
+      "title": "Journal article",
+      "type": "publication",
+      "subtype": "article"
+    },
+    "journal": {
+      "issue": "2",
+      "pages": "301-310",
+      "title": "Cognitive Thinking: An International Journal of Interdisciplinary Studies",
+      "volume": "2"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "21048529"
+          }
+        }
+      ]
+    }
+  },
+  "title": "The Journey of Braj Sanjhi: From Stencils to Chords",
+  "links": {
+    "self": "https://zenodo.org/api/records/21048530",
+    "self_html": "https://zenodo.org/records/21048530",
+    "preview_html": "https://zenodo.org/records/21048530?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.21048530",
+    "self_doi": "https://doi.org/10.5281/zenodo.21048530",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.21048530",
+    "reserve_doi": "https://zenodo.org/api/records/21048530/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/21048529",
+    "parent_html": "https://zenodo.org/records/21048529",
+    "parent_doi": "https://doi.org/10.5281/zenodo.21048529",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.21048529",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:21048530/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:21048530/sequence/default",
+    "files": "https://zenodo.org/api/records/21048530/files",
+    "media_files": "https://zenodo.org/api/records/21048530/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:21048530:43.%20The-Journey-of-Braj-Sanjhi-From-Stencils-to-Chords.pdf/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:21048530:43.%20The-Journey-of-Braj-Sanjhi-From-Stencils-to-Chords.pdf/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:21048530:43.%20The-Journey-of-Braj-Sanjhi-From-Stencils-to-Chords.pdf/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:21048530:43.%20The-Journey-of-Braj-Sanjhi-From-Stencils-to-Chords.pdf/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:21048530:43.%20The-Journey-of-Braj-Sanjhi-From-Stencils-to-Chords.pdf/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:21048530:43.%20The-Journey-of-Braj-Sanjhi-From-Stencils-to-Chords.pdf/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/21048530/versions/latest",
+    "latest_html": "https://zenodo.org/records/21048530/latest",
+    "versions": "https://zenodo.org/api/records/21048530/versions",
+    "draft": "https://zenodo.org/api/records/21048530/draft",
+    "access_links": "https://zenodo.org/api/records/21048530/access/links",
+    "access_grants": "https://zenodo.org/api/records/21048530/access/grants",
+    "access_users": "https://zenodo.org/api/records/21048530/access/users",
+    "access_request": "https://zenodo.org/api/records/21048530/access/request",
+    "access": "https://zenodo.org/api/records/21048530/access",
+    "communities": "https://zenodo.org/api/records/21048530/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/21048530/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/21048530/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/21048530/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/21048530/quota-increase",
+    "requests": "https://zenodo.org/api/records/21048530/requests"
+  },
+  "updated": "2026-06-29T22:29:06.187903+00:00",
+  "recid": "21048530",
+  "revision": 4,
+  "files": [
+    {
+      "id": "593f6565-c8f1-4a13-83f9-064412a328a0",
+      "key": "43. The-Journey-of-Braj-Sanjhi-From-Stencils-to-Chords.pdf",
+      "size": 1588688,
+      "checksum": "md5:7bc6f86321de6bf1ffc010ade09deb6c",
+      "links": {
+        "self": "https://zenodo.org/api/records/21048530/files/43.%20The-Journey-of-Braj-Sanjhi-From-Stencils-to-Chords.pdf/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "1349335"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 158,
+    "unique_downloads": 123,
+    "views": 151,
+    "unique_views": 136,
+    "version_downloads": 158,
+    "version_unique_downloads": 123,
+    "version_unique_views": 136,
+    "version_views": 151
+  },
+  "state": "done",
+  "submitted": true
+}

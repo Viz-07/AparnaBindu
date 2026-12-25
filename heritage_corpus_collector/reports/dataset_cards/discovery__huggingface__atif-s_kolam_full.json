@@ -1,0 +1,16 @@
+{
+  "platform": "huggingface",
+  "id": "atif-s/kolam_full",
+  "title": "atif-s/kolam_full",
+  "licence": "afl-3.0",
+  "bytes": "",
+  "url": "https://huggingface.co/datasets/atif-s/kolam_full",
+  "matched_term": "kolam",
+  "text_match": true,
+  "reason": "kolam in dataset id",
+  "updated": "2025-09-27 11:31:34+00:00",
+  "subtitle": "",
+  "sample_files": ".gitattributes | README.md | butterfly | geometric | kamal",
+  "n_files": 9,
+  "has_images": false
+}

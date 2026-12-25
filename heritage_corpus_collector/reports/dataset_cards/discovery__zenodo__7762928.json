@@ -1,0 +1,132 @@
+{
+  "created": "2023-03-25T04:11:17.036628+00:00",
+  "modified": "2024-07-12T10:42:53.789477+00:00",
+  "id": 7762928,
+  "conceptrecid": "7762927",
+  "doi": "10.5281/zenodo.7762928",
+  "conceptdoi": "10.5281/zenodo.7762927",
+  "doi_url": "https://doi.org/10.5281/zenodo.7762928",
+  "metadata": {
+    "title": "History and Traditional Art of Avarani Ananthanarayana Perumal Temple: A Field Study",
+    "doi": "10.5281/zenodo.7762928",
+    "publication_date": "2023-03-23",
+    "description": "<p>Avarani Ananta Narayana Perumal Temple, also known as Aparanathari, is located in the Nagapattinam district of Tamil Nadu. The complete structure and history of the temple have been highlighted based on the field survey conducted in the temple. The name of Perumal who is the source here is Ananta Narayana Perumal. The Goddess is seated in a separate shrine in the Alankaravallithayar temple. It can be known through the inscriptions that kings such as Kulothungan II, Rajarajan II, Kulothungan III, Rajarajan III, Sadayavarma Kulasekaran, Tippayya Devamakarayar, etc. were involved in the restoration of this temple. This place is the place where Alvars studied. The founder of the temple is depicted in the Anantasayana Kolam. But unlike any other temple, the deity&#39;s face is laid down in a way that faces the devotees instead of looking at the sky. The article discusses in detail the features of this temple and the Tamil Traditional architecture. The internal and external structures of the temple, the gate, and all the structures have been accurately measured and recorded in the field survey. These findings make this article very useful for those who do further research on the architecture and sculpture of this temple.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Dr. A. Raja",
+        "affiliation": "Head, Department of Museum, Tamil University, Thanjavur, India",
+        "orcid": "0000-0001-8820-2413"
+      }
+    ],
+    "keywords": [
+      "Avarani Perumal Temple",
+      "Temple History",
+      "Traditional Arts",
+      "Fieldwork and Temple studies",
+      "Temple documentation",
+      "Cholas land measurements"
+    ],
+    "language": "tam",
+    "resource_type": {
+      "title": "Journal article",
+      "type": "publication",
+      "subtype": "article"
+    },
+    "journal": {
+      "issue": "1",
+      "pages": "102-112",
+      "title": "Maayan International Journal of Tamil Research (MIJTR)",
+      "volume": "3"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "7762927"
+          }
+        }
+      ]
+    }
+  },
+  "title": "History and Traditional Art of Avarani Ananthanarayana Perumal Temple: A Field Study",
+  "links": {
+    "self": "https://zenodo.org/api/records/7762928",
+    "self_html": "https://zenodo.org/records/7762928",
+    "preview_html": "https://zenodo.org/records/7762928?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.7762928",
+    "self_doi": "https://doi.org/10.5281/zenodo.7762928",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.7762928",
+    "reserve_doi": "https://zenodo.org/api/records/7762928/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/7762927",
+    "parent_html": "https://zenodo.org/records/7762927",
+    "parent_doi": "https://doi.org/10.5281/zenodo.7762927",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.7762927",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:7762928/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:7762928/sequence/default",
+    "files": "https://zenodo.org/api/records/7762928/files",
+    "media_files": "https://zenodo.org/api/records/7762928/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:7762928:MIJTR-2583-0449-MTP0089.pdf/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:7762928:MIJTR-2583-0449-MTP0089.pdf/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:7762928:MIJTR-2583-0449-MTP0089.pdf/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:7762928:MIJTR-2583-0449-MTP0089.pdf/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:7762928:MIJTR-2583-0449-MTP0089.pdf/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:7762928:MIJTR-2583-0449-MTP0089.pdf/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/7762928/versions/latest",
+    "latest_html": "https://zenodo.org/records/7762928/latest",
+    "versions": "https://zenodo.org/api/records/7762928/versions",
+    "draft": "https://zenodo.org/api/records/7762928/draft",
+    "access_links": "https://zenodo.org/api/records/7762928/access/links",
+    "access_grants": "https://zenodo.org/api/records/7762928/access/grants",
+    "access_users": "https://zenodo.org/api/records/7762928/access/users",
+    "access_request": "https://zenodo.org/api/records/7762928/access/request",
+    "access": "https://zenodo.org/api/records/7762928/access",
+    "communities": "https://zenodo.org/api/records/7762928/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/7762928/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/7762928/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/7762928/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/7762928/quota-increase",
+    "requests": "https://zenodo.org/api/records/7762928/requests"
+  },
+  "updated": "2024-07-12T10:42:53.789477+00:00",
+  "recid": "7762928",
+  "revision": 5,
+  "files": [
+    {
+      "id": "e7cdf60a-e7d8-4507-a3bc-4a39d2de6ff7",
+      "key": "MIJTR-2583-0449-MTP0089.pdf",
+      "size": 1083269,
+      "checksum": "md5:3f4e904ec8d327ba5d88de3e2b3ecf1f",
+      "links": {
+        "self": "https://zenodo.org/api/records/7762928/files/MIJTR-2583-0449-MTP0089.pdf/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "447819"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 323,
+    "unique_downloads": 276,
+    "views": 1263,
+    "unique_views": 1240,
+    "version_downloads": 323,
+    "version_unique_downloads": 276,
+    "version_unique_views": 1240,
+    "version_views": 1263
+  },
+  "state": "done",
+  "submitted": true
+}

@@ -1,0 +1,102 @@
+# Search vocabulary for the Kolam family of floor / threshold art.
+# Used by discover_commons_categories.py, discover_datasets.py and build_sources.py.
+#
+# Each entry: term, lang (ISO-ish), art_form, region, and where it is used.
+#   ambiguous: true -> the bare word has other meanings (e.g. Indonesian/Malay "kolam" = pond/pool);
+#                      only used for full-text search together with a qualifier, never alone.
+# Add terms freely; re-run build_sources.py to regenerate config/sources.yaml.
+
+terms:
+  # ---- Tamil Nadu / Kolam -------------------------------------------------------------
+  - {term: "kolam rangoli",        lang: en, art_form: Kolam,   region: Tamil Nadu}
+  - {term: "kolam design",         lang: en, art_form: Kolam,   region: Tamil Nadu}
+  - {term: "kolam tamil",          lang: en, art_form: Kolam,   region: Tamil Nadu}
+  - {term: "kolam india",          lang: en, art_form: Kolam,   region: Tamil Nadu}
+  - {term: "kolam chennai",        lang: en, art_form: Kolam,   region: Tamil Nadu}
+  - {term: "kolam madurai",        lang: en, art_form: Kolam,   region: Tamil Nadu}
+  - {term: "kolam mylapore",       lang: en, art_form: Kolam,   region: Tamil Nadu}
+  - {term: "kolam pongal",         lang: en, art_form: Kolam,   region: Tamil Nadu}
+  - {term: "pongal kolam",         lang: en, art_form: Kolam,   region: Tamil Nadu}
+  - {term: "margazhi kolam",       lang: en, art_form: Kolam,   region: Tamil Nadu}
+  - {term: "pulli kolam",          lang: en, art_form: Kolam,   region: Tamil Nadu}
+  - {term: "sikku kolam",          lang: en, art_form: Kolam,   region: Tamil Nadu}
+  - {term: "kambi kolam",          lang: en, art_form: Kolam,   region: Tamil Nadu}
+  - {term: "padi kolam",           lang: en, art_form: Kolam,   region: Tamil Nadu}
+  - {term: "neli kolam",           lang: en, art_form: Kolam,   region: Tamil Nadu}
+  - {term: "kolam dots",           lang: en, art_form: Kolam,   region: Tamil Nadu}
+  - {term: "kolam threshold",      lang: en, art_form: Kolam,   region: Tamil Nadu}
+  - {term: "rice flour kolam",     lang: en, art_form: Kolam,   region: Tamil Nadu}
+  - {term: "deepavali kolam",      lang: en, art_form: Kolam,   region: Tamil Nadu}
+  - {term: "karthigai deepam kolam", lang: en, art_form: Kolam, region: Tamil Nadu}
+  - {term: "kolam",                lang: en, art_form: Kolam,   region: Tamil Nadu, ambiguous: true}
+  - {term: "கோலம்",                lang: ta, art_form: Kolam,   region: Tamil Nadu}
+  - {term: "புள்ளி கோலம்",          lang: ta, art_form: Kolam,   region: Tamil Nadu}
+  - {term: "மார்கழி கோலம்",         lang: ta, art_form: Kolam,   region: Tamil Nadu}
+  - {term: "பொங்கல் கோலம்",         lang: ta, art_form: Kolam,   region: Tamil Nadu}
+  - {term: "ரங்கோலி",               lang: ta, art_form: Rangoli, region: Tamil Nadu}
+  # ---- Andhra Pradesh / Telangana -----------------------------------------------------
+  - {term: "muggu",                lang: en, art_form: Muggu,   region: Andhra Pradesh/Telangana}
+  - {term: "muggulu",              lang: en, art_form: Muggu,   region: Andhra Pradesh/Telangana}
+  - {term: "sankranti muggulu",    lang: en, art_form: Muggu,   region: Andhra Pradesh/Telangana}
+  - {term: "rangavalli",           lang: en, art_form: Rangavalli, region: Andhra Pradesh/Telangana}
+  - {term: "ముగ్గు",                 lang: te, art_form: Muggu,   region: Andhra Pradesh/Telangana}
+  - {term: "ముగ్గులు",                lang: te, art_form: Muggu,   region: Andhra Pradesh/Telangana}
+  - {term: "రంగవల్లి",               lang: te, art_form: Rangavalli, region: Andhra Pradesh/Telangana}
+  # ---- Karnataka ----------------------------------------------------------------------
+  - {term: "rangole",              lang: en, art_form: Rangoli, region: Karnataka}
+  - {term: "ರಂಗೋಲಿ",                lang: kn, art_form: Rangoli, region: Karnataka}
+  - {term: "ರಂಗವಲ್ಲಿ",               lang: kn, art_form: Rangavalli, region: Karnataka}
+  # ---- Kerala -------------------------------------------------------------------------
+  - {term: "pookalam",             lang: en, art_form: Pookalam, region: Kerala}
+  - {term: "pookkalam",            lang: en, art_form: Pookalam, region: Kerala}
+  - {term: "athapookalam",         lang: en, art_form: Pookalam, region: Kerala}
+  - {term: "onam pookalam",        lang: en, art_form: Pookalam, region: Kerala}
+  - {term: "പൂക്കളം",               lang: ml, art_form: Pookalam, region: Kerala}
+  - {term: "അത്തപ്പൂക്കളം",          lang: ml, art_form: Pookalam, region: Kerala}
+  - {term: "കോലം",                  lang: ml, art_form: Kolam,    region: Kerala}
+  # ---- Maharashtra / Gujarat / North & Central India ---------------------------------
+  - {term: "rangoli",              lang: en, art_form: Rangoli, region: India}
+  - {term: "rangoli design",       lang: en, art_form: Rangoli, region: India}
+  - {term: "diwali rangoli",       lang: en, art_form: Rangoli, region: India}
+  - {term: "sanskar bharati rangoli", lang: en, art_form: Rangoli, region: Maharashtra}
+  - {term: "flower rangoli",       lang: en, art_form: Rangoli, region: India}
+  - {term: "रंगोली",                lang: hi, art_form: Rangoli, region: India}
+  - {term: "रांगोळी",               lang: mr, art_form: Rangoli, region: Maharashtra}
+  - {term: "રંગોળી",                lang: gu, art_form: Rangoli, region: Gujarat}
+  - {term: "mandana painting",     lang: en, art_form: Mandana, region: Rajasthan/Madhya Pradesh}
+  - {term: "mandana art",          lang: en, art_form: Mandana, region: Rajasthan/Madhya Pradesh}
+  - {term: "मांडना",                lang: hi, art_form: Mandana, region: Rajasthan/Madhya Pradesh}
+  - {term: "chowk purana",         lang: en, art_form: Chowk Purana, region: Uttar Pradesh/Punjab}
+  - {term: "chowk poorana",        lang: en, art_form: Chowk Purana, region: Uttar Pradesh/Punjab}
+  - {term: "sanjhi",               lang: en, art_form: Sanjhi,  region: Uttar Pradesh/Haryana}
+  - {term: "aipan",                lang: en, art_form: Aipan,   region: Uttarakhand}
+  - {term: "ऐपण",                  lang: hi, art_form: Aipan,   region: Uttarakhand}
+  - {term: "aripan",               lang: en, art_form: Aripan,  region: Bihar (Mithila)}
+  - {term: "aripana",              lang: en, art_form: Aripan,  region: Bihar (Mithila)}
+  - {term: "अरिपन",                 lang: hi, art_form: Aripan,  region: Bihar (Mithila)}
+  # ---- East India ---------------------------------------------------------------------
+  - {term: "alpana",               lang: en, art_form: Alpona,  region: West Bengal/Bangladesh}
+  - {term: "alpona",               lang: en, art_form: Alpona,  region: West Bengal/Bangladesh}
+  - {term: "আলপনা",                lang: bn, art_form: Alpona,  region: West Bengal/Bangladesh}
+  - {term: "আল্পনা",                lang: bn, art_form: Alpona,  region: West Bengal/Bangladesh}
+  - {term: "jhoti chita",          lang: en, art_form: Jhoti/Chita, region: Odisha}
+  - {term: "jhoti",                lang: en, art_form: Jhoti/Chita, region: Odisha}
+  - {term: "ଝୋଟି",                  lang: or, art_form: Jhoti/Chita, region: Odisha}
+  - {term: "muruja",               lang: en, art_form: Muruja,  region: Odisha}
+
+# Words that mark a result as NOT floor art when they appear in title/description/tags.
+# Mostly for the Indonesian/Malay sense of "kolam" (pond, pool) and generic noise.
+exclude_terms:
+  - kolam renang      # swimming pool (id/ms)
+  - kolam ikan        # fish pond
+  - kolam air         # water pond
+  - kolam pancing     # fishing pond
+  - kolam retensi
+  - kolam tando
+  - swimming pool
+  - fish pond
+  - waterpark
+  - kolam koi
+  - kolam lele        # catfish pond
+  - kolam terapung
+  - kolam taman

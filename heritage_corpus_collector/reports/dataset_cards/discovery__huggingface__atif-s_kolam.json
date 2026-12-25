@@ -1,0 +1,16 @@
+{
+  "platform": "huggingface",
+  "id": "atif-s/kolam",
+  "title": "atif-s/kolam",
+  "licence": "",
+  "bytes": "",
+  "url": "https://huggingface.co/datasets/atif-s/kolam",
+  "matched_term": "kolam",
+  "text_match": true,
+  "reason": "kolam in dataset id",
+  "updated": "2025-09-27 20:11:51+00:00",
+  "subtitle": "",
+  "sample_files": ".gitattributes | dotted",
+  "n_files": 2,
+  "has_images": false
+}

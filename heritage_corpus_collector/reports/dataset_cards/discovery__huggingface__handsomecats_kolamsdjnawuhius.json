@@ -1,0 +1,16 @@
+{
+  "platform": "huggingface",
+  "id": "handsomecats/kolamsdjnawuhius",
+  "title": "handsomecats/kolamsdjnawuhius",
+  "licence": "cc-by-3.0",
+  "bytes": "",
+  "url": "https://huggingface.co/datasets/handsomecats/kolamsdjnawuhius",
+  "matched_term": "kolam",
+  "text_match": true,
+  "reason": "kolam in dataset id",
+  "updated": "2025-12-27 15:24:22+00:00",
+  "subtitle": "",
+  "sample_files": ".gitattributes | README.md",
+  "n_files": 2,
+  "has_images": false
+}

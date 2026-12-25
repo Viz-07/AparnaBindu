@@ -1,0 +1,127 @@
+{
+  "created": "2026-09-23T01:34:06.565142+00:00",
+  "modified": "2026-09-23T01:34:06.857093+00:00",
+  "id": 22907560,
+  "conceptrecid": "22907559",
+  "doi": "10.5281/zenodo.22907560",
+  "conceptdoi": "10.5281/zenodo.22907559",
+  "doi_url": "https://doi.org/10.5281/zenodo.22907560",
+  "metadata": {
+    "title": "इतिहास के झरोखों में उत्तर प्रदेश की लोक - चित्रकलायें",
+    "doi": "10.5281/zenodo.22907560",
+    "publication_date": "2026-09-16",
+    "description": "<p class=\"MsoNormal\"><strong><span>भारतीय संस्कृति के विकास में कला एवं लोककला का महत्वपूर्ण स्थान रहा है। कला केवल सौंदर्यबोध और रचनात्मक अभिव्यक्ति का माध्यम नहीं, बल्कि किसी समाज की जीवन-पद्धति, सामाजिक संरचना, धार्मिक विश्वासों, परंपराओं तथा सांस्कृतिक चेतना का ऐतिहासिक दस्तावेज भी है। प्रस्तुत अध्ययन में उत्तर प्रदेश की लोककला एवं चित्रकला की परंपरा का सामाजिक और सांस्कृतिक दृष्टिकोण से विश्लेषण किया गया है। अध्ययन में लोककला के विभिन्न स्वरूपों, जैसे भूमि चित्रण, भित्तिचित्र, पट चित्रण, चौक, रंगोली, थापा, अल्पना, मेंहदी, गोदना तथा मांगलिक चित्रण की परंपराओं को रेखांकित किया गया है। साथ ही, भारतीय चित्रकला के विकासक्रम में ताड़पत्र, पांडुलिपि, भित्तिचित्र तथा लघुचित्र परंपराओं के योगदान को स्पष्ट किया गया है। मध्यकालीन एवं मुगलकालीन चित्रकला के संदर्भ में फारसी और भारतीय कलात्मक परंपराओं के समन्वय तथा अकबर, जहाँगीर और शाहजहाँ के काल में चित्रकला के विकास का उल्लेख किया गया है। चित्रों में राजदरबार के साथ-साथ श्रमिकों, कारीगरों, किसानों, महिलाओं और सामान्य जनजीवन के चित्रण से तत्कालीन सामाजिक परिस्थितियों की जानकारी प्राप्त होती है। इस प्रकार उत्तर प्रदेश की लोक एवं चित्रकला भारतीय सांस्कृतिक निरंतरता, सामाजिक जीवन और ऐतिहासिक परिवर्तन को समझने का महत्वपूर्ण माध्यम प्रस्तुत करती है।</span></strong></p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "रेनू जायसवाल",
+        "affiliation": "शोध छात्रा, दृश्यकला विभाग, इलाहाबाद विश्वविद्यालय, इलाहाबाद"
+      }
+    ],
+    "keywords": [
+      "लोककला, उत्तर प्रदेश, चित्रकला, मुगल चित्रकला, भारतीय संस्कृति।"
+    ],
+    "version": "RRSSH-July-Aug-Sep. -2026",
+    "language": "hin",
+    "resource_type": {
+      "title": "Journal article",
+      "type": "publication",
+      "subtype": "article"
+    },
+    "journal": {
+      "issue": "3",
+      "pages": "18-27",
+      "title": "Recent Researches in Social Sciences & Humanities",
+      "volume": "13"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "22907559"
+          }
+        }
+      ]
+    }
+  },
+  "title": "इतिहास के झरोखों में उत्तर प्रदेश की लोक - चित्रकलायें",
+  "links": {
+    "self": "https://zenodo.org/api/records/22907560",
+    "self_html": "https://zenodo.org/records/22907560",
+    "preview_html": "https://zenodo.org/records/22907560?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.22907560",
+    "self_doi": "https://doi.org/10.5281/zenodo.22907560",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.22907560",
+    "reserve_doi": "https://zenodo.org/api/records/22907560/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/22907559",
+    "parent_html": "https://zenodo.org/records/22907559",
+    "parent_doi": "https://doi.org/10.5281/zenodo.22907559",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.22907559",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:22907560/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:22907560/sequence/default",
+    "files": "https://zenodo.org/api/records/22907560/files",
+    "media_files": "https://zenodo.org/api/records/22907560/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:22907560:4---18-27.pdf/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:22907560:4---18-27.pdf/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:22907560:4---18-27.pdf/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:22907560:4---18-27.pdf/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:22907560:4---18-27.pdf/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:22907560:4---18-27.pdf/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/22907560/versions/latest",
+    "latest_html": "https://zenodo.org/records/22907560/latest",
+    "versions": "https://zenodo.org/api/records/22907560/versions",
+    "draft": "https://zenodo.org/api/records/22907560/draft",
+    "access_links": "https://zenodo.org/api/records/22907560/access/links",
+    "access_grants": "https://zenodo.org/api/records/22907560/access/grants",
+    "access_users": "https://zenodo.org/api/records/22907560/access/users",
+    "access_request": "https://zenodo.org/api/records/22907560/access/request",
+    "access": "https://zenodo.org/api/records/22907560/access",
+    "communities": "https://zenodo.org/api/records/22907560/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/22907560/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/22907560/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/22907560/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/22907560/quota-increase",
+    "requests": "https://zenodo.org/api/records/22907560/requests"
+  },
+  "updated": "2026-09-23T01:34:06.857093+00:00",
+  "recid": "22907560",
+  "revision": 4,
+  "files": [
+    {
+      "id": "6acc14be-e03b-4de3-96e9-6d1901ca8cd8",
+      "key": "4---18-27.pdf",
+      "size": 383659,
+      "checksum": "md5:156b691530ccdf9c5bdadb60b78c6df5",
+      "links": {
+        "self": "https://zenodo.org/api/records/22907560/files/4---18-27.pdf/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "336754"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 24,
+    "unique_downloads": 24,
+    "views": 472,
+    "unique_views": 228,
+    "version_downloads": 24,
+    "version_unique_downloads": 24,
+    "version_unique_views": 228,
+    "version_views": 472
+  },
+  "state": "done",
+  "submitted": true
+}

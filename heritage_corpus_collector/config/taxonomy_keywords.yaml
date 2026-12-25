@@ -1,0 +1,117 @@
+# Multi-hot label schema (L1-L7) -> keywords found in titles, descriptions, tags, categories, depicts,
+# search terms and dataset folder names. Used by:
+#   scripts/label_hints.py  -> weak multi-hot `label_hints` per image (priors for annotation, NOT labels)
+#   scripts/term_mining.py  -> which frequent terms the schema does NOT cover yet (reports/unmapped_terms.csv)
+#
+# Matching: case-insensitive, whole words/phrases, Unicode NFC. A keyword may be in any script.
+# An image can match several values in a level, or none.
+# L3 (symmetry) and L5 (colour) are mostly derived from pixels later; text keywords here are only hints.
+
+levels:
+  L1_structure:
+    sikku_kambi:      [sikku, sikku kolam, chikku, kambi, kambi kolam, knot kolam, knotted, single stroke, one stroke, one-stroke, continuous line, eternal knot, சிக்கு, சிக்குக் கோலம், கம்பி]
+    pulli_dot_grid:   [pulli, pulli kolam, dot kolam, dots, dotted, dot grid, dot matrix, puli, chukkala muggu, chukkala, puLLi, புள்ளி, புள்ளிக் கோலம், చుక్కల ముగ్గు, చుక్కల]
+    padi_line:        [padi, padi kolam, line kolam, geometric lines, square kolam, படி, படிக் கோலம்]
+    freehand:         [freehand, free hand, free-hand, free style, freestyle, sanskar bharati, sanskar bharti]
+    neli:             [neli, neli kolam, nelikolam, நெளி, நெளிக் கோலம்]
+    kambi_kodu:       [kambi kodu, kodu kolam, strokes between dots, line between dots]
+    lotus_radial:     [lotus kolam, radial dots, radial kolam, thamarai kolam, தாமரைக் கோலம்]
+
+  L2_motif:
+    butterfly:        [butterfly, butterflies, pattampoochi, பட்டாம்பூச்சி, సీతాకోకచిలుక]
+    cow:              [cow, cows, cattle, bull, kamadhenu, nandi, மாடு, பசு, ఆవు]
+    creeper:          [creeper, creepers, vine, vines, kodi, கொடி, తీగ]
+    elephant:         [elephant, elephants, yaanai, யானை, ఏనుగు, हाथी]
+    fish:             [fish, fishes, matsya, meen, மீன், చేప, मछली]
+    footprint:        [footprint, footprints, feet, lakshmi feet, krishna feet, paadham, paduka, பாதம், పాదాలు]
+    geometric:        [geometric, geometry, geometrical, pattern, tessellation, grid pattern]
+    lotus:            [lotus, kamal, kamalam, padma, thamarai, தாமரை, తామర, कमल]
+    tortoise:         [tortoise, turtle, kurma, koorma, ஆமை]
+    loop_knot:        [loop, loops, knot, knots, interlace, interlaced, braid]
+    snake_naga:       [snake, snakes, naga, nagam, serpent, cobra, பாம்பு, నాగ]
+    parrot:           [parrot, parrots, kili, கிளி, చిలుక]
+    peacock:          [peacock, peacocks, peahen, mayil, மயில், నెమలి, मोर, ময়ূর]
+    tulsi:            [tulsi, tulasi, basil, thulasi, துளசி]
+    lamp_deepam:      [lamp, lamps, diya, diyas, deepam, deepa, vilakku, kuthuvilakku, விளக்கு, దీపం, दीया]
+    floral:           [flower, flowers, floral, rose, petal, petals, blossom, poo, பூ, పువ్వు, फूल, ফুল]
+    chariot:          [chariot, ratham, ratha, rath, தேர், ரதம்]
+    swastika:         [swastika, swastik, svastika, ஸ்வஸ்திக்]
+    yantra_mandala:   [yantra, mandala, sri chakra, srichakra, chakra, hridaya kamalam]
+    bird_other:       [bird, birds, swan, hamsa, annam, crane, duck, rooster, அன்னம்]
+    mango_leaf:       [mango leaf, mango leaves, maavilai, thoranam, toran, மாவிலை]
+    conch:            [conch, shankha, sangu, சங்கு]
+    om:               [om, aum, ओम, ॐ, ஓம்]
+    text_welcome:     [welcome, happy pongal, happy diwali, happy onam, subh labh, shubh labh, greetings, text]
+    pot_kalash:       [pot, pots, kalash, kalasam, kolam pot, pongal pot, pongal panai, பானை, கலசம்]
+    sun_moon:         [sun, surya, moon, chandra, sooriyan, சூரியன்]
+    deity:            [ganesha, ganesh, ganapati, vinayaka, lakshmi, krishna, shiva, murugan, durga, goddess, god]
+    star:             [star, stars, star kolam, nakshatra]
+    sugarcane:        [sugarcane, sugar cane, karumbu, கரும்பு]
+
+  L3_symmetry:
+    bilateral_2fold:  [bilateral, mirror symmetry, two-fold, 2-fold]
+    fourfold:         [four-fold, 4-fold, fourfold]
+    eightfold:        [eight-fold, 8-fold, eightfold]
+    radial:           [radial, circular, concentric, rotational, round rangoli, circle rangoli]
+    border_linear:    [border, borders, border kolam, edge, line pattern, frieze, side kolam]
+    tiled:            [tiled, tiling, tessellated, repeating]
+    asymmetric:       [asymmetric, asymmetrical, abstract]
+
+  L4_medium:
+    rice_flour:       [rice flour, rice powder, kolapodi, kola podi, arisi maavu, arisi, rice, அரிசி மாவு, கோலப்பொடி, బియ్యపు పిండి]
+    chalk_limestone:  [chalk, limestone, lime powder, white stone powder, kolam powder, sunnambu, சுண்ணாம்பு, muggu pindi, ముగ్గు పిండి]
+    coloured_powder:  [colour powder, color powder, coloured powder, colored powder, rangoli colours, rangoli colors, gulal, coloured sand, colored sand]
+    flower_petals:    [flower petals, petals, flowers, pookalam, pookkalam, athapookalam, flower rangoli, phool rangoli, പൂക്കളം]
+    sand_sawdust:     [sand, sawdust, saw dust, stone dust, marble dust]
+    grains_spices:    [grains, pulses, lentils, dal, beans, rice grains, spices, turmeric, kumkum, kumkum powder, haldi]
+    paint_chalkpen:   [paint, painted, acrylic, chalk pen, paint marker, enamel, wall painting]
+    sticker_digital:  [sticker, stickers, vinyl, decal, digital, vector, illustration, clipart, clip art, svg, drawing app, generated]
+
+  L5_colour:
+    monochrome_white: [white kolam, monochrome, black and white, white powder, white rangoli]
+    white_kaavi:      [kaavi, kavi, red border, red oxide, kaavi border, காவி]
+    bicolor:          [two colour, two color, bicolor, bicolour, red and white]
+    pastel:           [pastel]
+    vibrant_multi:    [colourful, colorful, multicolour, multicolor, vibrant, bright colours, bright colors]
+    earth_natural:    [earth tones, natural colours, natural colors, cow dung, mud, clay, ochre, geru]
+
+  L6_occasion:
+    daily:            [daily, everyday, every day, morning, doorstep, entrance, threshold, front door, vasal, வாசல்]
+    margazhi:         [margazhi, margali, marghazi, dhanurmasam, dhanur masam, மார்கழி, ధనుర్మాసం]
+    pongal_sankranti: [pongal, sankranti, sankranthi, samkranti, samkranthi, makar sankranti, bhogi, kanum pongal, mattu pongal, பொங்கல், సంక్రాంతి, ముగ్గుల పోటీ]
+    diwali:           [diwali, deepavali, dipawali, deepawali, divali, dev deepavali, தீபாவளி, दिवाली, दीपावली]
+    onam:             [onam, atham, thiruvonam, onam festival, wiki loves onam, ഓണം, അത്തം]
+    wedding_housewarming: [wedding, marriage, griha pravesh, grihapravesam, house warming, housewarming, kalyanam, கல்யாணம்]
+    navratri_golu:    [navratri, navaratri, golu, kolu, dussehra, durga puja, dasara]
+    competition_exhibition: [competition, contest, exhibition, festival competition, mylapore, kolam contest, rangoli competition, ముగ్గుల పోటీ]
+    temple:           [temple, kovil, koil, mandir, கோவில், ఆలయం]
+    karthigai:        [karthigai, karthigai deepam, kartik, kartika, கார்த்திகை]
+    ugadi_new_year:   [ugadi, yugadi, gudi padwa, tamil new year, puthandu, vishu, poila baisakh]
+    lakshmi_puja:     [lakshmi puja, laxmi puja, lokkhi puja, kojagari, varalakshmi]
+    janmashtami:      [janmashtami, gokulashtami, krishna jayanthi]
+    christmas_other:  [christmas, eid, new year, republic day, independence day]
+
+  L7_region:
+    tamil_nadu:       [tamil nadu, tamilnadu, tamil, chennai, madurai, mylapore, coimbatore, trichy, tiruchirappalli, thanjavur, salem, kanchipuram, kolam, தமிழ்நாடு, கோலம்]
+    andhra_telangana: [andhra pradesh, andhra, telangana, hyderabad, vijayawada, visakhapatnam, muggu, muggulu, rangavalli, ముగ్గు, ముగ్గులు]
+    karnataka:        [karnataka, bangalore, bengaluru, mysore, mysuru, rangole, ರಂಗೋಲಿ, ರಂಗವಲ್ಲಿ]
+    kerala:           [kerala, kochi, thiruvananthapuram, thrissur, kozhikode, pookalam, pookkalam, athapookalam, പൂക്കളം]
+    maharashtra:      [maharashtra, mumbai, pune, nashik, sanskar bharati, रांगोळी]
+    gujarat:          [gujarat, ahmedabad, surat, saathiya, sathiya, રંગોળી]
+    rajasthan_mp:     [rajasthan, madhya pradesh, mandana, mandna, मांडना]
+    bihar_mithila:    [bihar, mithila, madhubani, aripan, aripana, अरिपन]
+    bengal:           [west bengal, bengal, kolkata, bangladesh, dhaka, alpana, alpona, আলপনা, আল্পনা]
+    odisha:           [odisha, orissa, jhoti, chita, muruja, ଝୋଟି]
+    uttarakhand:      [uttarakhand, kumaon, aipan, ऐपण]
+    up_punjab:        [uttar pradesh, punjab, chowk purana, chowk poorana, sanjhi, mathura, vrindavan]
+    sri_lanka:        [sri lanka, jaffna]
+    diaspora:         [singapore, malaysia, kuala lumpur, petronas, usa, london, canada, australia]
+
+# Not labels: words that describe the art form itself or are generic, so term mining marks them CONTEXT
+# instead of reporting them as schema gaps. Remove a word here if you decide it should become a label.
+context_terms: [kolam, kolams, rangoli, rangolis, rangoli design, rangoli designs, kolam design, kolam designs,
+  muggu, muggulu, rangavalli, rangole, pookalam, pookkalam, athapookalam, alpana, alpona, aripan, aripana, mandana,
+  jhoti, chita, aipan, sanjhi, chowk purana, muruja, floor art, floor painting, threshold, art, design, designs,
+  pattern, patterns, traditional, traditional art, festival, india, indian, south india, south indian, culture,
+  cultural, heritage, decoration, decorations, decorative, drawing, drawings, folk art, ritual, beautiful,
+  கோலம், ரங்கோலி, ముగ్గు, ముగ్గులు, ರಂಗೋಲಿ, പൂക്കളം, रंगोली, रांगोळी, আলপনা, আল্পনা]

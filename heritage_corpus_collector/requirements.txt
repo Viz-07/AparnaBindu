@@ -1,0 +1,8 @@
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+python-dotenv>=1.0.0
+Pillow>=10.0.0
+tqdm>=4.66.0
+PyYAML>=6.0.1
+kaggle>=1.6.0
+huggingface-hub>=0.20.0

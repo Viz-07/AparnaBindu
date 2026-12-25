@@ -1,0 +1,16 @@
+{
+  "platform": "huggingface",
+  "id": "sumit-06/kolam-text-to-image",
+  "title": "sumit-06/kolam-text-to-image",
+  "licence": "",
+  "bytes": "",
+  "url": "https://huggingface.co/datasets/sumit-06/kolam-text-to-image",
+  "matched_term": "kolam",
+  "text_match": true,
+  "reason": "kolam in dataset id",
+  "updated": "2025-09-21 18:03:13+00:00",
+  "subtitle": "modality:image modality:text",
+  "sample_files": ".gitattributes | README.md | data/train-00000-of-00001.parquet | data/validation-00000-of-00001.parquet",
+  "n_files": 4,
+  "has_images": true
+}

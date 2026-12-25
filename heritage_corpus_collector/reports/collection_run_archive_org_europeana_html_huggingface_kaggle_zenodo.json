@@ -1,0 +1,1687 @@
+[
+  {
+    "source": "dsource_aipan_gallery",
+    "status": "ok",
+    "images": 0,
+    "type": "html",
+    "limit": 0,
+    "stats": {
+      "skipped_existing": 12,
+      "examined": 0,
+      "pages_fetched": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 1.4,
+    "time": "2026-12-25T13:32:13Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "sahapedia_photo_documentation",
+    "status": "ok",
+    "images": 0,
+    "type": "html",
+    "limit": 0,
+    "stats": {
+      "skipped_existing": 22,
+      "examined": 0,
+      "pages_fetched": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.8,
+    "time": "2026-12-25T13:32:14Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "sahapedia_mylapore_competition",
+    "status": "ok",
+    "images": 0,
+    "type": "html",
+    "limit": 0,
+    "stats": {
+      "skipped_existing": 27,
+      "examined": 0,
+      "pages_fetched": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T13:32:14Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "sahapedia_kolam",
+    "status": "ok",
+    "images": 0,
+    "type": "html",
+    "limit": 0,
+    "stats": {
+      "examined": 0,
+      "pages_fetched": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 1.3,
+    "time": "2026-12-25T13:32:15Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "handicrafts_aipan",
+    "status": "ok",
+    "images": 0,
+    "type": "html",
+    "limit": 0,
+    "stats": {
+      "pages_blocked_by_robots": 1,
+      "examined": 0,
+      "pages_fetched": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 63.1,
+    "time": "2026-12-25T13:33:18Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "hf_ayshthkr_kolam_dataset",
+    "status": "ok",
+    "images": 206,
+    "type": "huggingface",
+    "limit": 0,
+    "stats": {
+      "saved": 206,
+      "duplicates": 941,
+      "examined": 1147,
+      "truncated_by_limit": false,
+      "revision": "1f25db2d7b7dfe1306bbf2a5a678b0d0cc077f47",
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 15.1,
+    "time": "2026-12-25T13:33:34Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "hf_dikshant_2005_kolamimages",
+    "status": "ok",
+    "images": 0,
+    "type": "huggingface",
+    "limit": 0,
+    "stats": {
+      "duplicates": 400,
+      "examined": 400,
+      "truncated_by_limit": false,
+      "revision": "4c98adadaea52af9453fc9548c6e2c6ab334e21a",
+      "saved": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 719.9,
+    "time": "2026-12-25T13:45:34Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "hf_kolam_text_to_image",
+    "status": "ok",
+    "images": 0,
+    "type": "huggingface",
+    "limit": 0,
+    "stats": {
+      "skipped_existing": 400,
+      "examined": 400,
+      "truncated_by_limit": false,
+      "revision": "4aa9711cb6575c333bc015cc5de945b43fef9e03",
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 3.1,
+    "time": "2026-12-25T13:45:37Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "hf_sumit_06_kolam_text_to_image_2",
+    "status": "ok",
+    "images": 0,
+    "type": "huggingface",
+    "limit": 0,
+    "stats": {
+      "duplicates": 11,
+      "examined": 11,
+      "truncated_by_limit": false,
+      "revision": "3be59948831b30fa91f710863d8562263b97a387",
+      "saved": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 5.7,
+    "time": "2026-12-25T13:45:42Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "hf_sumit_06_kolam_text_to_image_3",
+    "status": "ok",
+    "images": 669,
+    "type": "huggingface",
+    "limit": 0,
+    "stats": {
+      "saved": 669,
+      "duplicates": 1,
+      "examined": 670,
+      "truncated_by_limit": false,
+      "revision": "cadb91a6f98248a01da08d5fea7ea4260fede250",
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 91.6,
+    "time": "2026-12-25T13:47:14Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "kaggle_ar1tr0_alpona_gen",
+    "status": "ok",
+    "images": 13000,
+    "type": "kaggle",
+    "limit": 0,
+    "stats": {
+      "saved": 13000,
+      "examined": 13000,
+      "dataset_files": 13000,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 1121.6,
+    "time": "2026-12-25T14:05:56Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "kaggle_ashish369_rangoli_images",
+    "status": "ok",
+    "images": 6531,
+    "type": "kaggle",
+    "limit": 0,
+    "stats": {
+      "saved": 6531,
+      "duplicates": 6259,
+      "failed": 1,
+      "examined": 12791,
+      "dataset_files": 12791,
+      "truncated_by_limit": false,
+      "sightings": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 250.8,
+    "time": "2026-12-25T14:10:06Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "kaggle_preygle_traditional_kolam_geometric_patterns_dataset",
+    "status": "ok",
+    "images": 3828,
+    "type": "kaggle",
+    "limit": 0,
+    "stats": {
+      "saved": 3828,
+      "duplicates": 1,
+      "examined": 3829,
+      "dataset_files": 3829,
+      "truncated_by_limit": false,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 295.8,
+    "time": "2026-12-25T14:15:02Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "kaggle_pulli_kolam",
+    "status": "ok",
+    "images": 18,
+    "type": "kaggle",
+    "limit": 0,
+    "stats": {
+      "skipped_existing": 200,
+      "duplicates": 382,
+      "saved": 18,
+      "examined": 600,
+      "dataset_files": 600,
+      "truncated_by_limit": false,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 40.3,
+    "time": "2026-12-25T14:15:42Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "zenodo_17921033",
+    "status": "ok",
+    "images": 1,
+    "type": "zenodo",
+    "limit": 0,
+    "stats": {
+      "saved": 1,
+      "examined": 1,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0,
+      "truncated_by_limit": false
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 37.8,
+    "time": "2026-12-25T14:16:20Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_kolam_rangoli",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 1,
+      "sightings": 1,
+      "examined": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 1.4,
+    "time": "2026-12-25T14:16:22Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_kolam_design",
+    "status": "ok",
+    "images": 24,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 24,
+      "saved": 24,
+      "examined": 24,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 14.2,
+    "time": "2026-12-25T14:16:36Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_kolam_tamil",
+    "status": "ok",
+    "images": 12,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 12,
+      "saved": 12,
+      "examined": 12,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 6.6,
+    "time": "2026-12-25T14:16:42Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_kolam_india",
+    "status": "ok",
+    "images": 2,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 3,
+      "saved": 2,
+      "sightings": 1,
+      "examined": 3,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 1.6,
+    "time": "2026-12-25T14:16:44Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_kolam_chennai",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:16:45Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_kolam_madurai",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:16:45Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_kolam_mylapore",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:16:46Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_kolam_pongal",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:16:46Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_pongal_kolam",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:16:47Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_margazhi_kolam",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:16:47Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_pulli_kolam",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:16:48Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_sikku_kolam",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:16:48Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_kambi_kolam",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:16:49Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_padi_kolam",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:16:49Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_neli_kolam",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:16:50Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_kolam_dots",
+    "status": "ok",
+    "images": 4,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 4,
+      "saved": 4,
+      "examined": 4,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 2.5,
+    "time": "2026-12-25T14:16:52Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_kolam_threshold",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:16:53Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_rice_flour_kolam",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:16:53Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_deepavali_kolam",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:16:54Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_karthigai_deepam_kolam",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:16:54Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_97ec199e",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:16:55Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_e1dbc571",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.6,
+    "time": "2026-12-25T14:16:55Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_9565e2ac",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.4,
+    "time": "2026-12-25T14:16:56Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_342ab30a",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:16:56Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_180cb694",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:16:57Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_muggu",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:16:57Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_muggulu",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:16:58Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_sankranti_muggulu",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:16:58Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_rangavalli",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 1.4,
+    "time": "2026-12-25T14:16:59Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_16ed0e31",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.3,
+    "time": "2026-12-25T14:17:00Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_a7c1937a",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:17:00Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_5ba3792e",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:17:01Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_rangole",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:17:01Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_521d7460",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:17:02Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_0d8c0d76",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 2.3,
+    "time": "2026-12-25T14:17:04Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_pookalam",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.3,
+    "time": "2026-12-25T14:17:04Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_pookkalam",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:17:05Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_athapookalam",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 1.2,
+    "time": "2026-12-25T14:17:06Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_onam_pookalam",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.3,
+    "time": "2026-12-25T14:17:06Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_9be735d6",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:17:07Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_eb29aa2f",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:17:07Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_bf678acc",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:17:08Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_rangoli_design",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.6,
+    "time": "2026-12-25T14:17:08Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_diwali_rangoli",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:17:09Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_sanskar_bharati_rangoli",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:17:09Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_flower_rangoli",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:17:10Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_caf4eeda",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:17:10Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_e45d997b",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:17:11Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_fca7483b",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:17:11Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_mandana_painting",
+    "status": "ok",
+    "images": 1,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 1,
+      "saved": 1,
+      "examined": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 1.1,
+    "time": "2026-12-25T14:17:12Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_mandana_art",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 1,
+      "sightings": 1,
+      "examined": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 1.0,
+    "time": "2026-12-25T14:17:14Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_d807ae90",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:17:14Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_chowk_purana",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:17:15Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_chowk_poorana",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:17:15Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_sanjhi",
+    "status": "ok",
+    "images": 8,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 8,
+      "saved": 8,
+      "examined": 8,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 16.2,
+    "time": "2026-12-25T14:17:31Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_aipan",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:17:32Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_0f68c815",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:17:32Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_aripan",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:17:33Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_aripana",
+    "status": "ok",
+    "images": 3,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 3,
+      "failed": 3,
+      "saved": 3,
+      "examined": 3,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "sightings": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 13.6,
+    "time": "2026-12-25T14:17:46Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_ddeff4be",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:17:47Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_alpana",
+    "status": "ok",
+    "images": 1,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 3,
+      "saved": 1,
+      "skipped_existing": 2,
+      "examined": 3,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 3.1,
+    "time": "2026-12-25T14:17:50Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_alpona",
+    "status": "ok",
+    "images": 1,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 1,
+      "failed": 1,
+      "saved": 1,
+      "examined": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "sightings": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 10.0,
+    "time": "2026-12-25T14:18:00Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_5cd85448",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:18:00Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_b6f6e339",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.4,
+    "time": "2026-12-25T14:18:01Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_jhoti_chita",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.6,
+    "time": "2026-12-25T14:18:01Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_jhoti",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.4,
+    "time": "2026-12-25T14:18:02Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_837f0299",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 0,
+      "examined": 0,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 0.6,
+    "time": "2026-12-25T14:18:02Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_muruja",
+    "status": "ok",
+    "images": 17,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 18,
+      "saved": 17,
+      "failed": 16,
+      "duplicates": 1,
+      "examined": 18,
+      "truncated_by_limit": false,
+      "sightings": 0
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 51.8,
+    "time": "2026-12-25T14:18:54Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "archive_org_floor_art",
+    "status": "ok",
+    "images": 165,
+    "type": "archive_org",
+    "limit": 0,
+    "stats": {
+      "saved": 165,
+      "failed": 2,
+      "duplicates": 8,
+      "examined": 175,
+      "sightings": 0,
+      "truncated_by_limit": false
+    },
+    "run_id": "20261225T190211-9c2857",
+    "seconds": 3616.0,
+    "time": "2026-12-25T15:19:10Z",
+    "throttle_events": 0
+  }
+]

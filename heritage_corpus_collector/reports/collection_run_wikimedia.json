@@ -1,0 +1,2484 @@
+[
+  {
+    "source": "wm_pookkalam",
+    "status": "ok",
+    "images": 574,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "Pookkalam",
+        "Pookkalam petals",
+        "Pookkalam at Nithyananda Ashram Kanhangad",
+        "Pookkalam Designs"
+      ],
+      "skipped_existing": 20,
+      "saved": 574,
+      "sightings": 1,
+      "skipped_nonraster": 5,
+      "examined": 575,
+      "scopes": 4,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 1266.1,
+    "time": "2026-12-25T13:53:17Z",
+    "throttle_events": 2
+  },
+  {
+    "source": "wm_rangoli",
+    "status": "ok",
+    "images": 542,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "Rangoli",
+        "Rangoli of India",
+        "Alpana",
+        "Flowers in Rangoli",
+        "Rangoli of Andhra Pradesh",
+        "Dev Deepavali rangoli",
+        "Rangoli of Himachal Pradesh",
+        "Rangoli of Karnataka",
+        "Rangoli of Kerala",
+        "Rangoli of Maharashtra",
+        "Rangoli of Odisha",
+        "Rangoli of Assam",
+        "Rangoli of Tamil Nadu",
+        "Alpana on faces"
+      ],
+      "skipped_existing": 20,
+      "saved": 542,
+      "sightings": 137,
+      "skipped_nonraster": 2,
+      "examined": 679,
+      "scopes": 14,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 903.8,
+    "time": "2026-12-25T14:08:21Z",
+    "throttle_events": 1
+  },
+  {
+    "source": "wm_kolam",
+    "status": "ok",
+    "images": 168,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "Kolam",
+        "Petronas Deepavali Kolam"
+      ],
+      "skipped_existing": 138,
+      "saved": 168,
+      "skipped_nonraster": 1,
+      "sightings": 19,
+      "excluded": 1,
+      "examined": 188,
+      "scopes": 2,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 229.8,
+    "time": "2026-12-25T14:12:11Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_cat_pookkalam_photographs_by_vijayanrajapuram",
+    "status": "ok",
+    "images": 1,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "Pookkalam photographs by Vijayanrajapuram"
+      ],
+      "sightings": 190,
+      "saved": 1,
+      "examined": 191,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 12.0,
+    "time": "2026-12-25T14:12:23Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_cat_images_from_wiki_loves_onam_2024_pookalam",
+    "status": "ok",
+    "images": 130,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "Images from Wiki Loves Onam 2024 (pookalam)"
+      ],
+      "sightings": 57,
+      "saved": 130,
+      "examined": 187,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 278.6,
+    "time": "2026-12-25T14:17:02Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_cat_images_from_wiki_loves_onam_2025_pookalam",
+    "status": "ok",
+    "images": 102,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "Images from Wiki Loves Onam 2025 (pookalam)"
+      ],
+      "saved": 102,
+      "sightings": 35,
+      "examined": 137,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 267.6,
+    "time": "2026-12-25T14:21:29Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_rangoli_maharashtra",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "Rangoli of Maharashtra"
+      ],
+      "skipped_existing": 20,
+      "sightings": 51,
+      "examined": 51,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 3.4,
+    "time": "2026-12-25T14:21:33Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_cat_images_from_wiki_loves_onam_2026_pookalam",
+    "status": "ok",
+    "images": 30,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "Images from Wiki Loves Onam 2026 (pookalam)"
+      ],
+      "saved": 30,
+      "sightings": 31,
+      "examined": 61,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 99.9,
+    "time": "2026-12-25T14:23:12Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_cat_rangoli_of_india",
+    "status": "ok",
+    "images": 18,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "Rangoli of India",
+        "Rangoli of Andhra Pradesh",
+        "Dev Deepavali rangoli",
+        "Rangoli of Himachal Pradesh",
+        "Rangoli of Karnataka",
+        "Rangoli of Kerala",
+        "Rangoli of Maharashtra",
+        "Rangoli of Odisha",
+        "Rangoli of Assam",
+        "Rangoli of Tamil Nadu",
+        "Samkranthi Muggulu"
+      ],
+      "sightings": 293,
+      "skipped_nonraster": 1,
+      "saved": 18,
+      "examined": 311,
+      "scopes": 11,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 51.8,
+    "time": "2026-12-25T14:24:04Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_cat_pookkalam_at_nithyananda_ashram_kanhangad",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "Pookkalam at Nithyananda Ashram Kanhangad"
+      ],
+      "sightings": 51,
+      "examined": 51,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 2.9,
+    "time": "2026-12-25T14:24:07Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_cat_dev_deepavali_rangoli",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "Dev Deepavali rangoli"
+      ],
+      "sightings": 48,
+      "examined": 48,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 2.2,
+    "time": "2026-12-25T14:24:09Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_alpana",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "Alpana",
+        "Alpana on faces"
+      ],
+      "skipped_existing": 20,
+      "sightings": 37,
+      "examined": 37,
+      "scopes": 2,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 3.5,
+    "time": "2026-12-25T14:24:13Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_samkranthi_muggulu",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "Samkranthi Muggulu"
+      ],
+      "skipped_existing": 20,
+      "sightings": 20,
+      "examined": 20,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 1.6,
+    "time": "2026-12-25T14:24:15Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_rangoli_andhra",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "Rangoli of Andhra Pradesh",
+        "Samkranthi Muggulu"
+      ],
+      "skipped_existing": 20,
+      "sightings": 56,
+      "examined": 56,
+      "scopes": 2,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 3.7,
+    "time": "2026-12-25T14:24:18Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_rangoli_tamil_nadu",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "Rangoli of Tamil Nadu"
+      ],
+      "skipped_existing": 20,
+      "sightings": 7,
+      "examined": 7,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 1.1,
+    "time": "2026-12-25T14:24:19Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_jhoti",
+    "status": "ok",
+    "images": 1,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "Jhoti"
+      ],
+      "skipped_existing": 20,
+      "saved": 1,
+      "sightings": 1,
+      "examined": 2,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 2.8,
+    "time": "2026-12-25T14:24:22Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_cat_pookkalam_at_nithyananda_ashram_in_2026",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "Pookkalam at Nithyananda Ashram in 2026"
+      ],
+      "sightings": 21,
+      "examined": 21,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 1.9,
+    "time": "2026-12-25T14:24:24Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_cat_petronas_deepavali_kolam",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "Petronas Deepavali Kolam"
+      ],
+      "sightings": 20,
+      "examined": 20,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 1.7,
+    "time": "2026-12-25T14:24:26Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_cat_pookkalam_petals",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "Pookkalam petals"
+      ],
+      "sightings": 20,
+      "examined": 20,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 1.7,
+    "time": "2026-12-25T14:24:27Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_cat_alpana_on_faces",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "Alpana on faces"
+      ],
+      "sightings": 15,
+      "examined": 15,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 1.4,
+    "time": "2026-12-25T14:24:29Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_rangoli_assam",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "Rangoli of Assam"
+      ],
+      "skipped_existing": 12,
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.1,
+    "time": "2026-12-25T14:24:29Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_rangoli_karnataka",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "Rangoli of Karnataka"
+      ],
+      "skipped_nonraster": 1,
+      "skipped_existing": 9,
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:24:29Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_cat_pookkalam_designs",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "Pookkalam Designs"
+      ],
+      "skipped_nonraster": 4,
+      "sightings": 3,
+      "examined": 3,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 1.5,
+    "time": "2026-12-25T14:24:31Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_cat_flowers_in_rangoli",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "Flowers in Rangoli"
+      ],
+      "sightings": 6,
+      "examined": 6,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 1.1,
+    "time": "2026-12-25T14:24:32Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_rangoli_odisha",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "Rangoli of Odisha"
+      ],
+      "skipped_existing": 6,
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.1,
+    "time": "2026-12-25T14:24:32Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_rangoli_kerala",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "Rangoli of Kerala"
+      ],
+      "skipped_existing": 4,
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:24:32Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_cat_97ec199e",
+    "status": "ok",
+    "images": 2,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "\u0b95\u0bcb\u0bb2\u0bae\u0bcd"
+      ],
+      "saved": 2,
+      "sightings": 1,
+      "examined": 3,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 3.8,
+    "time": "2026-12-25T14:24:36Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_cat_5cd85448",
+    "status": "ok",
+    "images": 2,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "\u0986\u09b2\u09aa\u09a8\u09be"
+      ],
+      "saved": 2,
+      "examined": 2,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 6.1,
+    "time": "2026-12-25T14:24:42Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_cat_342ab30a",
+    "status": "ok",
+    "images": 1,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "\u0baa\u0bca\u0b99\u0bcd\u0b95\u0bb2\u0bcd \u0b95\u0bcb\u0bb2\u0bae\u0bcd"
+      ],
+      "saved": 1,
+      "examined": 1,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 5.7,
+    "time": "2026-12-25T14:24:48Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_cat_9be735d6",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "\u0d2a\u0d42\u0d15\u0d4d\u0d15\u0d33\u0d02"
+      ],
+      "sightings": 1,
+      "examined": 1,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.9,
+    "time": "2026-12-25T14:24:49Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_rangoli_himachal",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "Rangoli of Himachal Pradesh"
+      ],
+      "skipped_existing": 1,
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.2,
+    "time": "2026-12-25T14:24:49Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_cat_rangoli_of_god",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "Rangoli of God"
+      ],
+      "sightings": 1,
+      "examined": 1,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 1.3,
+    "time": "2026-12-25T14:24:50Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_cat_rangoli_of_nepal",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "Rangoli of Nepal"
+      ],
+      "sightings": 1,
+      "examined": 1,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 1.0,
+    "time": "2026-12-25T14:24:51Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_cat_rangoli_of_rajasthan",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "Rangoli of Rajasthan"
+      ],
+      "sightings": 1,
+      "examined": 1,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 1.0,
+    "time": "2026-12-25T14:24:52Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_cat_70e90d35",
+    "status": "ok",
+    "images": 1,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "\u0986\u09b2\u09aa\u09a8\u09be \u09aa\u09b2\u09cd\u09b2\u09c0"
+      ],
+      "saved": 1,
+      "examined": 1,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 3.6,
+    "time": "2026-12-25T14:24:56Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_cat_b6f6e339",
+    "status": "ok",
+    "images": 1,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        "\u0986\u09b2\u09cd\u09aa\u09a8\u09be"
+      ],
+      "saved": 1,
+      "examined": 1,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 2.2,
+    "time": "2026-12-25T14:24:58Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_kolam_rangoli",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.4,
+    "time": "2026-12-25T14:24:59Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_kolam_design",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.4,
+    "time": "2026-12-25T14:24:59Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_kolam_tamil",
+    "status": "ok",
+    "images": 1,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "sightings": 49,
+      "saved": 1,
+      "examined": 50,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 5.5,
+    "time": "2026-12-25T14:25:05Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_kolam_india",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.7,
+    "time": "2026-12-25T14:25:05Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_kolam_chennai",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.4,
+    "time": "2026-12-25T14:25:06Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_kolam_madurai",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.6,
+    "time": "2026-12-25T14:25:06Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_kolam_mylapore",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:25:07Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_kolam_pongal",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.4,
+    "time": "2026-12-25T14:25:07Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_pongal_kolam",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:25:08Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_margazhi_kolam_search",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:25:08Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_pulli_kolam_search",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "skipped_existing": 18,
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.9,
+    "time": "2026-12-25T14:25:09Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_sikku_kolam",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.3,
+    "time": "2026-12-25T14:25:09Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_kambi_kolam",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "sightings": 14,
+      "examined": 14,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 1.9,
+    "time": "2026-12-25T14:25:11Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_padi_kolam",
+    "status": "ok",
+    "images": 9,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "skipped_nonraster": 39,
+      "saved": 9,
+      "excluded": 2,
+      "examined": 11,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 18.9,
+    "time": "2026-12-25T14:25:30Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_neli_kolam",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:25:31Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_kolam_dots",
+    "status": "ok",
+    "images": 1,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "skipped_nonraster": 20,
+      "sightings": 1,
+      "saved": 1,
+      "examined": 2,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 2.4,
+    "time": "2026-12-25T14:25:33Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_kolam_threshold",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.3,
+    "time": "2026-12-25T14:25:34Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_rice_flour_kolam",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:25:34Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_deepavali_kolam",
+    "status": "ok",
+    "images": 3,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "sightings": 31,
+      "saved": 3,
+      "examined": 34,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 6.9,
+    "time": "2026-12-25T14:25:41Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_karthigai_deepam_kolam",
+    "status": "ok",
+    "images": 1,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "saved": 1,
+      "examined": 1,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 2.5,
+    "time": "2026-12-25T14:25:43Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_97ec199e",
+    "status": "ok",
+    "images": 9,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "skipped_nonraster": 5,
+      "sightings": 36,
+      "saved": 9,
+      "examined": 45,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 17.3,
+    "time": "2026-12-25T14:26:01Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_e1dbc571",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "sightings": 2,
+      "examined": 2,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 1.0,
+    "time": "2026-12-25T14:26:02Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_9565e2ac",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:26:02Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_342ab30a",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:26:03Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_180cb694",
+    "status": "ok",
+    "images": 2,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "sightings": 247,
+      "saved": 2,
+      "skipped_nonraster": 1,
+      "examined": 249,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 17.0,
+    "time": "2026-12-25T14:26:20Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_muggu_search",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "skipped_existing": 20,
+      "sightings": 30,
+      "examined": 30,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 3.2,
+    "time": "2026-12-25T14:26:23Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_muggulu",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.6,
+    "time": "2026-12-25T14:26:24Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_sankranti_muggulu",
+    "status": "ok",
+    "images": 1,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "sightings": 22,
+      "saved": 1,
+      "examined": 23,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 3.5,
+    "time": "2026-12-25T14:26:27Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_rangavalli",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:26:28Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_16ed0e31",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:26:28Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_a7c1937a",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "sightings": 50,
+      "examined": 50,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 3.6,
+    "time": "2026-12-25T14:26:32Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_5ba3792e",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "sightings": 50,
+      "examined": 50,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 3.4,
+    "time": "2026-12-25T14:26:35Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_rangole",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.6,
+    "time": "2026-12-25T14:26:36Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_521d7460",
+    "status": "ok",
+    "images": 140,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "skipped_nonraster": 1,
+      "saved": 140,
+      "examined": 140,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 296.2,
+    "time": "2026-12-25T14:31:32Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_0d8c0d76",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.6,
+    "time": "2026-12-25T14:31:32Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_pookalam",
+    "status": "ok",
+    "images": 2,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "skipped_nonraster": 1,
+      "sightings": 47,
+      "saved": 2,
+      "examined": 49,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 8.4,
+    "time": "2026-12-25T14:31:41Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_pookkalam",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.6,
+    "time": "2026-12-25T14:31:41Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_athapookalam",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:31:42Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_onam_pookalam",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:31:42Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_9be735d6",
+    "status": "ok",
+    "images": 5,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "skipped_nonraster": 1,
+      "sightings": 44,
+      "saved": 5,
+      "examined": 49,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 10.1,
+    "time": "2026-12-25T14:31:52Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_eb29aa2f",
+    "status": "ok",
+    "images": 1,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "sightings": 8,
+      "saved": 1,
+      "examined": 9,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 4.5,
+    "time": "2026-12-25T14:31:57Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_bf678acc",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:31:57Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_rangoli",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.3,
+    "time": "2026-12-25T14:31:58Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_rangoli_design",
+    "status": "ok",
+    "images": 10,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "sightings": 76,
+      "saved": 10,
+      "skipped_nonraster": 4,
+      "examined": 86,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 15.9,
+    "time": "2026-12-25T14:32:14Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_diwali_rangoli",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.4,
+    "time": "2026-12-25T14:32:14Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_sanskar_bharati_rangoli",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.6,
+    "time": "2026-12-25T14:32:15Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_flower_rangoli",
+    "status": "ok",
+    "images": 6,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "sightings": 44,
+      "saved": 6,
+      "examined": 50,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 11.7,
+    "time": "2026-12-25T14:32:26Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_caf4eeda",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.6,
+    "time": "2026-12-25T14:32:27Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_e45d997b",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.4,
+    "time": "2026-12-25T14:32:27Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_fca7483b",
+    "status": "ok",
+    "images": 1,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "skipped_nonraster": 1,
+      "sightings": 2,
+      "saved": 1,
+      "examined": 3,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 1.9,
+    "time": "2026-12-25T14:32:29Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_mandana_painting",
+    "status": "ok",
+    "images": 3,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "skipped_nonraster": 26,
+      "saved": 3,
+      "examined": 3,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 6.1,
+    "time": "2026-12-25T14:32:35Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_mandana_art",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:32:36Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_d807ae90",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:32:36Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_chowk_purana",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:32:37Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_chowk_poorana",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:32:37Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_sanjhi",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:32:38Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_aipan_search",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.4,
+    "time": "2026-12-25T14:32:38Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_0f68c815",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:32:39Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_aripan",
+    "status": "ok",
+    "images": 2,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "skipped_nonraster": 18,
+      "saved": 2,
+      "examined": 2,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 4.6,
+    "time": "2026-12-25T14:32:44Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_aripana",
+    "status": "ok",
+    "images": 3,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "skipped_nonraster": 3,
+      "saved": 3,
+      "examined": 3,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 6.6,
+    "time": "2026-12-25T14:32:50Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_ddeff4be",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.4,
+    "time": "2026-12-25T14:32:51Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_alpana",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.4,
+    "time": "2026-12-25T14:32:51Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_alpona",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:32:51Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_5cd85448",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.6,
+    "time": "2026-12-25T14:32:52Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_b6f6e339",
+    "status": "ok",
+    "images": 3,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "skipped_nonraster": 1,
+      "sightings": 95,
+      "saved": 3,
+      "examined": 98,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 9.9,
+    "time": "2026-12-25T14:33:02Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_jhoti_chita",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.7,
+    "time": "2026-12-25T14:33:03Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_jhoti",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.5,
+    "time": "2026-12-25T14:33:03Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_837f0299",
+    "status": "ok",
+    "images": 3,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "skipped_nonraster": 8,
+      "sightings": 6,
+      "saved": 3,
+      "examined": 9,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 5.4,
+    "time": "2026-12-25T14:33:09Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "wm_search_muruja",
+    "status": "ok",
+    "images": 0,
+    "type": "wikimedia",
+    "limit": 0,
+    "stats": {
+      "scope_names": [
+        ""
+      ],
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T190211-d7a69b",
+    "seconds": 0.4,
+    "time": "2026-12-25T14:33:09Z",
+    "throttle_events": 0
+  }
+]

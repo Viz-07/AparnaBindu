@@ -1,0 +1,148 @@
+{
+  "created": "2025-05-26T09:42:22.644907+00:00",
+  "modified": "2025-05-26T09:42:22.956504+00:00",
+  "id": 15516895,
+  "conceptrecid": "15516894",
+  "doi": "10.5281/zenodo.15516895",
+  "conceptdoi": "10.5281/zenodo.15516894",
+  "doi_url": "https://doi.org/10.5281/zenodo.15516895",
+  "metadata": {
+    "title": "Colors of Devotion: The Role of Drawing and Painting in Indian Religious Art",
+    "doi": "10.5281/zenodo.15516895",
+    "publication_date": "2025-04-26",
+    "description": "<p>This paper explores the integral role of drawing and painting in Indian religious art as expressions of devotion and spirituality. Indian art is deeply interwoven with religious traditions, where visual forms transcend aesthetic value to serve as tools of worship, instruction, and divine presence. Focusing on their use in temples, festivals, and rituals, this research highlights how paintings and drawings, from intricate temple murals to ephemeral ritual designs like <em>kolam</em> and <em>alpana</em>, convey religious narratives, invite divine blessings, and cultivate spiritual consciousness. This paper examines the historical development and theological significance of drawing and painting within the context of Indian religious traditions. Through analysis of Hindu, Buddhist, and Jain artistic practices spanning from ancient cave paintings to contemporary devotional art, this research explores how pigment and line have served as vehicles for spiritual expression, theological instruction, and devotional practice. The study identifies recurring motifs, techniques, and philosophical principles that have shaped these artistic traditions, highlighting the complex relationship between aesthetic theory, religious doctrine, and artistic practice. Findings suggest that Indian religious painting functions not merely as decorative or illustrative art but as a form of visual theology that activates spiritual experience through aesthetic engagement. This research contributes to understanding how visual arts have played an essential role in the transmission and experience of religious knowledge in the Indian subcontinent.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Dr. Komal",
+        "affiliation": "Ph.D. (Drawing and Painting – 2018), Banasthali University, Rajasthan"
+      }
+    ],
+    "keywords": [
+      "Indian religious art",
+      "focusing on devotional painting",
+      "temple murals",
+      "festival art",
+      "ritual drawing",
+      "iconography",
+      "symbolism in art",
+      "sacred colors",
+      "Bhakti traditions",
+      "mandalas and yantras",
+      "ephemeral art",
+      "religious iconography",
+      "Hindu painting",
+      "Buddhist art",
+      "Jain illustrations",
+      "miniature painting",
+      "temple Art",
+      "devotional expression",
+      "rasa theory",
+      "Visual Theology"
+    ],
+    "language": "eng",
+    "custom": {
+      "code:codeRepository": "https://sijarah.com/index.php/sijarah"
+    },
+    "resource_type": {
+      "title": "Journal article",
+      "type": "publication",
+      "subtype": "article"
+    },
+    "journal": {
+      "issue": "4",
+      "pages": "115-125",
+      "title": "SIDDHANTA'S INTERNATIONAL JOURNAL OF ADVANCED RESEARCH IN ARTS & HUMANITIES",
+      "volume": "1"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "15516894"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Colors of Devotion: The Role of Drawing and Painting in Indian Religious Art",
+  "links": {
+    "self": "https://zenodo.org/api/records/15516895",
+    "self_html": "https://zenodo.org/records/15516895",
+    "preview_html": "https://zenodo.org/records/15516895?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.15516895",
+    "self_doi": "https://doi.org/10.5281/zenodo.15516895",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.15516895",
+    "reserve_doi": "https://zenodo.org/api/records/15516895/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/15516894",
+    "parent_html": "https://zenodo.org/records/15516894",
+    "parent_doi": "https://doi.org/10.5281/zenodo.15516894",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.15516894",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:15516895/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:15516895/sequence/default",
+    "files": "https://zenodo.org/api/records/15516895/files",
+    "media_files": "https://zenodo.org/api/records/15516895/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:15516895:sijarah.mar-apr%202024%20-%2012.pdf/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:15516895:sijarah.mar-apr%202024%20-%2012.pdf/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:15516895:sijarah.mar-apr%202024%20-%2012.pdf/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:15516895:sijarah.mar-apr%202024%20-%2012.pdf/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:15516895:sijarah.mar-apr%202024%20-%2012.pdf/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:15516895:sijarah.mar-apr%202024%20-%2012.pdf/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/15516895/versions/latest",
+    "latest_html": "https://zenodo.org/records/15516895/latest",
+    "versions": "https://zenodo.org/api/records/15516895/versions",
+    "draft": "https://zenodo.org/api/records/15516895/draft",
+    "access_links": "https://zenodo.org/api/records/15516895/access/links",
+    "access_grants": "https://zenodo.org/api/records/15516895/access/grants",
+    "access_users": "https://zenodo.org/api/records/15516895/access/users",
+    "access_request": "https://zenodo.org/api/records/15516895/access/request",
+    "access": "https://zenodo.org/api/records/15516895/access",
+    "communities": "https://zenodo.org/api/records/15516895/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/15516895/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/15516895/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/15516895/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/15516895/quota-increase",
+    "requests": "https://zenodo.org/api/records/15516895/requests"
+  },
+  "updated": "2025-05-26T09:42:22.956504+00:00",
+  "recid": "15516895",
+  "revision": 4,
+  "files": [
+    {
+      "id": "706ada62-076a-4655-b3fd-395a536ebf40",
+      "key": "sijarah.mar-apr 2024 - 12.pdf",
+      "size": 676723,
+      "checksum": "md5:c57509861aabf34fa66104f6cd401fbe",
+      "links": {
+        "self": "https://zenodo.org/api/records/15516895/files/sijarah.mar-apr%202024%20-%2012.pdf/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "1085918"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 202,
+    "unique_downloads": 201,
+    "views": 154,
+    "unique_views": 154,
+    "version_downloads": 202,
+    "version_unique_downloads": 201,
+    "version_unique_views": 154,
+    "version_views": 154
+  },
+  "state": "done",
+  "submitted": true
+}

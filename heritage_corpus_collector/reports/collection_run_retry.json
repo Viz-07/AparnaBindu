@@ -1,0 +1,83 @@
+[
+  {
+    "source": "eu_aripana",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 3,
+      "sightings": 3,
+      "examined": 3,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T224822-78dd60",
+    "seconds": 10.4,
+    "time": "2026-12-25T17:18:33Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_alpona",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 1,
+      "sightings": 1,
+      "examined": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T224822-78dd60",
+    "seconds": 1.0,
+    "time": "2026-12-25T17:18:34Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "eu_muruja",
+    "status": "ok",
+    "images": 0,
+    "type": "europeana",
+    "limit": 0,
+    "stats": {
+      "total_results": 18,
+      "skipped_existing": 2,
+      "sightings": 16,
+      "examined": 18,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "failed": 0
+    },
+    "run_id": "20261225T224822-78dd60",
+    "seconds": 1.2,
+    "time": "2026-12-25T17:18:35Z",
+    "throttle_events": 0
+  },
+  {
+    "source": "archive_org_floor_art",
+    "status": "ok",
+    "images": 0,
+    "type": "archive_org",
+    "limit": 0,
+    "stats": {
+      "skipped_existing": 173,
+      "failed": 2,
+      "examined": 2,
+      "saved": 0,
+      "duplicates": 0,
+      "sightings": 0,
+      "truncated_by_limit": false
+    },
+    "run_id": "20261225T224822-78dd60",
+    "seconds": 60.6,
+    "time": "2026-12-25T17:19:36Z",
+    "throttle_events": 0
+  }
+]

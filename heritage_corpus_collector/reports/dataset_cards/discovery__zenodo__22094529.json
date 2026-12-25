@@ -1,0 +1,129 @@
+{
+  "created": "2026-08-28T13:38:40.567855+00:00",
+  "modified": "2026-08-28T13:38:41.038128+00:00",
+  "id": 22094529,
+  "conceptrecid": "22094528",
+  "doi": "10.5281/zenodo.22094529",
+  "conceptdoi": "10.5281/zenodo.22094528",
+  "doi_url": "https://doi.org/10.5281/zenodo.22094529",
+  "metadata": {
+    "title": "The Sea as Solitude, Sensuality, and Salvation: An Existential, Ecocritical, and Philosophical Reading of Gourahari Das's 'Samudra'",
+    "doi": "10.5281/zenodo.22094529",
+    "publication_date": "2026-08-25",
+    "description": "<p class=\"MsoNormal\"><strong><span>ABSTRACT</span></strong></p>\n<p class=\"MsoNormal\"><span>This research article offers a comprehensive philosophical, aesthetic, and theoretically informed reading of Gourahari Das&rsquo;s <em>&ldquo;Samudra&rdquo;</em> (&ldquo;The Sea&rdquo;), published in <em>Ersama O Anyanya Kabita</em> (2022). The study argues that the poem transcends conventional nature poetry by transforming the sea into an ontological teacher, an affective archive, and a metaphor for the human struggle with solitude, desire, betrayal, suffering, and impermanence. Through close reading of the Odia transliterated text, its English translation, and the accompanying IPA transcription, the analysis examines the poem&rsquo;s distinctive interplay of <em>nīḷa nirjanatā</em> (blue solitude), silence, eroticism, <em>śṛṅgāra</em>, <em>bairāgya</em>, self-love, unfulfilled desire, and existential endurance. Drawing upon existentialism, phenomenology, psychoanalytic criticism, deconstruction, ecocriticism, Indian aesthetic theory, and myth criticism, the study demonstrates how Das destabilizes binary oppositions such as sin/virtue, nectar/poison, pearl/shell, sensuality/renunciation, solitude/companionship, and finite existence/infinite time. Particular attention is given to the culturally specific image of <em>Māṇa Jhoti Chita</em>, through which the sandy shore becomes a ritual and aesthetic body upon which human creativity inscribes itself against impermanence. The poem is further situated comparatively within the international tradition of sea poetry, especially Matthew Arnold&rsquo;s &ldquo;Dover Beach,&rdquo; Samuel Taylor Coleridge&rsquo;s &ldquo;The Rime of the Ancient Mariner,&rdquo; T. S. Eliot&rsquo;s &ldquo;The Dry Salvages,&rdquo; and Derek Walcott&rsquo;s &ldquo;The Sea Is History.&rdquo; The study concludes that Das&rsquo;s sea is neither merely landscape nor metaphorical ornament: it functions as a philosophical interlocutor that teaches the poet to transform private sorrow into poetry, desire into self-awareness, and solitude into a disciplined mode of existence. <em>&ldquo;Samudra&rdquo;</em> thus emerges as a significant contemporary Odia meditation on the paradoxical relationship between suffering, sensuality, selfhood, renunciation, and the infinite.</span></p>\n<p class=\"MsoNormal\"><strong><span>&nbsp;</span></strong></p>\n<p class=\"MsoNormal\"><strong><span>Keywords:</span></strong><span> Sea Poetry; Solitude; Existentialism; Phenomenology; <em>Śṛṅgāra</em>; <em>Bairāgya</em>; Selfhood; Ecocriticism; Psychoanalytic Criticism; Deconstruction; <em>Jhoti Chita</em>; Impermanence.</span></p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Dr. Santosh Kumar Nayak",
+        "affiliation": "Assistant Professor of Odia, O.E.S.-I P.G. Department of Odia, Government Autonomous College, Anugola, Odisha-759143, India"
+      }
+    ],
+    "keywords": [
+      "Sea Poetry; Solitude; Existentialism; Phenomenology; Śṛṅgāra; Bairāgya; Selfhood; Ecocriticism; Psychoanalytic Criticism; Deconstruction; Jhoti Chita; Impermanence."
+    ],
+    "resource_type": {
+      "title": "Journal article",
+      "type": "publication",
+      "subtype": "article"
+    },
+    "journal": {
+      "issue": "4",
+      "title": "American Journal of Sustainable Cities and Society",
+      "volume": "16"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "communities": [
+      {
+        "id": "rspubliction"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "22094528"
+          }
+        }
+      ]
+    }
+  },
+  "title": "The Sea as Solitude, Sensuality, and Salvation: An Existential, Ecocritical, and Philosophical Reading of Gourahari Das's 'Samudra'",
+  "links": {
+    "self": "https://zenodo.org/api/records/22094529",
+    "self_html": "https://zenodo.org/records/22094529",
+    "preview_html": "https://zenodo.org/records/22094529?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.22094529",
+    "self_doi": "https://doi.org/10.5281/zenodo.22094529",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.22094529",
+    "reserve_doi": "https://zenodo.org/api/records/22094529/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/22094528",
+    "parent_html": "https://zenodo.org/records/22094528",
+    "parent_doi": "https://doi.org/10.5281/zenodo.22094528",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.22094528",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:22094529/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:22094529/sequence/default",
+    "files": "https://zenodo.org/api/records/22094529/files",
+    "media_files": "https://zenodo.org/api/records/22094529/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:22094529:29.pdf/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:22094529:29.pdf/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:22094529:29.pdf/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:22094529:29.pdf/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:22094529:29.pdf/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:22094529:29.pdf/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/22094529/versions/latest",
+    "latest_html": "https://zenodo.org/records/22094529/latest",
+    "versions": "https://zenodo.org/api/records/22094529/versions",
+    "draft": "https://zenodo.org/api/records/22094529/draft",
+    "access_links": "https://zenodo.org/api/records/22094529/access/links",
+    "access_grants": "https://zenodo.org/api/records/22094529/access/grants",
+    "access_users": "https://zenodo.org/api/records/22094529/access/users",
+    "access_request": "https://zenodo.org/api/records/22094529/access/request",
+    "access": "https://zenodo.org/api/records/22094529/access",
+    "communities": "https://zenodo.org/api/records/22094529/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/22094529/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/22094529/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/22094529/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/22094529/quota-increase",
+    "requests": "https://zenodo.org/api/records/22094529/requests"
+  },
+  "updated": "2026-08-28T13:38:41.038128+00:00",
+  "recid": "22094529",
+  "revision": 4,
+  "files": [
+    {
+      "id": "3cc45779-355d-4305-a60f-8d064225baed",
+      "key": "29.pdf",
+      "size": 393211,
+      "checksum": "md5:0c57029db9b928e399a8edaaa5c4b02f",
+      "links": {
+        "self": "https://zenodo.org/api/records/22094529/files/29.pdf/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "1248653"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 25,
+    "unique_downloads": 24,
+    "views": 25,
+    "unique_views": 25,
+    "version_downloads": 25,
+    "version_unique_downloads": 24,
+    "version_unique_views": 25,
+    "version_views": 25
+  },
+  "state": "done",
+  "submitted": true
+}

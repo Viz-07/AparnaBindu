@@ -1,0 +1,165 @@
+{
+  "created": "2023-12-28T21:45:27.247797+00:00",
+  "modified": "2026-05-28T13:50:47.273725+00:00",
+  "id": 10348664,
+  "conceptrecid": "10348663",
+  "doi": "10.5281/zenodo.10348664",
+  "conceptdoi": "10.5281/zenodo.10348663",
+  "doi_url": "https://doi.org/10.5281/zenodo.10348664",
+  "metadata": {
+    "title": "Pongal Setup with Super cane rigged",
+    "doi": "10.5281/zenodo.10348664",
+    "publication_date": "2021-01-31",
+    "description": "Its full pongal set up with pongal pot on a holder and a woods for fire with rangoli on the floor with rigged sugercane .\n\nSource: Objaverse 1.0 / Sketchfab",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "rbkavin",
+        "affiliation": "none"
+      }
+    ],
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "communities": [
+      {
+        "id": "3dbigdataspace"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "10348663"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Pongal Setup with Super cane rigged",
+  "links": {
+    "self": "https://zenodo.org/api/records/10348664",
+    "self_html": "https://zenodo.org/records/10348664",
+    "preview_html": "https://zenodo.org/records/10348664?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.10348664",
+    "self_doi": "https://doi.org/10.5281/zenodo.10348664",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.10348664",
+    "reserve_doi": "https://zenodo.org/api/records/10348664/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/10348663",
+    "parent_html": "https://zenodo.org/records/10348663",
+    "parent_doi": "https://doi.org/10.5281/zenodo.10348663",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.10348663",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:10348664/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:10348664/sequence/default",
+    "files": "https://zenodo.org/api/records/10348664/files",
+    "media_files": "https://zenodo.org/api/records/10348664/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:10348664:thumb1.jpeg/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:10348664:thumb1.jpeg/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:10348664:thumb1.jpeg/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:10348664:thumb1.jpeg/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:10348664:thumb1.jpeg/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:10348664:thumb1.jpeg/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/10348664/versions/latest",
+    "latest_html": "https://zenodo.org/records/10348664/latest",
+    "versions": "https://zenodo.org/api/records/10348664/versions",
+    "draft": "https://zenodo.org/api/records/10348664/draft",
+    "access_links": "https://zenodo.org/api/records/10348664/access/links",
+    "access_grants": "https://zenodo.org/api/records/10348664/access/grants",
+    "access_users": "https://zenodo.org/api/records/10348664/access/users",
+    "access_request": "https://zenodo.org/api/records/10348664/access/request",
+    "access": "https://zenodo.org/api/records/10348664/access",
+    "communities": "https://zenodo.org/api/records/10348664/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/10348664/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/10348664/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/10348664/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/10348664/quota-increase",
+    "requests": "https://zenodo.org/api/records/10348664/requests"
+  },
+  "updated": "2026-05-28T13:50:47.273725+00:00",
+  "recid": "10348664",
+  "revision": 9,
+  "files": [
+    {
+      "id": "1100237c-0686-4f58-9416-b46c9dae841a",
+      "key": "thumb1.jpeg",
+      "size": 24090,
+      "checksum": "md5:17cd29cbd0e28573ebaab6cbdaf3c49f",
+      "links": {
+        "self": "https://zenodo.org/api/records/10348664/files/thumb1.jpeg/content"
+      }
+    },
+    {
+      "id": "d115895e-56c7-4249-bd16-6054b5b1a02a",
+      "key": "064a93235da140e9a0d5ad1d4b9df444.glb",
+      "size": 10834808,
+      "checksum": "md5:062afa9d4eeafd661b094710b7a33a79",
+      "links": {
+        "self": "https://zenodo.org/api/records/10348664/files/064a93235da140e9a0d5ad1d4b9df444.glb/content"
+      }
+    },
+    {
+      "id": "20ac957c-1a99-495d-ba36-fae0863418ff",
+      "key": "thumb3.jpeg",
+      "size": 2794,
+      "checksum": "md5:c59cdfb9084f476e2b1b1a58cf35dc64",
+      "links": {
+        "self": "https://zenodo.org/api/records/10348664/files/thumb3.jpeg/content"
+      }
+    },
+    {
+      "id": "38c4e1a3-1317-4e0c-bbf2-0b699bd397e1",
+      "key": "thumb2.jpeg",
+      "size": 13997,
+      "checksum": "md5:bfd1902091c780a062e3ef7882331961",
+      "links": {
+        "self": "https://zenodo.org/api/records/10348664/files/thumb2.jpeg/content"
+      }
+    },
+    {
+      "id": "b18e3c62-9bfe-435f-9308-ac9840c64fa2",
+      "key": "thumb4.jpeg",
+      "size": 551,
+      "checksum": "md5:fa8ce75de86d49ebe382a11817e3ce67",
+      "links": {
+        "self": "https://zenodo.org/api/records/10348664/files/thumb4.jpeg/content"
+      }
+    },
+    {
+      "id": "458f4d4a-76e5-4a49-ac42-70c08e067614",
+      "key": "thumb0.jpeg",
+      "size": 68638,
+      "checksum": "md5:0e627fded8ca70ead028d2901ba25b16",
+      "links": {
+        "self": "https://zenodo.org/api/records/10348664/files/thumb0.jpeg/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "1197195"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 71,
+    "unique_downloads": 69,
+    "views": 67,
+    "unique_views": 65,
+    "version_downloads": 71,
+    "version_unique_downloads": 69,
+    "version_unique_views": 65,
+    "version_views": 67
+  },
+  "state": "done",
+  "submitted": true
+}

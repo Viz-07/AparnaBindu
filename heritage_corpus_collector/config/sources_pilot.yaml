@@ -1,0 +1,519 @@
+# heritage_corpus_collector - source registry
+# Generated from important sources.txt + collection urls.txt (deduplicated)
+# Rights-reserved (section 4) and request-only (section 5) sites are EXCLUDED.
+#
+# PILOT MODE: limits are conservative (~20 per category). After you verify
+# images are on-topic, raise `limit` and `subcategory_depth` per source.
+#
+# region and art_form are GUESSES pending visual review. Add a `relevance`
+# column (unreviewed/pattern/materials_process/off_topic) after inspection.
+
+sources:
+
+  # =========================================================================
+  # 1. WIKIMEDIA COMMONS (open licences, API-driven with pagination)
+  # =========================================================================
+
+  - id: wm_kolam
+    type: wikimedia
+    category: Kolam
+    limit: 20
+    region: "Tamil Nadu"
+    art_form: "Kolam"
+    license: "varies; see per-image metadata"
+    rights_status: open
+    subcategory_depth: 1
+    source_url: https://commons.wikimedia.org/wiki/Category:Kolam
+
+  - id: wm_rangoli
+    type: wikimedia
+    category: Rangoli
+    limit: 20
+    region: "India"
+    art_form: "Rangoli"
+    license: "varies; see per-image metadata"
+    rights_status: open
+    subcategory_depth: 1
+    source_url: https://commons.wikimedia.org/wiki/Category:Rangoli
+
+  - id: wm_rangoli_tamil_nadu
+    type: wikimedia
+    category: Rangoli_of_Tamil_Nadu
+    limit: 20
+    region: "Tamil Nadu"
+    art_form: "Rangoli"
+    license: "varies; see per-image metadata"
+    rights_status: open
+    subcategory_depth: 1
+    source_url: https://commons.wikimedia.org/wiki/Category:Rangoli_of_Tamil_Nadu
+
+  - id: wm_rangoli_kerala
+    type: wikimedia
+    category: Rangoli_of_Kerala
+    limit: 20
+    region: "Kerala"
+    art_form: "Rangoli"
+    license: "varies; see per-image metadata"
+    rights_status: open
+    subcategory_depth: 1
+    source_url: https://commons.wikimedia.org/wiki/Category:Rangoli_of_Kerala
+
+  - id: wm_alpana
+    type: wikimedia
+    category: Alpana
+    limit: 20
+    region: "West Bengal"
+    art_form: "Alpana"
+    license: "varies; see per-image metadata"
+    rights_status: open
+    subcategory_depth: 1
+    source_url: https://commons.wikimedia.org/wiki/Category:Alpana
+
+  - id: wm_pookkalam
+    type: wikimedia
+    category: Pookkalam
+    limit: 20
+    region: "Kerala"
+    art_form: "Pookkalam"
+    license: "varies; see per-image metadata"
+    rights_status: open
+    subcategory_depth: 1
+    source_url: https://commons.wikimedia.org/wiki/Category:Pookkalam
+
+  - id: wm_samkranthi_muggulu
+    type: wikimedia
+    category: Samkranthi_Muggulu
+    limit: 20
+    region: "Andhra Pradesh"
+    art_form: "Muggulu"
+    license: "varies; see per-image metadata"
+    rights_status: open
+    subcategory_depth: 1
+    source_url: https://commons.wikimedia.org/wiki/Category:Samkranthi_Muggulu
+
+  - id: wm_rangoli_andhra
+    type: wikimedia
+    category: Rangoli_of_Andhra_Pradesh
+    limit: 20
+    region: "Andhra Pradesh"
+    art_form: "Rangoli"
+    license: "varies; see per-image metadata"
+    rights_status: open
+    subcategory_depth: 1
+
+  - id: wm_rangoli_karnataka
+    type: wikimedia
+    category: Rangoli_of_Karnataka
+    limit: 20
+    region: "Karnataka"
+    art_form: "Rangoli"
+    license: "varies; see per-image metadata"
+    rights_status: open
+    subcategory_depth: 1
+
+  - id: wm_rangoli_maharashtra
+    type: wikimedia
+    category: Rangoli_of_Maharashtra
+    limit: 20
+    region: "Maharashtra"
+    art_form: "Rangoli"
+    license: "varies; see per-image metadata"
+    rights_status: open
+    subcategory_depth: 1
+
+  - id: wm_rangoli_odisha
+    type: wikimedia
+    category: Rangoli_of_Odisha
+    limit: 20
+    region: "Odisha"
+    art_form: "Rangoli"
+    license: "varies; see per-image metadata"
+    rights_status: open
+    subcategory_depth: 1
+
+  - id: wm_rangoli_assam
+    type: wikimedia
+    category: Rangoli_of_Assam
+    limit: 20
+    region: "Assam"
+    art_form: "Rangoli"
+    license: "varies; see per-image metadata"
+    rights_status: open
+    subcategory_depth: 1
+
+  - id: wm_rangoli_himachal
+    type: wikimedia
+    category: Rangoli_of_Himachal_Pradesh
+    limit: 20
+    region: "Himachal Pradesh"
+    art_form: "Rangoli"
+    license: "varies; see per-image metadata"
+    rights_status: open
+    subcategory_depth: 1
+
+  - id: wm_mandana
+    type: wikimedia
+    category: Mandana
+    limit: 20
+    region: "Rajasthan"
+    art_form: "Mandana"
+    license: "varies; see per-image metadata"
+    rights_status: open
+    subcategory_depth: 1
+
+  - id: wm_aipan
+    type: wikimedia
+    category: Aipan
+    limit: 20
+    region: "Uttarakhand"
+    art_form: "Aipan"
+    license: "varies; see per-image metadata"
+    rights_status: open
+    subcategory_depth: 1
+
+  - id: wm_aripana
+    type: wikimedia
+    category: Aripana
+    limit: 20
+    region: "Bihar"
+    art_form: "Aripana"
+    license: "varies; see per-image metadata"
+    rights_status: open
+    subcategory_depth: 1
+
+  - id: wm_muggu
+    type: wikimedia
+    category: Muggu
+    limit: 20
+    region: "Andhra Pradesh"
+    art_form: "Muggu"
+    license: "varies; see per-image metadata"
+    rights_status: open
+    subcategory_depth: 1
+
+  - id: wm_rangavalli
+    type: wikimedia
+    category: Rangavalli
+    limit: 20
+    region: "Andhra Pradesh"
+    art_form: "Rangavalli"
+    license: "varies; see per-image metadata"
+    rights_status: open
+    subcategory_depth: 1
+
+  - id: wm_chowkpurana
+    type: wikimedia
+    category: Chowk_poorana
+    limit: 20
+    region: "Punjab"
+    art_form: "Chowkpurana"
+    license: "varies; see per-image metadata"
+    rights_status: open
+    subcategory_depth: 1
+
+  - id: wm_sanjhi
+    type: wikimedia
+    category: Sanjhi
+    limit: 20
+    region: "Mathura/Vrindavan"
+    art_form: "Sanjhi"
+    license: "varies; see per-image metadata"
+    rights_status: open
+    subcategory_depth: 1
+
+  - id: wm_jhoti
+    type: wikimedia
+    category: Jhoti
+    limit: 20
+    region: "Odisha"
+    art_form: "Jhoti"
+    license: "varies; see per-image metadata"
+    rights_status: open
+    subcategory_depth: 1
+
+  - id: wm_chita
+    type: wikimedia
+    category: Chita
+    limit: 20
+    region: "Odisha"
+    art_form: "Chita"
+    license: "varies; see per-image metadata"
+    rights_status: open
+    subcategory_depth: 1
+
+  - id: wm_muruja
+    type: wikimedia
+    category: Muruja
+    limit: 20
+    region: "Odisha"
+    art_form: "Muruja"
+    license: "varies; see per-image metadata"
+    rights_status: open
+    subcategory_depth: 1
+
+  - id: wm_kolam_patterns
+    type: wikimedia
+    category: Kolam_patterns
+    limit: 20
+    region: "Tamil Nadu"
+    art_form: "Kolam"
+    license: "varies; see per-image metadata"
+    rights_status: open
+    subcategory_depth: 1
+
+  - id: wm_pulli_kolam
+    type: wikimedia
+    category: Pulli_Kolam
+    limit: 20
+    region: "Tamil Nadu"
+    art_form: "Kolam"
+    license: "varies; see per-image metadata"
+    rights_status: open
+    subcategory_depth: 1
+
+  - id: wm_sikku_kolam
+    type: wikimedia
+    category: Sikku_Kolam
+    limit: 20
+    region: "Tamil Nadu"
+    art_form: "Kolam"
+    license: "varies; see per-image metadata"
+    rights_status: open
+    subcategory_depth: 1
+
+  - id: wm_margazhi_kolam
+    type: wikimedia
+    category: Margazhi_Kolam
+    limit: 20
+    region: "Tamil Nadu"
+    art_form: "Kolam"
+    license: "varies; see per-image metadata"
+    rights_status: open
+    subcategory_depth: 1
+
+  # Wikimedia Commons full-text search sources for art forms without a
+  # matching category name on Commons.
+  - id: wm_aipan_search
+    type: wikimedia
+    query: "Aipan"
+    limit: 20
+    region: "Uttarakhand"
+    art_form: "Aipan"
+    license: "varies; see per-image metadata"
+    rights_status: open
+
+  - id: wm_muggu_search
+    type: wikimedia
+    query: "Muggu"
+    limit: 20
+    region: "Andhra Pradesh"
+    art_form: "Muggu"
+    license: "varies; see per-image metadata"
+    rights_status: open
+
+  - id: wm_pulli_kolam_search
+    type: wikimedia
+    query: "Pulli Kolam"
+    limit: 20
+    region: "Tamil Nadu"
+    art_form: "Kolam"
+    license: "varies; see per-image metadata"
+    rights_status: open
+
+  - id: wm_margazhi_kolam_search
+    type: wikimedia
+    query: "Margazhi Kolam"
+    limit: 20
+    region: "Tamil Nadu"
+    art_form: "Kolam"
+    license: "varies; see per-image metadata"
+    rights_status: open
+
+  # =========================================================================
+  # 2. HTML GALLERY / ARCHIVE SITES (exhaustive scrape via exhaustive_html.py)
+  # =========================================================================
+
+  # D'Source - IIT Bombay (Aipan Uttarakhand gallery)
+  - id: dsource_aipan_gallery
+    type: html
+    url: https://www.dsource.in/gallery/aipan-uttarakhand-part-1
+    limit: 20
+    region: "Uttarakhand"
+    art_form: "Aipan"
+    license: "check per-image; educational resource"
+    rights_status: unknown
+    min_side: 64
+    respect_robots: true
+    selectors:
+      license: "meta[name='license']"
+      artist: "meta[name='author']"
+    items:
+      container: "div.gallary_full"
+      image: "img"
+      title: "h1, h2, h3, h4, figcaption, .caption, .title"
+      artist: ".author, .artist, .credit, .byline"
+      description: ".description, .caption, p"
+      link: "a"
+    pagination:
+      next: "a.next, .next, a[rel='next'], .pagination-next"
+      max_pages: 5
+
+  # Sahapedia - Kolam photo documentation gallery (CC BY-NC-SA unless stated otherwise)
+  - id: sahapedia_photo_documentation
+    type: html
+    url: https://www.sahapedia.org/kolam-photo-documentation
+    limit: 30
+    region: "Tamil Nadu"
+    art_form: "Kolam"
+    license: "CC BY-NC-SA unless stated otherwise"
+    rights_status: restricted
+    min_side: 64
+    respect_robots: true
+    selectors:
+      license: "meta[name='license']"
+      artist: "meta[name='author']"
+    items:
+      container: "a.clicka[data-src]"
+      image_attr: "data-src"
+      title: ".img-caption, h1, h2, h3, figcaption, .caption, .title"
+      artist: ".img-photograph-by, .author, .artist, .credit, .byline"
+      description: ".img-caption, .description, .caption, p"
+      sub_html_attr: "data-sub-html"
+    pagination:
+      next: "a.next, .next, a[rel='next'], .pagination-next"
+      max_pages: 1
+
+  # Sahapedia - Mylapore Kolam Competition 2018 gallery
+  - id: sahapedia_mylapore_competition
+    type: html
+    url: https://www.sahapedia.org/mylapore-kolam-competition-2018
+    limit: 30
+    region: "Tamil Nadu"
+    art_form: "Kolam"
+    license: "CC BY-NC-SA unless stated otherwise"
+    rights_status: restricted
+    min_side: 64
+    respect_robots: true
+    selectors:
+      license: "meta[name='license']"
+      artist: "meta[name='author']"
+    items:
+      container: "a.clicka[data-src]"
+      image_attr: "data-src"
+      title: ".img-caption, h1, h2, h3, figcaption, .caption, .title"
+      artist: ".img-photograph-by, .author, .artist, .credit, .byline"
+      description: ".img-caption, .description, .caption, p"
+      sub_html_attr: "data-sub-html"
+    pagination:
+      next: "a.next, .next, a[rel='next'], .pagination-next"
+      max_pages: 1
+
+  # Sahapedia - Kolam patterns and rituals (article, no gallery images exposed)
+  - id: sahapedia_kolam
+    type: html
+    url: https://www.sahapedia.org/kolam-patterns-and-rituals
+    limit: 20
+    region: "Tamil Nadu"
+    art_form: "Kolam"
+    license: "CC BY-NC-SA unless stated otherwise"
+    rights_status: restricted
+    min_side: 64
+    respect_robots: true
+    selectors:
+      license: "meta[name='license']"
+      artist: "meta[name='author']"
+    items:
+      container: ".gallery-item, .image-item, figure, .item, .media-item"
+      image: "img"
+      title: "h1, h2, h3, h4, figcaption, .caption, .title"
+      artist: ".author, .artist, .credit, .byline"
+      description: ".description, .caption, p"
+      link: "a"
+    pagination:
+      next: "a.next, .next, a[rel='next'], .pagination-next"
+      max_pages: 5
+
+  # Handicrafts.gov.in - Uttarakhand Aipan
+  - id: handicrafts_aipan
+    type: html
+    url: https://handicrafts.gov.in/crafts/All_Crafts/Craft_Categories/Miscellaneous/Folk_Painting/Uttarakhand_Aipan/UttarakhandAipanWebPage.html
+    limit: 20
+    region: "Uttarakhand"
+    art_form: "Aipan"
+    license: "government site; check terms"
+    rights_status: unknown
+    min_side: 64
+    respect_robots: true
+    selectors:
+      license: "meta[name='license']"
+      artist: "meta[name='author']"
+    items:
+      container: "figure, .image-item, .gallery-item, .item"
+      image: "img"
+      title: "h1, h2, h3, h4, figcaption, .caption, .title"
+      artist: ".author, .artist, .credit"
+      description: ".description, .caption, p"
+      link: "a"
+    pagination:
+      next: "a.next, .next, a[rel='next'], .pagination-next"
+      max_pages: 5
+
+  # =========================================================================
+  # 3. CSV / LOCAL FILE ROUTE (for Roboflow exports, Kaggle manual downloads,
+  #    archive.org downloads, Hugging Face manual exports)
+  # =========================================================================
+  #
+  # After you download a dataset manually, create a CSV with columns:
+  # image_path, source, license, rights_status, artist, title, region, art_form
+  # Then run: python scripts/collect.py --source csv --input path/to/your.csv
+  #
+  # Tag Kaggle/HF sets as synthetic or unknown provenance; keep them out of
+  # any real-photo training split.
+  #
+  # Kaggle: synthetic single-stroke dotted (pulli) kolam; CC BY-NC-ND 4.0
+  - id: kaggle_pulli_kolam
+    type: kaggle
+    dataset: "seshadrisivakumar/one-stroke-dotted-pulli-kolam"
+    limit: 200
+    region: "Tamil Nadu"
+    art_form: "Kolam"
+    license: "CC BY-NC-ND 4.0"
+    rights_status: restricted
+
+  # Hugging Face: 400 synthetic kolam text-to-image pairs; licence not stated
+  - id: hf_kolam_text_to_image
+    type: huggingface
+    repo_id: "sumit-06/kolam-text-to-image"
+    limit: 400
+    region: "Tamil Nadu"
+    art_form: "Kolam"
+    license: "not stated; verify dataset card"
+    rights_status: unknown
+
+  # - id: roboflow_kolam_export
+  #   type: csv
+  #   input: "data/downloads/roboflow_kolam/manifest.csv"
+  #   limit: 0
+  #   region: "Tamil Nadu"
+  #   art_form: "Kolam"
+  #   license: "CC BY 4.0"
+  #   rights_status: open
+
+  # =========================================================================
+  # EXCLUDED (per your instruction - do not scrape)
+  # =========================================================================
+  #
+  # Section 4 - Rights-reserved (get permission first):
+  #   https://www.ikolam.com/
+  #   https://rangolidesigns.net/categories/
+  #   https://vinnskolam.com/
+  #   https://www.rangoliworld.org/kolam-collection.html
+  #   https://telugusampada.com/muggulu
+  #
+  # Section 5 - Request-only (not downloadable):
+  #   https://www.nature.com/articles/s40494-025-02229-1
+  #   https://link.springer.com/article/10.1186/s40494-024-01167-8
+  #
+  # Removed from pilot: Floor_artworks, Folk_art_of_Tamil_Nadu, Folk_art_of_Kerala,
+  # Diwali_decorations, Sand_paintings, Flower_carpets_in_India, Onam
+  # (off-topic or too broad). Google Arts & Culture removed (restrictive download).

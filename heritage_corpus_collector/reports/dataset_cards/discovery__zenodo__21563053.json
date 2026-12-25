@@ -1,0 +1,134 @@
+{
+  "created": "2026-07-25T16:11:23.186528+00:00",
+  "modified": "2026-07-25T16:11:23.474578+00:00",
+  "id": 21563053,
+  "conceptrecid": "21563052",
+  "doi": "10.5281/zenodo.21563053",
+  "conceptdoi": "10.5281/zenodo.21563052",
+  "doi_url": "https://doi.org/10.5281/zenodo.21563053",
+  "metadata": {
+    "title": "Significance difference between Psychological Well-Being and Mental Health among Students",
+    "doi": "10.5281/zenodo.21563053",
+    "publication_date": "2019-06-13",
+    "description": "The purpose of this study was the significance difference between psychological well being and mental health among students, The sample of 200 students male and female (100 male 100 Female) were taken as a sample. The research tool for well –being was measured by Psychological well – being scale (PWBS). Which was develop by Prof. S.N. Rai, while the tool Mental health was \"Mental Health Battery\" measured by A.K. Singh and Alpana Sen gupta was used. Psychological well being and Mental Health among students was calculated result revealed, there is significance difference in psychological well – being and mental health of Male and Female students.",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Tewari, Dr. Poonam",
+        "affiliation": null
+      }
+    ],
+    "keywords": [
+      "Psychological well – being",
+      "Mental Health."
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://ijsrst.com/IJSRST2182931",
+        "relation": "isVersionOf",
+        "resource_type": "publication-article",
+        "scheme": "url"
+      }
+    ],
+    "resource_type": {
+      "title": "Journal article",
+      "type": "publication",
+      "subtype": "article"
+    },
+    "journal": {
+      "issue": "3",
+      "pages": "904-909",
+      "title": "ijsrst",
+      "volume": "6"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "21563052"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Significance difference between Psychological Well-Being and Mental Health among Students",
+  "links": {
+    "self": "https://zenodo.org/api/records/21563053",
+    "self_html": "https://zenodo.org/records/21563053",
+    "preview_html": "https://zenodo.org/records/21563053?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.21563053",
+    "self_doi": "https://doi.org/10.5281/zenodo.21563053",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.21563053",
+    "reserve_doi": "https://zenodo.org/api/records/21563053/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/21563052",
+    "parent_html": "https://zenodo.org/records/21563052",
+    "parent_doi": "https://doi.org/10.5281/zenodo.21563052",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.21563052",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:21563053/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:21563053/sequence/default",
+    "files": "https://zenodo.org/api/records/21563053/files",
+    "media_files": "https://zenodo.org/api/records/21563053/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:21563053:10209.pdf/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:21563053:10209.pdf/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:21563053:10209.pdf/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:21563053:10209.pdf/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:21563053:10209.pdf/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:21563053:10209.pdf/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/21563053/versions/latest",
+    "latest_html": "https://zenodo.org/records/21563053/latest",
+    "versions": "https://zenodo.org/api/records/21563053/versions",
+    "draft": "https://zenodo.org/api/records/21563053/draft",
+    "access_links": "https://zenodo.org/api/records/21563053/access/links",
+    "access_grants": "https://zenodo.org/api/records/21563053/access/grants",
+    "access_users": "https://zenodo.org/api/records/21563053/access/users",
+    "access_request": "https://zenodo.org/api/records/21563053/access/request",
+    "access": "https://zenodo.org/api/records/21563053/access",
+    "communities": "https://zenodo.org/api/records/21563053/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/21563053/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/21563053/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/21563053/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/21563053/quota-increase",
+    "requests": "https://zenodo.org/api/records/21563053/requests"
+  },
+  "updated": "2026-07-25T16:11:23.474578+00:00",
+  "recid": "21563053",
+  "revision": 3,
+  "files": [
+    {
+      "id": "a541b3a6-1f48-40c8-b561-e31c3109a4d6",
+      "key": "10209.pdf",
+      "size": 147190,
+      "checksum": "md5:ff5e9e8029c5d0e640d51f73300bf206",
+      "links": {
+        "self": "https://zenodo.org/api/records/21563053/files/10209.pdf/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "1474007"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 15,
+    "unique_downloads": 15,
+    "views": 14,
+    "unique_views": 14,
+    "version_downloads": 15,
+    "version_unique_downloads": 15,
+    "version_unique_views": 14,
+    "version_views": 14
+  },
+  "state": "done",
+  "submitted": true
+}

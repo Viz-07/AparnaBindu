@@ -1,0 +1,126 @@
+{
+  "created": "2026-04-05T09:49:56.790492+00:00",
+  "modified": "2026-04-05T09:49:57.310317+00:00",
+  "id": 19427660,
+  "conceptrecid": "19427659",
+  "doi": "10.5281/zenodo.19427660",
+  "conceptdoi": "10.5281/zenodo.19427659",
+  "doi_url": "https://doi.org/10.5281/zenodo.19427660",
+  "metadata": {
+    "title": "Dots, Lines, and Logic : Women as Architects of Complexity, Cognitive Brilliance, Algorithmic Intelligence, Creativity, and Mastery in Complex Kolam Rooted in Tradition and Computational Thought in Tamil Nadu",
+    "doi": "10.5281/zenodo.19427660",
+    "publication_date": "2026-03-07",
+    "description": "<p>Kolam, the traditional geometric floor art practiced by women in Tamil Nadu, embodies a structured system of dots, lines, and algorithmic continuity, representing both cultural heritage and cognitive sophistication. This study examines women as ―architects of complexity,‖ highlighting the cognitive brilliance, algorithmic intelligence, and creative mastery required to produce intricate kolam patterns. Using qualitative ethnography, semi-structured interviews, video documentation, and structural pattern analysis, the research captures both domestic and competitive practice across multiple age groups. Findings indicate that kolam engages advanced spatial visualization, symmetry recognition, sequential reasoning, recursive thinking, and fine motor coordination, demonstrating how embodied cognition reinforces complex problemsolving. Participation in major kolam competitions&mdash;including the Madurai Kolam Contest, Chennai Deepavali Kolam &amp; Rangoli Championships, and district-level Pongal Kolam Festivals&mdash;further enhances concentration, adaptive intelligence, and emotional regulation, while fostering social confidence, leadership potential, and public recognition of women&rsquo;s expertise. The study situates kolam within the frameworks of ethno mathematics, computational thinking, and embodied cognitive development, illustrating its potential as a culturally grounded pedagogical tool. By linking traditional practice with measurable cognitive, motor, and psychosocial outcomes, this research emphasizes kolam as a medium for holistic skill development, gender empowerment, and epistemic recognition. The findings underscore the value of integrating indigenous knowledge systems into educational strategies, STEM learning, and community-based skill-building initiatives, demonstrating that domestic cultural practices can serve as fertile grounds for intellectual, social, and leadership growth among women and girls.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Dr. Umesh Kannan",
+        "affiliation": null
+      },
+      {
+        "name": "Deepika Singh",
+        "affiliation": null
+      }
+    ],
+    "custom": {
+      "code:codeRepository": "https://ijsrst.com/IJSRST2613937"
+    },
+    "resource_type": {
+      "title": "Conference paper",
+      "type": "publication",
+      "subtype": "conferencepaper"
+    },
+    "journal": {
+      "title": "International Journal of Scientific Research in Science and Technology"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "19427659"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Dots, Lines, and Logic : Women as Architects of Complexity, Cognitive Brilliance, Algorithmic Intelligence, Creativity, and Mastery in Complex Kolam Rooted in Tradition and Computational Thought in Tamil Nadu",
+  "links": {
+    "self": "https://zenodo.org/api/records/19427660",
+    "self_html": "https://zenodo.org/records/19427660",
+    "preview_html": "https://zenodo.org/records/19427660?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.19427660",
+    "self_doi": "https://doi.org/10.5281/zenodo.19427660",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.19427660",
+    "reserve_doi": "https://zenodo.org/api/records/19427660/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/19427659",
+    "parent_html": "https://zenodo.org/records/19427659",
+    "parent_doi": "https://doi.org/10.5281/zenodo.19427659",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.19427659",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:19427660/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:19427660/sequence/default",
+    "files": "https://zenodo.org/api/records/19427660/files",
+    "media_files": "https://zenodo.org/api/records/19427660/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:19427660:14374.pdf/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:19427660:14374.pdf/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:19427660:14374.pdf/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:19427660:14374.pdf/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:19427660:14374.pdf/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:19427660:14374.pdf/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/19427660/versions/latest",
+    "latest_html": "https://zenodo.org/records/19427660/latest",
+    "versions": "https://zenodo.org/api/records/19427660/versions",
+    "draft": "https://zenodo.org/api/records/19427660/draft",
+    "access_links": "https://zenodo.org/api/records/19427660/access/links",
+    "access_grants": "https://zenodo.org/api/records/19427660/access/grants",
+    "access_users": "https://zenodo.org/api/records/19427660/access/users",
+    "access_request": "https://zenodo.org/api/records/19427660/access/request",
+    "access": "https://zenodo.org/api/records/19427660/access",
+    "communities": "https://zenodo.org/api/records/19427660/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/19427660/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/19427660/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/19427660/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/19427660/quota-increase",
+    "requests": "https://zenodo.org/api/records/19427660/requests"
+  },
+  "updated": "2026-04-05T09:49:57.310317+00:00",
+  "recid": "19427660",
+  "revision": 3,
+  "files": [
+    {
+      "id": "2614ce46-cc8e-49d6-8cbd-5f3d4a793af4",
+      "key": "14374.pdf",
+      "size": 355160,
+      "checksum": "md5:6a6c971132ca086b73d10a0743686f3f",
+      "links": {
+        "self": "https://zenodo.org/api/records/19427660/files/14374.pdf/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "1474007"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 30,
+    "unique_downloads": 30,
+    "views": 33,
+    "unique_views": 32,
+    "version_downloads": 30,
+    "version_unique_downloads": 30,
+    "version_unique_views": 32,
+    "version_views": 33
+  },
+  "state": "done",
+  "submitted": true
+}

@@ -1,0 +1,127 @@
+{
+  "created": "2026-09-28T20:00:03.871353+00:00",
+  "modified": "2026-09-28T20:00:04.074564+00:00",
+  "id": 23022904,
+  "conceptrecid": "23022903",
+  "doi": "10.5281/zenodo.23022904",
+  "conceptdoi": "10.5281/zenodo.23022903",
+  "doi_url": "https://doi.org/10.5281/zenodo.23022904",
+  "metadata": {
+    "title": "darshannns/rangoli_codec: v0.1.1 - Rangoli Visual Codec",
+    "doi": "10.5281/zenodo.23022904",
+    "publication_date": "2026-09-28",
+    "description": "<p>A geometric steganography and visual encoding/decoding library utilizing 4-quadrant kaleidoscope Rangoli curves.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "S, Darshan",
+        "affiliation": null,
+        "orcid": "0009-0002-4330-5034"
+      }
+    ],
+    "custom": {
+      "code:codeRepository": "https://github.com/darshannns/rangoli_codec",
+      "code:programmingLanguage": [
+        {
+          "id": "python",
+          "title": {
+            "en": "Python"
+          }
+        }
+      ],
+      "code:developmentStatus": {
+        "id": "active",
+        "title": {
+          "en": "Active"
+        }
+      }
+    },
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "23022903"
+          }
+        }
+      ]
+    }
+  },
+  "title": "darshannns/rangoli_codec: v0.1.1 - Rangoli Visual Codec",
+  "links": {
+    "self": "https://zenodo.org/api/records/23022904",
+    "self_html": "https://zenodo.org/records/23022904",
+    "preview_html": "https://zenodo.org/records/23022904?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.23022904",
+    "self_doi": "https://doi.org/10.5281/zenodo.23022904",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.23022904",
+    "reserve_doi": "https://zenodo.org/api/records/23022904/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/23022903",
+    "parent_html": "https://zenodo.org/records/23022903",
+    "parent_doi": "https://doi.org/10.5281/zenodo.23022903",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.23022903",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:23022904/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:23022904/sequence/default",
+    "files": "https://zenodo.org/api/records/23022904/files",
+    "media_files": "https://zenodo.org/api/records/23022904/media-files",
+    "latest": "https://zenodo.org/api/records/23022904/versions/latest",
+    "latest_html": "https://zenodo.org/records/23022904/latest",
+    "versions": "https://zenodo.org/api/records/23022904/versions",
+    "draft": "https://zenodo.org/api/records/23022904/draft",
+    "access_links": "https://zenodo.org/api/records/23022904/access/links",
+    "access_grants": "https://zenodo.org/api/records/23022904/access/grants",
+    "access_users": "https://zenodo.org/api/records/23022904/access/users",
+    "access_request": "https://zenodo.org/api/records/23022904/access/request",
+    "access": "https://zenodo.org/api/records/23022904/access",
+    "communities": "https://zenodo.org/api/records/23022904/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/23022904/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/23022904/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/23022904/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/23022904/quota-increase",
+    "requests": "https://zenodo.org/api/records/23022904/requests"
+  },
+  "updated": "2026-09-28T20:00:04.074564+00:00",
+  "recid": "23022904",
+  "revision": 3,
+  "files": [
+    {
+      "id": "20a863f3-d9f8-4153-af14-83ca85ac6b6a",
+      "key": "rangoli_codec-0.1.1.zip",
+      "size": 212521,
+      "checksum": "md5:c75657ee6fc9ef5c9ef1e162e8442fb0",
+      "links": {
+        "self": "https://zenodo.org/api/records/23022904/files/rangoli_codec-0.1.1.zip/content"
+      }
+    }
+  ],
+  "swh": {
+    "swhid": "swh:1:dir:6d98ea3d1a27a9dafa77935532de569844aece09;origin=https://doi.org/10.5281/zenodo.23022903;visit=swh:1:snp:352c576983bf669ec47638b48718c86a4bda65d1;anchor=swh:1:rel:e0744c17225e2fc384598c1abc66bdee0aae9eb9;path=rangoli_codec-0.1.1"
+  },
+  "owners": [
+    {
+      "id": "1908197"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 1,
+    "unique_downloads": 1,
+    "views": 18,
+    "unique_views": 16,
+    "version_downloads": 1,
+    "version_unique_downloads": 1,
+    "version_unique_views": 16,
+    "version_views": 18
+  },
+  "state": "done",
+  "submitted": true
+}

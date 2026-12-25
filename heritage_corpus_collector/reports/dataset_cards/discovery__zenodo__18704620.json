@@ -1,0 +1,153 @@
+{
+  "created": "2026-02-19T20:59:48.015603+00:00",
+  "modified": "2026-02-19T21:04:01.962989+00:00",
+  "id": 18704620,
+  "conceptrecid": "18704619",
+  "doi": "10.5281/zenodo.18704620",
+  "conceptdoi": "10.5281/zenodo.18704619",
+  "doi_url": "https://doi.org/10.5281/zenodo.18704620",
+  "metadata": {
+    "title": "SSF Toolkit: Interactive Tools for Slow Sand Filtration Research",
+    "doi": "10.5281/zenodo.18704620",
+    "publication_date": "2026-02-19",
+    "description": "Interactive web-based tools for slow sand filtration research, accompanying the PhD thesis 'From Pores to Pilot Filters: Biofilm-Driven Bacterial Removal in Slow Sand Filtration' by Mandana Samari Kermani (Utrecht University). Includes a two-site kinetic steady-state model, extended colloid filtration theory calculator, EPS-based predictor, scale-dependent predictor, and layer contribution explorer.",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Samari Kermani, Mandana",
+        "affiliation": "Utrecht University"
+      },
+      {
+        "name": "Schijven, Jack",
+        "affiliation": null,
+        "orcid": "0000-0002-9327-1584"
+      },
+      {
+        "name": "Raoof, Amir",
+        "affiliation": "Utrecht University",
+        "orcid": "0000-0003-1613-6546"
+      }
+    ],
+    "contributors": [
+      {
+        "name": "Raoof, Amir",
+        "affiliation": "Utrecht University",
+        "type": "Supervisor",
+        "orcid": "0000-0003-1613-6546"
+      }
+    ],
+    "keywords": [
+      "slow sand filtration",
+      "water treatment",
+      "colloid filtration theory",
+      "biofilm",
+      "Schmutzdecke",
+      "porous media",
+      "extracellular polymeric substances",
+      "QMRA"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/PorousLab/ssf-toolkit",
+        "relation": "isSupplementTo",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://porouslab.github.io/ssf-toolkit/",
+        "relation": "isDocumentedBy",
+        "scheme": "url"
+      }
+    ],
+    "version": "v1.0.0",
+    "custom": {
+      "code:codeRepository": "https://github.com/PorousLab/ssf-toolkit"
+    },
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "license": {
+      "id": "mit-license"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "18704619"
+          }
+        }
+      ]
+    }
+  },
+  "title": "SSF Toolkit: Interactive Tools for Slow Sand Filtration Research",
+  "links": {
+    "self": "https://zenodo.org/api/records/18704620",
+    "self_html": "https://zenodo.org/records/18704620",
+    "preview_html": "https://zenodo.org/records/18704620?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.18704620",
+    "self_doi": "https://doi.org/10.5281/zenodo.18704620",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.18704620",
+    "reserve_doi": "https://zenodo.org/api/records/18704620/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/18704619",
+    "parent_html": "https://zenodo.org/records/18704619",
+    "parent_doi": "https://doi.org/10.5281/zenodo.18704619",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.18704619",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:18704620/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:18704620/sequence/default",
+    "files": "https://zenodo.org/api/records/18704620/files",
+    "media_files": "https://zenodo.org/api/records/18704620/media-files",
+    "latest": "https://zenodo.org/api/records/18704620/versions/latest",
+    "latest_html": "https://zenodo.org/records/18704620/latest",
+    "versions": "https://zenodo.org/api/records/18704620/versions",
+    "draft": "https://zenodo.org/api/records/18704620/draft",
+    "access_links": "https://zenodo.org/api/records/18704620/access/links",
+    "access_grants": "https://zenodo.org/api/records/18704620/access/grants",
+    "access_users": "https://zenodo.org/api/records/18704620/access/users",
+    "access_request": "https://zenodo.org/api/records/18704620/access/request",
+    "access": "https://zenodo.org/api/records/18704620/access",
+    "communities": "https://zenodo.org/api/records/18704620/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/18704620/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/18704620/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/18704620/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/18704620/quota-increase",
+    "requests": "https://zenodo.org/api/records/18704620/requests"
+  },
+  "updated": "2026-02-19T21:04:01.962989+00:00",
+  "recid": "18704620",
+  "revision": 6,
+  "files": [
+    {
+      "id": "d6ba388e-d119-45eb-85a1-3ba2d9ac1b3c",
+      "key": "PorousLab/ssf-toolkit-v1.0.0.zip",
+      "size": 127437,
+      "checksum": "md5:5d8cf9cb4f18a85b5b760a607a753fda",
+      "links": {
+        "self": "https://zenodo.org/api/records/18704620/files/PorousLab/ssf-toolkit-v1.0.0.zip/content"
+      }
+    }
+  ],
+  "swh": {
+    "swhid": "swh:1:dir:f4c3c1c608783c87cbab45e2055badfd1b8cc69d;origin=https://doi.org/10.5281/zenodo.18704619;visit=swh:1:snp:073fdb7bbd274797aa7d6e6b8bbe2425d6978e34;anchor=swh:1:rel:af453345ee5f8e23eb539b2baead18423b303e45;path=PorousLab-ssf-toolkit-1c26088"
+  },
+  "owners": [
+    {
+      "id": "1551603"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 12,
+    "unique_downloads": 12,
+    "views": 233,
+    "unique_views": 228,
+    "version_downloads": 12,
+    "version_unique_downloads": 12,
+    "version_unique_views": 228,
+    "version_views": 233
+  },
+  "state": "done",
+  "submitted": true
+}

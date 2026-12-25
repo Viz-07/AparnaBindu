@@ -1,0 +1,33 @@
+{
+  "ref": "preygle/traditional-kolam-geometric-patterns-dataset",
+  "metadata": {
+    "info": {
+      "datasetId": 9477572,
+      "datasetSlug": "traditional-kolam-geometric-patterns-dataset",
+      "ownerUser": "preygle",
+      "usabilityRating": 0.125,
+      "totalViews": 185,
+      "totalDownloads": 44,
+      "title": "Traditional Kolam Geometric Patterns Dataset",
+      "subtitle": "",
+      "description": "",
+      "licenses": [
+        {
+          "name": "MIT"
+        }
+      ],
+      "expectedUpdateFrequency": "not specified"
+    }
+  },
+  "title": "Traditional Kolam Geometric Patterns Dataset",
+  "subtitle": "",
+  "license_name": "MIT",
+  "total_bytes": 750045162,
+  "last_updated": "2026-02-12 16:10:27.057000",
+  "usability_rating": 0.125,
+  "download_count": 44,
+  "creator_name": "Preygle",
+  "url": "https://www.kaggle.com/datasets/preygle/traditional-kolam-geometric-patterns-dataset",
+  "current_version_number": 1,
+  "saved": "2026-12-25T14:10:09Z"
+}

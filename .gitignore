@@ -68,3 +68,5 @@ paper/submissions/prl/*.docx
 paper/submissions/sivp/*.pdf
 paper/submissions/sivp/*.docx
 paper/submissions/joch/latex_source.zip
+heritage_corpus_collector/metadata/*.bak*
+heritage_corpus_collector/reports/throttle_log_*.json

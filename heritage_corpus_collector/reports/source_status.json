@@ -1,0 +1,2342 @@
+{
+  "kaggle_siddharthmagesh_rangoli_detection_dataset": {
+    "status": "complete",
+    "time": "2026-12-25T13:31:28Z",
+    "run_id": "20261225T190105-f2071f",
+    "result": "ok",
+    "saved": 348,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_rangoli": {
+    "status": "complete",
+    "time": "2026-12-25T13:31:45Z",
+    "run_id": "20261225T190105-f2071f",
+    "result": "ok",
+    "saved": 1,
+    "sightings": 0,
+    "error": ""
+  },
+  "dsource_aipan_gallery": {
+    "status": "complete",
+    "time": "2026-12-25T13:32:13Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "sahapedia_photo_documentation": {
+    "status": "complete",
+    "time": "2026-12-25T13:32:14Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "sahapedia_mylapore_competition": {
+    "status": "complete",
+    "time": "2026-12-25T13:32:14Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "sahapedia_kolam": {
+    "status": "complete",
+    "time": "2026-12-25T13:32:15Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "handicrafts_aipan": {
+    "status": "complete",
+    "time": "2026-12-25T13:33:18Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "hf_ayshthkr_kolam_dataset": {
+    "status": "complete",
+    "time": "2026-12-25T13:33:34Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 206,
+    "sightings": 941,
+    "error": ""
+  },
+  "hf_dikshant_2005_kolamimages": {
+    "status": "complete",
+    "time": "2026-12-25T13:45:34Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 400,
+    "error": ""
+  },
+  "hf_kolam_text_to_image": {
+    "status": "complete",
+    "time": "2026-12-25T13:45:37Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "hf_sumit_06_kolam_text_to_image_2": {
+    "status": "complete",
+    "time": "2026-12-25T13:45:42Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 11,
+    "error": ""
+  },
+  "hf_sumit_06_kolam_text_to_image_3": {
+    "status": "complete",
+    "time": "2026-12-25T13:47:14Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 669,
+    "sightings": 1,
+    "error": ""
+  },
+  "wm_pookkalam": {
+    "status": "complete",
+    "time": "2026-12-25T13:53:17Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 574,
+    "sightings": 1,
+    "error": ""
+  },
+  "kaggle_ar1tr0_alpona_gen": {
+    "status": "complete",
+    "time": "2026-12-25T14:05:56Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 13000,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_rangoli": {
+    "status": "complete",
+    "time": "2026-12-25T14:08:21Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 542,
+    "sightings": 137,
+    "error": ""
+  },
+  "kaggle_ashish369_rangoli_images": {
+    "status": "complete",
+    "time": "2026-12-25T14:10:06Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 6531,
+    "sightings": 6259,
+    "error": ""
+  },
+  "wm_kolam": {
+    "status": "complete",
+    "time": "2026-12-25T14:12:11Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 168,
+    "sightings": 19,
+    "error": ""
+  },
+  "wm_cat_pookkalam_photographs_by_vijayanrajapuram": {
+    "status": "complete",
+    "time": "2026-12-25T14:12:23Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 1,
+    "sightings": 190,
+    "error": ""
+  },
+  "kaggle_preygle_traditional_kolam_geometric_patterns_dataset": {
+    "status": "complete",
+    "time": "2026-12-25T14:15:02Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 3828,
+    "sightings": 1,
+    "error": ""
+  },
+  "kaggle_pulli_kolam": {
+    "status": "complete",
+    "time": "2026-12-25T14:15:42Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 18,
+    "sightings": 382,
+    "error": ""
+  },
+  "zenodo_17921033": {
+    "status": "complete",
+    "time": "2026-12-25T14:16:20Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 1,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_kolam_rangoli": {
+    "status": "complete",
+    "time": "2026-12-25T14:16:22Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 1,
+    "error": ""
+  },
+  "eu_kolam_design": {
+    "status": "complete",
+    "time": "2026-12-25T14:16:36Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 24,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_kolam_tamil": {
+    "status": "complete",
+    "time": "2026-12-25T14:16:42Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 12,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_kolam_india": {
+    "status": "complete",
+    "time": "2026-12-25T14:16:44Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 2,
+    "sightings": 1,
+    "error": ""
+  },
+  "eu_kolam_chennai": {
+    "status": "complete",
+    "time": "2026-12-25T14:16:45Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_kolam_madurai": {
+    "status": "complete",
+    "time": "2026-12-25T14:16:45Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_kolam_mylapore": {
+    "status": "complete",
+    "time": "2026-12-25T14:16:46Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_kolam_pongal": {
+    "status": "complete",
+    "time": "2026-12-25T14:16:46Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_pongal_kolam": {
+    "status": "complete",
+    "time": "2026-12-25T14:16:47Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_margazhi_kolam": {
+    "status": "complete",
+    "time": "2026-12-25T14:16:47Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_pulli_kolam": {
+    "status": "complete",
+    "time": "2026-12-25T14:16:48Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_sikku_kolam": {
+    "status": "complete",
+    "time": "2026-12-25T14:16:48Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_kambi_kolam": {
+    "status": "complete",
+    "time": "2026-12-25T14:16:49Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_padi_kolam": {
+    "status": "complete",
+    "time": "2026-12-25T14:16:49Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_neli_kolam": {
+    "status": "complete",
+    "time": "2026-12-25T14:16:50Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_kolam_dots": {
+    "status": "complete",
+    "time": "2026-12-25T14:16:52Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 4,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_kolam_threshold": {
+    "status": "complete",
+    "time": "2026-12-25T14:16:53Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_rice_flour_kolam": {
+    "status": "complete",
+    "time": "2026-12-25T14:16:53Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_deepavali_kolam": {
+    "status": "complete",
+    "time": "2026-12-25T14:16:54Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_karthigai_deepam_kolam": {
+    "status": "complete",
+    "time": "2026-12-25T14:16:54Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_97ec199e": {
+    "status": "complete",
+    "time": "2026-12-25T14:16:55Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_e1dbc571": {
+    "status": "complete",
+    "time": "2026-12-25T14:16:55Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_9565e2ac": {
+    "status": "complete",
+    "time": "2026-12-25T14:16:56Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_342ab30a": {
+    "status": "complete",
+    "time": "2026-12-25T14:16:56Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_180cb694": {
+    "status": "complete",
+    "time": "2026-12-25T14:16:57Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_muggu": {
+    "status": "complete",
+    "time": "2026-12-25T14:16:57Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_muggulu": {
+    "status": "complete",
+    "time": "2026-12-25T14:16:58Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_sankranti_muggulu": {
+    "status": "complete",
+    "time": "2026-12-25T14:16:58Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_rangavalli": {
+    "status": "complete",
+    "time": "2026-12-25T14:16:59Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_16ed0e31": {
+    "status": "complete",
+    "time": "2026-12-25T14:17:00Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_a7c1937a": {
+    "status": "complete",
+    "time": "2026-12-25T14:17:00Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_5ba3792e": {
+    "status": "complete",
+    "time": "2026-12-25T14:17:01Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_rangole": {
+    "status": "complete",
+    "time": "2026-12-25T14:17:01Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_cat_images_from_wiki_loves_onam_2024_pookalam": {
+    "status": "complete",
+    "time": "2026-12-25T14:17:02Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 130,
+    "sightings": 57,
+    "error": ""
+  },
+  "eu_521d7460": {
+    "status": "complete",
+    "time": "2026-12-25T14:17:02Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_0d8c0d76": {
+    "status": "complete",
+    "time": "2026-12-25T14:17:04Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_pookalam": {
+    "status": "complete",
+    "time": "2026-12-25T14:17:04Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_pookkalam": {
+    "status": "complete",
+    "time": "2026-12-25T14:17:05Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_athapookalam": {
+    "status": "complete",
+    "time": "2026-12-25T14:17:06Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_onam_pookalam": {
+    "status": "complete",
+    "time": "2026-12-25T14:17:06Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_9be735d6": {
+    "status": "complete",
+    "time": "2026-12-25T14:17:07Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_eb29aa2f": {
+    "status": "complete",
+    "time": "2026-12-25T14:17:07Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_bf678acc": {
+    "status": "complete",
+    "time": "2026-12-25T14:17:08Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_rangoli_design": {
+    "status": "complete",
+    "time": "2026-12-25T14:17:08Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_diwali_rangoli": {
+    "status": "complete",
+    "time": "2026-12-25T14:17:09Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_sanskar_bharati_rangoli": {
+    "status": "complete",
+    "time": "2026-12-25T14:17:09Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_flower_rangoli": {
+    "status": "complete",
+    "time": "2026-12-25T14:17:10Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_caf4eeda": {
+    "status": "complete",
+    "time": "2026-12-25T14:17:10Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_e45d997b": {
+    "status": "complete",
+    "time": "2026-12-25T14:17:11Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_fca7483b": {
+    "status": "complete",
+    "time": "2026-12-25T14:17:11Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_mandana_painting": {
+    "status": "complete",
+    "time": "2026-12-25T14:17:12Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 1,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_mandana_art": {
+    "status": "complete",
+    "time": "2026-12-25T14:17:14Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 1,
+    "error": ""
+  },
+  "eu_d807ae90": {
+    "status": "complete",
+    "time": "2026-12-25T14:17:14Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_chowk_purana": {
+    "status": "complete",
+    "time": "2026-12-25T14:17:15Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_chowk_poorana": {
+    "status": "complete",
+    "time": "2026-12-25T14:17:15Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_sanjhi": {
+    "status": "complete",
+    "time": "2026-12-25T14:17:31Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 8,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_aipan": {
+    "status": "complete",
+    "time": "2026-12-25T14:17:32Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_0f68c815": {
+    "status": "complete",
+    "time": "2026-12-25T14:17:32Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_aripan": {
+    "status": "complete",
+    "time": "2026-12-25T14:17:33Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_aripana": {
+    "status": "complete",
+    "time": "2026-12-25T17:18:33Z",
+    "run_id": "20261225T224822-78dd60",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 3,
+    "error": ""
+  },
+  "eu_ddeff4be": {
+    "status": "complete",
+    "time": "2026-12-25T14:17:47Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_alpana": {
+    "status": "complete",
+    "time": "2026-12-25T14:17:50Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 1,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_alpona": {
+    "status": "complete",
+    "time": "2026-12-25T17:18:34Z",
+    "run_id": "20261225T224822-78dd60",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 1,
+    "error": ""
+  },
+  "eu_5cd85448": {
+    "status": "complete",
+    "time": "2026-12-25T14:18:00Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_b6f6e339": {
+    "status": "complete",
+    "time": "2026-12-25T14:18:01Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_jhoti_chita": {
+    "status": "complete",
+    "time": "2026-12-25T14:18:01Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_jhoti": {
+    "status": "complete",
+    "time": "2026-12-25T14:18:02Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_837f0299": {
+    "status": "complete",
+    "time": "2026-12-25T14:18:02Z",
+    "run_id": "20261225T190211-9c2857",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "eu_muruja": {
+    "status": "complete",
+    "time": "2026-12-25T17:18:35Z",
+    "run_id": "20261225T224822-78dd60",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 16,
+    "error": ""
+  },
+  "wm_cat_images_from_wiki_loves_onam_2025_pookalam": {
+    "status": "complete",
+    "time": "2026-12-25T14:21:29Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 102,
+    "sightings": 35,
+    "error": ""
+  },
+  "wm_rangoli_maharashtra": {
+    "status": "complete",
+    "time": "2026-12-25T14:21:33Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 51,
+    "error": ""
+  },
+  "wm_cat_images_from_wiki_loves_onam_2026_pookalam": {
+    "status": "complete",
+    "time": "2026-12-25T14:23:12Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 30,
+    "sightings": 31,
+    "error": ""
+  },
+  "wm_cat_rangoli_of_india": {
+    "status": "complete",
+    "time": "2026-12-25T14:24:04Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 18,
+    "sightings": 293,
+    "error": ""
+  },
+  "wm_cat_pookkalam_at_nithyananda_ashram_kanhangad": {
+    "status": "complete",
+    "time": "2026-12-25T14:24:07Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 51,
+    "error": ""
+  },
+  "wm_cat_dev_deepavali_rangoli": {
+    "status": "complete",
+    "time": "2026-12-25T14:24:09Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 48,
+    "error": ""
+  },
+  "wm_alpana": {
+    "status": "complete",
+    "time": "2026-12-25T14:24:13Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 37,
+    "error": ""
+  },
+  "wm_samkranthi_muggulu": {
+    "status": "complete",
+    "time": "2026-12-25T14:24:15Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 20,
+    "error": ""
+  },
+  "wm_rangoli_andhra": {
+    "status": "complete",
+    "time": "2026-12-25T14:24:18Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 56,
+    "error": ""
+  },
+  "wm_rangoli_tamil_nadu": {
+    "status": "complete",
+    "time": "2026-12-25T14:24:19Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 7,
+    "error": ""
+  },
+  "wm_jhoti": {
+    "status": "complete",
+    "time": "2026-12-25T14:24:22Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 1,
+    "sightings": 1,
+    "error": ""
+  },
+  "wm_cat_pookkalam_at_nithyananda_ashram_in_2026": {
+    "status": "complete",
+    "time": "2026-12-25T14:24:24Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 21,
+    "error": ""
+  },
+  "wm_cat_petronas_deepavali_kolam": {
+    "status": "complete",
+    "time": "2026-12-25T14:24:26Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 20,
+    "error": ""
+  },
+  "wm_cat_pookkalam_petals": {
+    "status": "complete",
+    "time": "2026-12-25T14:24:27Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 20,
+    "error": ""
+  },
+  "wm_cat_alpana_on_faces": {
+    "status": "complete",
+    "time": "2026-12-25T14:24:29Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 15,
+    "error": ""
+  },
+  "wm_rangoli_assam": {
+    "status": "complete",
+    "time": "2026-12-25T14:24:29Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_rangoli_karnataka": {
+    "status": "complete",
+    "time": "2026-12-25T14:24:29Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_cat_pookkalam_designs": {
+    "status": "complete",
+    "time": "2026-12-25T14:24:31Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 3,
+    "error": ""
+  },
+  "wm_cat_flowers_in_rangoli": {
+    "status": "complete",
+    "time": "2026-12-25T14:24:32Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 6,
+    "error": ""
+  },
+  "wm_rangoli_odisha": {
+    "status": "complete",
+    "time": "2026-12-25T14:24:32Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_rangoli_kerala": {
+    "status": "complete",
+    "time": "2026-12-25T14:24:32Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_cat_97ec199e": {
+    "status": "complete",
+    "time": "2026-12-25T14:24:36Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 2,
+    "sightings": 1,
+    "error": ""
+  },
+  "wm_cat_5cd85448": {
+    "status": "complete",
+    "time": "2026-12-25T14:24:42Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 2,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_cat_342ab30a": {
+    "status": "complete",
+    "time": "2026-12-25T14:24:48Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 1,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_cat_9be735d6": {
+    "status": "complete",
+    "time": "2026-12-25T14:24:49Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 1,
+    "error": ""
+  },
+  "wm_rangoli_himachal": {
+    "status": "complete",
+    "time": "2026-12-25T14:24:49Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_cat_rangoli_of_god": {
+    "status": "complete",
+    "time": "2026-12-25T14:24:50Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 1,
+    "error": ""
+  },
+  "wm_cat_rangoli_of_nepal": {
+    "status": "complete",
+    "time": "2026-12-25T14:24:51Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 1,
+    "error": ""
+  },
+  "wm_cat_rangoli_of_rajasthan": {
+    "status": "complete",
+    "time": "2026-12-25T14:24:52Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 1,
+    "error": ""
+  },
+  "wm_cat_70e90d35": {
+    "status": "complete",
+    "time": "2026-12-25T14:24:56Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 1,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_cat_b6f6e339": {
+    "status": "complete",
+    "time": "2026-12-25T14:24:58Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 1,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_kolam_rangoli": {
+    "status": "complete",
+    "time": "2026-12-25T14:24:59Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_kolam_design": {
+    "status": "complete",
+    "time": "2026-12-25T14:24:59Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_kolam_tamil": {
+    "status": "complete",
+    "time": "2026-12-25T14:25:05Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 1,
+    "sightings": 49,
+    "error": ""
+  },
+  "wm_search_kolam_india": {
+    "status": "complete",
+    "time": "2026-12-25T14:25:05Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_kolam_chennai": {
+    "status": "complete",
+    "time": "2026-12-25T14:25:06Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_kolam_madurai": {
+    "status": "complete",
+    "time": "2026-12-25T14:25:06Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_kolam_mylapore": {
+    "status": "complete",
+    "time": "2026-12-25T14:25:07Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_kolam_pongal": {
+    "status": "complete",
+    "time": "2026-12-25T14:25:07Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_pongal_kolam": {
+    "status": "complete",
+    "time": "2026-12-25T14:25:08Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_margazhi_kolam_search": {
+    "status": "complete",
+    "time": "2026-12-25T14:25:08Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_pulli_kolam_search": {
+    "status": "complete",
+    "time": "2026-12-25T14:25:09Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_sikku_kolam": {
+    "status": "complete",
+    "time": "2026-12-25T14:25:09Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_kambi_kolam": {
+    "status": "complete",
+    "time": "2026-12-25T14:25:11Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 14,
+    "error": ""
+  },
+  "wm_search_padi_kolam": {
+    "status": "complete",
+    "time": "2026-12-25T14:25:30Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 9,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_neli_kolam": {
+    "status": "complete",
+    "time": "2026-12-25T14:25:31Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_kolam_dots": {
+    "status": "complete",
+    "time": "2026-12-25T14:25:33Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 1,
+    "sightings": 1,
+    "error": ""
+  },
+  "wm_search_kolam_threshold": {
+    "status": "complete",
+    "time": "2026-12-25T14:25:34Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_rice_flour_kolam": {
+    "status": "complete",
+    "time": "2026-12-25T14:25:34Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_deepavali_kolam": {
+    "status": "complete",
+    "time": "2026-12-25T14:25:41Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 3,
+    "sightings": 31,
+    "error": ""
+  },
+  "wm_search_karthigai_deepam_kolam": {
+    "status": "complete",
+    "time": "2026-12-25T14:25:43Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 1,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_97ec199e": {
+    "status": "complete",
+    "time": "2026-12-25T14:26:01Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 9,
+    "sightings": 36,
+    "error": ""
+  },
+  "wm_search_e1dbc571": {
+    "status": "complete",
+    "time": "2026-12-25T14:26:02Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 2,
+    "error": ""
+  },
+  "wm_search_9565e2ac": {
+    "status": "complete",
+    "time": "2026-12-25T14:26:02Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_342ab30a": {
+    "status": "complete",
+    "time": "2026-12-25T14:26:03Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_180cb694": {
+    "status": "complete",
+    "time": "2026-12-25T14:26:20Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 2,
+    "sightings": 247,
+    "error": ""
+  },
+  "wm_muggu_search": {
+    "status": "complete",
+    "time": "2026-12-25T14:26:23Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 30,
+    "error": ""
+  },
+  "wm_search_muggulu": {
+    "status": "complete",
+    "time": "2026-12-25T14:26:24Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_sankranti_muggulu": {
+    "status": "complete",
+    "time": "2026-12-25T14:26:27Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 1,
+    "sightings": 22,
+    "error": ""
+  },
+  "wm_search_rangavalli": {
+    "status": "complete",
+    "time": "2026-12-25T14:26:28Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_16ed0e31": {
+    "status": "complete",
+    "time": "2026-12-25T14:26:28Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_a7c1937a": {
+    "status": "complete",
+    "time": "2026-12-25T14:26:32Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 50,
+    "error": ""
+  },
+  "wm_search_5ba3792e": {
+    "status": "complete",
+    "time": "2026-12-25T14:26:35Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 50,
+    "error": ""
+  },
+  "wm_search_rangole": {
+    "status": "complete",
+    "time": "2026-12-25T14:26:36Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_521d7460": {
+    "status": "complete",
+    "time": "2026-12-25T14:31:32Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 140,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_0d8c0d76": {
+    "status": "complete",
+    "time": "2026-12-25T14:31:32Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_pookalam": {
+    "status": "complete",
+    "time": "2026-12-25T14:31:41Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 2,
+    "sightings": 47,
+    "error": ""
+  },
+  "wm_search_pookkalam": {
+    "status": "complete",
+    "time": "2026-12-25T14:31:41Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_athapookalam": {
+    "status": "complete",
+    "time": "2026-12-25T14:31:42Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_onam_pookalam": {
+    "status": "complete",
+    "time": "2026-12-25T14:31:42Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_9be735d6": {
+    "status": "complete",
+    "time": "2026-12-25T14:31:52Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 5,
+    "sightings": 44,
+    "error": ""
+  },
+  "wm_search_eb29aa2f": {
+    "status": "complete",
+    "time": "2026-12-25T14:31:57Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 1,
+    "sightings": 8,
+    "error": ""
+  },
+  "wm_search_bf678acc": {
+    "status": "complete",
+    "time": "2026-12-25T14:31:57Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_rangoli": {
+    "status": "complete",
+    "time": "2026-12-25T14:31:58Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_rangoli_design": {
+    "status": "complete",
+    "time": "2026-12-25T14:32:14Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 10,
+    "sightings": 76,
+    "error": ""
+  },
+  "wm_search_diwali_rangoli": {
+    "status": "complete",
+    "time": "2026-12-25T14:32:14Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_sanskar_bharati_rangoli": {
+    "status": "complete",
+    "time": "2026-12-25T14:32:15Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_flower_rangoli": {
+    "status": "complete",
+    "time": "2026-12-25T14:32:26Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 6,
+    "sightings": 44,
+    "error": ""
+  },
+  "wm_search_caf4eeda": {
+    "status": "complete",
+    "time": "2026-12-25T14:32:27Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_e45d997b": {
+    "status": "complete",
+    "time": "2026-12-25T14:32:27Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_fca7483b": {
+    "status": "complete",
+    "time": "2026-12-25T14:32:29Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 1,
+    "sightings": 2,
+    "error": ""
+  },
+  "wm_search_mandana_painting": {
+    "status": "complete",
+    "time": "2026-12-25T14:32:35Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 3,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_mandana_art": {
+    "status": "complete",
+    "time": "2026-12-25T14:32:36Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_d807ae90": {
+    "status": "complete",
+    "time": "2026-12-25T14:32:36Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_chowk_purana": {
+    "status": "complete",
+    "time": "2026-12-25T14:32:37Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_chowk_poorana": {
+    "status": "complete",
+    "time": "2026-12-25T14:32:37Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_sanjhi": {
+    "status": "complete",
+    "time": "2026-12-25T14:32:38Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_aipan_search": {
+    "status": "complete",
+    "time": "2026-12-25T14:32:38Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_0f68c815": {
+    "status": "complete",
+    "time": "2026-12-25T14:32:39Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_aripan": {
+    "status": "complete",
+    "time": "2026-12-25T14:32:44Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 2,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_aripana": {
+    "status": "complete",
+    "time": "2026-12-25T14:32:50Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 3,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_ddeff4be": {
+    "status": "complete",
+    "time": "2026-12-25T14:32:51Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_alpana": {
+    "status": "complete",
+    "time": "2026-12-25T14:32:51Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_alpona": {
+    "status": "complete",
+    "time": "2026-12-25T14:32:51Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_5cd85448": {
+    "status": "complete",
+    "time": "2026-12-25T14:32:52Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_b6f6e339": {
+    "status": "complete",
+    "time": "2026-12-25T14:33:02Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 3,
+    "sightings": 95,
+    "error": ""
+  },
+  "wm_search_jhoti_chita": {
+    "status": "complete",
+    "time": "2026-12-25T14:33:03Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_jhoti": {
+    "status": "complete",
+    "time": "2026-12-25T14:33:03Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "wm_search_837f0299": {
+    "status": "complete",
+    "time": "2026-12-25T14:33:09Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 3,
+    "sightings": 6,
+    "error": ""
+  },
+  "wm_search_muruja": {
+    "status": "complete",
+    "time": "2026-12-25T14:33:09Z",
+    "run_id": "20261225T190211-d7a69b",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "archive_org_floor_art": {
+    "status": "complete",
+    "time": "2026-12-25T17:19:36Z",
+    "run_id": "20261225T224822-78dd60",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": ""
+  },
+  "ov_kolam_rangoli": {
+    "status": "partial",
+    "time": "2026-12-25T15:20:38Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 116,
+    "sightings": 4,
+    "error": "HTTP 429 on page 7: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78941 seconds.\"}"
+  },
+  "ov_kolam_design": {
+    "status": "partial",
+    "time": "2026-12-25T15:20:40Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78939 seconds.\"}"
+  },
+  "ov_kolam_tamil": {
+    "status": "partial",
+    "time": "2026-12-25T15:20:42Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78937 seconds.\"}"
+  },
+  "ov_kolam_india": {
+    "status": "partial",
+    "time": "2026-12-25T15:20:46Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78933 seconds.\"}"
+  },
+  "ov_kolam_chennai": {
+    "status": "partial",
+    "time": "2026-12-25T15:20:55Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78924 seconds.\"}"
+  },
+  "ov_kolam_madurai": {
+    "status": "partial",
+    "time": "2026-12-25T15:21:12Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78907 seconds.\"}"
+  },
+  "ov_kolam_mylapore": {
+    "status": "partial",
+    "time": "2026-12-25T15:21:41Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78877 seconds.\"}"
+  },
+  "ov_kolam_pongal": {
+    "status": "partial",
+    "time": "2026-12-25T15:22:13Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78846 seconds.\"}"
+  },
+  "ov_pongal_kolam": {
+    "status": "partial",
+    "time": "2026-12-25T15:22:43Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78816 seconds.\"}"
+  },
+  "ov_margazhi_kolam": {
+    "status": "partial",
+    "time": "2026-12-25T15:23:14Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78785 seconds.\"}"
+  },
+  "ov_pulli_kolam": {
+    "status": "partial",
+    "time": "2026-12-25T15:23:44Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78755 seconds.\"}"
+  },
+  "ov_sikku_kolam": {
+    "status": "partial",
+    "time": "2026-12-25T15:24:15Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78724 seconds.\"}"
+  },
+  "ov_kambi_kolam": {
+    "status": "partial",
+    "time": "2026-12-25T15:24:45Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78694 seconds.\"}"
+  },
+  "ov_padi_kolam": {
+    "status": "partial",
+    "time": "2026-12-25T15:25:16Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78663 seconds.\"}"
+  },
+  "ov_neli_kolam": {
+    "status": "partial",
+    "time": "2026-12-25T15:25:46Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78633 seconds.\"}"
+  },
+  "ov_kolam_dots": {
+    "status": "partial",
+    "time": "2026-12-25T15:26:17Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78602 seconds.\"}"
+  },
+  "ov_kolam_threshold": {
+    "status": "partial",
+    "time": "2026-12-25T15:26:47Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78572 seconds.\"}"
+  },
+  "ov_rice_flour_kolam": {
+    "status": "partial",
+    "time": "2026-12-25T15:27:18Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78541 seconds.\"}"
+  },
+  "ov_deepavali_kolam": {
+    "status": "partial",
+    "time": "2026-12-25T15:27:48Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78511 seconds.\"}"
+  },
+  "ov_karthigai_deepam_kolam": {
+    "status": "partial",
+    "time": "2026-12-25T15:28:19Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78480 seconds.\"}"
+  },
+  "ov_97ec199e": {
+    "status": "partial",
+    "time": "2026-12-25T15:28:49Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78450 seconds.\"}"
+  },
+  "ov_e1dbc571": {
+    "status": "partial",
+    "time": "2026-12-25T15:29:20Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78419 seconds.\"}"
+  },
+  "ov_9565e2ac": {
+    "status": "partial",
+    "time": "2026-12-25T15:29:50Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78389 seconds.\"}"
+  },
+  "ov_342ab30a": {
+    "status": "partial",
+    "time": "2026-12-25T15:30:21Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78358 seconds.\"}"
+  },
+  "ov_180cb694": {
+    "status": "partial",
+    "time": "2026-12-25T15:30:51Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78328 seconds.\"}"
+  },
+  "ov_muggu": {
+    "status": "partial",
+    "time": "2026-12-25T15:31:22Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78297 seconds.\"}"
+  },
+  "ov_muggulu": {
+    "status": "partial",
+    "time": "2026-12-25T15:31:52Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78267 seconds.\"}"
+  },
+  "ov_sankranti_muggulu": {
+    "status": "partial",
+    "time": "2026-12-25T15:32:23Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78236 seconds.\"}"
+  },
+  "ov_rangavalli": {
+    "status": "partial",
+    "time": "2026-12-25T15:32:53Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78206 seconds.\"}"
+  },
+  "ov_16ed0e31": {
+    "status": "partial",
+    "time": "2026-12-25T15:33:24Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78175 seconds.\"}"
+  },
+  "ov_a7c1937a": {
+    "status": "partial",
+    "time": "2026-12-25T15:33:54Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78145 seconds.\"}"
+  },
+  "ov_5ba3792e": {
+    "status": "partial",
+    "time": "2026-12-25T15:34:25Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78114 seconds.\"}"
+  },
+  "ov_rangole": {
+    "status": "partial",
+    "time": "2026-12-25T15:34:55Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78084 seconds.\"}"
+  },
+  "ov_521d7460": {
+    "status": "partial",
+    "time": "2026-12-25T15:35:26Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78053 seconds.\"}"
+  },
+  "ov_0d8c0d76": {
+    "status": "partial",
+    "time": "2026-12-25T15:35:56Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 78023 seconds.\"}"
+  },
+  "ov_pookalam": {
+    "status": "partial",
+    "time": "2026-12-25T15:36:27Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77992 seconds.\"}"
+  },
+  "ov_pookkalam": {
+    "status": "partial",
+    "time": "2026-12-25T15:36:57Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77962 seconds.\"}"
+  },
+  "ov_athapookalam": {
+    "status": "partial",
+    "time": "2026-12-25T15:37:28Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77931 seconds.\"}"
+  },
+  "ov_onam_pookalam": {
+    "status": "partial",
+    "time": "2026-12-25T15:37:58Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77901 seconds.\"}"
+  },
+  "ov_9be735d6": {
+    "status": "partial",
+    "time": "2026-12-25T15:38:29Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77870 seconds.\"}"
+  },
+  "ov_eb29aa2f": {
+    "status": "partial",
+    "time": "2026-12-25T15:38:59Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77840 seconds.\"}"
+  },
+  "ov_bf678acc": {
+    "status": "partial",
+    "time": "2026-12-25T15:39:30Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77809 seconds.\"}"
+  },
+  "ov_rangoli": {
+    "status": "partial",
+    "time": "2026-12-25T15:40:00Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77779 seconds.\"}"
+  },
+  "ov_rangoli_design": {
+    "status": "partial",
+    "time": "2026-12-25T15:40:31Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77748 seconds.\"}"
+  },
+  "ov_diwali_rangoli": {
+    "status": "partial",
+    "time": "2026-12-25T15:41:01Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77718 seconds.\"}"
+  },
+  "ov_sanskar_bharati_rangoli": {
+    "status": "partial",
+    "time": "2026-12-25T15:41:32Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77687 seconds.\"}"
+  },
+  "ov_flower_rangoli": {
+    "status": "partial",
+    "time": "2026-12-25T15:42:02Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77657 seconds.\"}"
+  },
+  "ov_caf4eeda": {
+    "status": "partial",
+    "time": "2026-12-25T15:42:32Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77627 seconds.\"}"
+  },
+  "ov_e45d997b": {
+    "status": "partial",
+    "time": "2026-12-25T15:43:03Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77596 seconds.\"}"
+  },
+  "ov_fca7483b": {
+    "status": "partial",
+    "time": "2026-12-25T15:43:34Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77565 seconds.\"}"
+  },
+  "ov_mandana_painting": {
+    "status": "partial",
+    "time": "2026-12-25T15:44:04Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77535 seconds.\"}"
+  },
+  "ov_mandana_art": {
+    "status": "partial",
+    "time": "2026-12-25T15:44:34Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77505 seconds.\"}"
+  },
+  "ov_d807ae90": {
+    "status": "partial",
+    "time": "2026-12-25T15:45:05Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77474 seconds.\"}"
+  },
+  "ov_chowk_purana": {
+    "status": "partial",
+    "time": "2026-12-25T15:45:36Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77443 seconds.\"}"
+  },
+  "ov_chowk_poorana": {
+    "status": "partial",
+    "time": "2026-12-25T15:46:06Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77413 seconds.\"}"
+  },
+  "ov_sanjhi": {
+    "status": "partial",
+    "time": "2026-12-25T15:46:37Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77382 seconds.\"}"
+  },
+  "ov_aipan": {
+    "status": "partial",
+    "time": "2026-12-25T15:47:07Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77352 seconds.\"}"
+  },
+  "ov_0f68c815": {
+    "status": "partial",
+    "time": "2026-12-25T15:47:38Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77321 seconds.\"}"
+  },
+  "ov_aripan": {
+    "status": "partial",
+    "time": "2026-12-25T15:48:08Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77291 seconds.\"}"
+  },
+  "ov_aripana": {
+    "status": "partial",
+    "time": "2026-12-25T15:48:39Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77260 seconds.\"}"
+  },
+  "ov_ddeff4be": {
+    "status": "partial",
+    "time": "2026-12-25T15:49:09Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77230 seconds.\"}"
+  },
+  "ov_alpana": {
+    "status": "partial",
+    "time": "2026-12-25T15:49:40Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77199 seconds.\"}"
+  },
+  "ov_alpona": {
+    "status": "partial",
+    "time": "2026-12-25T15:50:10Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77169 seconds.\"}"
+  },
+  "ov_5cd85448": {
+    "status": "partial",
+    "time": "2026-12-25T15:50:41Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77138 seconds.\"}"
+  },
+  "ov_b6f6e339": {
+    "status": "partial",
+    "time": "2026-12-25T15:51:11Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77108 seconds.\"}"
+  },
+  "ov_jhoti_chita": {
+    "status": "partial",
+    "time": "2026-12-25T15:51:42Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77077 seconds.\"}"
+  },
+  "ov_jhoti": {
+    "status": "partial",
+    "time": "2026-12-25T15:52:12Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77047 seconds.\"}"
+  },
+  "ov_837f0299": {
+    "status": "partial",
+    "time": "2026-12-25T15:52:43Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 77016 seconds.\"}"
+  },
+  "ov_muruja": {
+    "status": "partial",
+    "time": "2026-12-25T15:53:13Z",
+    "run_id": "20261225T204913-bfb786",
+    "result": "ok",
+    "saved": 0,
+    "sightings": 0,
+    "error": "HTTP 429 on page 1: {\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 76986 seconds.\"}"
+  }
+}

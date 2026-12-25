@@ -1,0 +1,125 @@
+{
+  "created": "2020-01-03T06:35:49.133669+00:00",
+  "modified": "2024-07-22T14:38:13.865986+00:00",
+  "id": 3585098,
+  "conceptrecid": "3585097",
+  "doi": "10.5281/zenodo.3585098",
+  "conceptdoi": "10.5281/zenodo.3585097",
+  "doi_url": "https://doi.org/10.5281/zenodo.3585098",
+  "metadata": {
+    "title": "EXISTENCE OF PRIMITIVE ART AND CULTURE IN SOCIETY",
+    "doi": "10.5281/zenodo.3585098",
+    "publication_date": "2019-12-30",
+    "description": "<p>This paper aims to present folk art as one of the genuine art forms and also to give depth to the beliefs of the primitive traditions. The native Indian art has maintained its continuity till the present day. Folk art plays an important role in the society. The domestic art works like Rangoli, Mandana, the pictorial scroll paintings, the paintings of Hindu deities at Puri, the Pattchitra etc. are the traditional arts of India. These are quiet ancient arts which are done on festivals and celebrations especially marriages. The art produced by the folk artist or tribal people have been very largely short lived, but it still has authentic historical background as found in the archaeological searches of Indus Valley Civilization or Harappan culture. The absorption of tradition and the historical past is helpful for the present and it brings with it the experience to shape up the future. Indian art has been a priceless witness to artistic talents going through the phases of cultural developments and achievements of human creativity.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Ruchi Agrawal",
+        "affiliation": "Research Scholar, Fine arts Shri Vaishnav Vidhyapeeth Vishwavidyalaya Indore, India"
+      }
+    ],
+    "keywords": [
+      "Rangoli; Pattchitra; Mandana; Indus Valley Civilization; Harappan Culture."
+    ],
+    "resource_type": {
+      "title": "Journal article",
+      "type": "publication",
+      "subtype": "article"
+    },
+    "journal": {
+      "issue": "11(SE)",
+      "pages": "127-130",
+      "title": "International Journal of Research - Granthaalayah",
+      "volume": "7"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "3585097"
+          }
+        }
+      ]
+    }
+  },
+  "title": "EXISTENCE OF PRIMITIVE ART AND CULTURE IN SOCIETY",
+  "links": {
+    "self": "https://zenodo.org/api/records/3585098",
+    "self_html": "https://zenodo.org/records/3585098",
+    "preview_html": "https://zenodo.org/records/3585098?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.3585098",
+    "self_doi": "https://doi.org/10.5281/zenodo.3585098",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.3585098",
+    "reserve_doi": "https://zenodo.org/api/records/3585098/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/3585097",
+    "parent_html": "https://zenodo.org/records/3585097",
+    "parent_doi": "https://doi.org/10.5281/zenodo.3585097",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.3585097",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:3585098/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:3585098/sequence/default",
+    "files": "https://zenodo.org/api/records/3585098/files",
+    "media_files": "https://zenodo.org/api/records/3585098/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:3585098:23_IJRG19_ARTS11_23.pdf/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:3585098:23_IJRG19_ARTS11_23.pdf/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:3585098:23_IJRG19_ARTS11_23.pdf/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:3585098:23_IJRG19_ARTS11_23.pdf/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:3585098:23_IJRG19_ARTS11_23.pdf/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:3585098:23_IJRG19_ARTS11_23.pdf/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/3585098/versions/latest",
+    "latest_html": "https://zenodo.org/records/3585098/latest",
+    "versions": "https://zenodo.org/api/records/3585098/versions",
+    "draft": "https://zenodo.org/api/records/3585098/draft",
+    "access_links": "https://zenodo.org/api/records/3585098/access/links",
+    "access_grants": "https://zenodo.org/api/records/3585098/access/grants",
+    "access_users": "https://zenodo.org/api/records/3585098/access/users",
+    "access_request": "https://zenodo.org/api/records/3585098/access/request",
+    "access": "https://zenodo.org/api/records/3585098/access",
+    "communities": "https://zenodo.org/api/records/3585098/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/3585098/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/3585098/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/3585098/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/3585098/quota-increase",
+    "requests": "https://zenodo.org/api/records/3585098/requests"
+  },
+  "updated": "2024-07-22T14:38:13.865986+00:00",
+  "recid": "3585098",
+  "revision": 5,
+  "files": [
+    {
+      "id": "d7f550a7-a78e-4e56-8ccc-7688b40e314a",
+      "key": "23_IJRG19_ARTS11_23.pdf",
+      "size": 194674,
+      "checksum": "md5:12b432224ffa8d87b1d9a2a5411c2aa9",
+      "links": {
+        "self": "https://zenodo.org/api/records/3585098/files/23_IJRG19_ARTS11_23.pdf/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "24679"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 206,
+    "unique_downloads": 204,
+    "views": 152,
+    "unique_views": 152,
+    "version_downloads": 206,
+    "version_unique_downloads": 204,
+    "version_unique_views": 152,
+    "version_views": 152
+  },
+  "state": "done",
+  "submitted": true
+}

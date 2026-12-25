@@ -1,0 +1,130 @@
+{
+  "created": "2025-06-09T12:13:32.478138+00:00",
+  "modified": "2025-06-09T12:13:32.741227+00:00",
+  "id": 15526551,
+  "conceptrecid": "15526550",
+  "doi": "10.5281/zenodo.15526551",
+  "conceptdoi": "10.5281/zenodo.15526550",
+  "doi_url": "https://doi.org/10.5281/zenodo.15526551",
+  "metadata": {
+    "title": "கிறித்தவ இலக்கியம் - அடிமை மக்களை மீட்டெடுத்த மீட்பரசி (யூதித்து)",
+    "doi": "10.5281/zenodo.15526551",
+    "publication_date": "2025-05-06",
+    "description": "<p>பெத்தூலியா நகரில் வையத்துள் வாழ்வாங்கு வாழ்பவளும், செல்வச் செழிப்பும் பேரழகும்<br>நிறைந்தவளுமாகிய யூதித்து என்பவள் தனது கணவனின் மறைவுக்குப் பின் துறவற வாழ்க்கை நடத்தி வந்தாள். அடிப்படையில் அவள் இறைப்பற்றுமிக்க கைம்பெண்ணாகவும் காட்சியளிக்கின்றார். &nbsp;இளவரசி வேடம் தரித்த யூதித்த தலைவர்கள், மூப்பர்கள், மக்களின் ஆசி பெற்ற இரவுப் பொழுதில் தனது பணிப்பெண்ணை அழைத்துக்கொண்டு மலை மீது பாசறையில் தங்கியிருந்த ஒலோபேரினைச் சந்திக்கப் புறப்பட்டாள். ஒலோபெரின் யூதித்திடம் தன்னை இழந்ததால் யூதித்துக்கு வாள் வித்தைக் கற்றுக்கொடுக்கும்போது யூதித்து வீசிய வாள் ஒலோபெரினின் தலையைத் துண்டித்தது. தலையில்லா முண்டமாக குருதியில் மிதந்தது ஒலோபெரினின் உடல். யூதித்து வெட்டிய தலையை தன்னோடு வந்த தன் தோழியிடமிரந்து உணவுப் பையில் மறைத்து வைத்துக் கொண்டு பெத்தூலியாவிற்குச் செல்கின்றார். அங்கே சென்றபின் அந்நகரின் மதிற்சுவரின் மேல் அத்தலையைத் தொங்கவிட்டு, தம் ஊர் மக்களிடம் அசீரியர்களைச் சென்று தாக்குமாறு ஆணையிடுகின்றார். அசீரியர்கள் ங்கள் படைத்தலைவரின் தலை வெட்டப்பட்டதைக் கண்டு புறமுதுகு காட்டி ஓடுகின்றனர்.<br>&nbsp;உலகக் கொடுந்தளபதியான ஒலேபெரினைக் கொன்று இஸ்ரயேலரக்கு மீட்பைக் கொண்டர்ந்த யூதித்து, இஸ்ரயேலர் தனக்கு வழங்க வந்த செல்வங்கள் அனைத்தையும் பெற மறுத்தாள். முடிவில் இஸ்ரயேலர் வெற்றியில் திரட்டிய செல்வங்கள், அவர்களது செல்வங்கள், யூதித்தின் உடைமைகள் அனைத்தையும் அனைவருக்கும் பகிர்ந்தளிக்க அன்புக் கட்டளையிட்டாள். யூதித்து, அவ்வண்ணமே நிகழ்ந்தேறிய பின் மக்களுக்கு ஆசி வழங்கிய யூதித்து துறவுக் கோலம் தாங்கி எருசலேம் தேவாலயத்துள் நுழைந்தாள்.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Forschung",
+        "affiliation": null
+      }
+    ],
+    "contributors": [
+      {
+        "name": "தா. ஜோன்ஜெயந்தி",
+        "affiliation": null,
+        "type": "Researcher"
+      }
+    ],
+    "language": "eng",
+    "resource_type": {
+      "title": "Journal article",
+      "type": "publication",
+      "subtype": "article"
+    },
+    "journal": {
+      "issue": "S1",
+      "pages": "104-109",
+      "title": "Journal of Tamil Culture and Literature",
+      "volume": "4"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "15526550"
+          }
+        }
+      ]
+    }
+  },
+  "title": "கிறித்தவ இலக்கியம் - அடிமை மக்களை மீட்டெடுத்த மீட்பரசி (யூதித்து)",
+  "links": {
+    "self": "https://zenodo.org/api/records/15526551",
+    "self_html": "https://zenodo.org/records/15526551",
+    "preview_html": "https://zenodo.org/records/15526551?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.15526551",
+    "self_doi": "https://doi.org/10.5281/zenodo.15526551",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.15526551",
+    "reserve_doi": "https://zenodo.org/api/records/15526551/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/15526550",
+    "parent_html": "https://zenodo.org/records/15526550",
+    "parent_doi": "https://doi.org/10.5281/zenodo.15526550",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.15526550",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:15526551/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:15526551/sequence/default",
+    "files": "https://zenodo.org/api/records/15526551/files",
+    "media_files": "https://zenodo.org/api/records/15526551/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:15526551:20.%20104-109.pdf/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:15526551:20.%20104-109.pdf/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:15526551:20.%20104-109.pdf/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:15526551:20.%20104-109.pdf/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:15526551:20.%20104-109.pdf/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:15526551:20.%20104-109.pdf/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/15526551/versions/latest",
+    "latest_html": "https://zenodo.org/records/15526551/latest",
+    "versions": "https://zenodo.org/api/records/15526551/versions",
+    "draft": "https://zenodo.org/api/records/15526551/draft",
+    "access_links": "https://zenodo.org/api/records/15526551/access/links",
+    "access_grants": "https://zenodo.org/api/records/15526551/access/grants",
+    "access_users": "https://zenodo.org/api/records/15526551/access/users",
+    "access_request": "https://zenodo.org/api/records/15526551/access/request",
+    "access": "https://zenodo.org/api/records/15526551/access",
+    "communities": "https://zenodo.org/api/records/15526551/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/15526551/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/15526551/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/15526551/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/15526551/quota-increase",
+    "requests": "https://zenodo.org/api/records/15526551/requests"
+  },
+  "updated": "2025-06-09T12:13:32.741227+00:00",
+  "recid": "15526551",
+  "revision": 4,
+  "files": [
+    {
+      "id": "b88bee74-bc3c-4352-ba78-80587fc70bf6",
+      "key": "20. 104-109.pdf",
+      "size": 313701,
+      "checksum": "md5:481358249823bac0dc3c56774239218e",
+      "links": {
+        "self": "https://zenodo.org/api/records/15526551/files/20.%20104-109.pdf/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "47407"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 25,
+    "unique_downloads": 25,
+    "views": 45,
+    "unique_views": 44,
+    "version_downloads": 25,
+    "version_unique_downloads": 25,
+    "version_unique_views": 44,
+    "version_views": 45
+  },
+  "state": "done",
+  "submitted": true
+}

@@ -1,0 +1,274 @@
+{
+  "created": "2019-09-19T13:41:13.481046+00:00",
+  "modified": "2026-01-22T00:35:13.721500+00:00",
+  "id": 3449866,
+  "conceptrecid": "3449865",
+  "doi": "10.5281/zenodo.3449866",
+  "conceptdoi": "10.5281/zenodo.3449865",
+  "doi_url": "https://doi.org/10.5281/zenodo.3449866",
+  "metadata": {
+    "title": "FIGURE 2 in Genomic analysis of the tribe Emesidini (Lepidoptera: Riodinidae)",
+    "doi": "10.5281/zenodo.3449866",
+    "publication_date": "2019-09-12",
+    "description": "FIGURE 2. Sequenced specimens of new genera and subgenera proposed in this study. Dorsal and ventral sides are shown on the left and right, respectively, with the image letter in between. Gray letter F indicates that the mirror image (left-right inverted) is shown. DNA sample numbers are indicated for specimens, see Table S1 for other data. a. Curvie emesia, NVG-18045F09, on the right are male genitalia (with a 0.5 mm scale bar) of the specimen NVG-11913, data as for NVG-11914 (Table S1), but eclosed on 15-Feb-1974; b. Emesis (Mandania) mandana, NVG-18044D09; c. Emesis (Poeasia) poeas, NVG-18044G04; d. Emesis (Brimia) brimo, NVG-18045E01; e. Xanthosa xanthosa syntype, NVG-18054D08; f. Xanthosa xanthosa syntype, NVG-18054D09; g. Xanthosa xanthosa syntype, NVG-18054D10; h. Emesis (Tenedia) tenedia, NVG-18086H06; i. Befrostia elegia syntype male, NVG-18052H02; j. Befrostia elegia syntype male, Brazil, coll. H. Stichel, #1089, NVG-18052H04; k. Befrostia elegia syntype female, no data, NVG-18052H03; l. Befrostia lalannei holotype, NVG-18086H06. All syntypes shown are from the ZMHB collection.",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Zhang, Jing",
+        "affiliation": null
+      },
+      {
+        "name": "Shen, Jinhui",
+        "affiliation": null
+      },
+      {
+        "name": "Cong, Qian",
+        "affiliation": null
+      },
+      {
+        "name": "Grishin, Nick V.",
+        "affiliation": null
+      }
+    ],
+    "keywords": [
+      "Biodiversity",
+      "Taxonomy",
+      "Animalia",
+      "Arthropoda",
+      "Insecta",
+      "Lepidoptera",
+      "Riodinidae",
+      "Grishin",
+      "Lycaenidae",
+      "Emesis"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "10.11646/zootaxa.4668.4.2",
+        "relation": "isPartOf",
+        "resource_type": "publication-article",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "urn:lsid:plazi.org:pub:FF86FFE9E920593BFFD3FFB4FFF3FFCD",
+        "relation": "isPartOf",
+        "resource_type": "publication-article",
+        "scheme": "lsid"
+      },
+      {
+        "identifier": "http://publication.plazi.org/id/FF86FFE9E920593BFFD3FFB4FFF3FFCD",
+        "relation": "isPartOf",
+        "resource_type": "publication-article",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://zenodo.org/record/3449862",
+        "relation": "isPartOf",
+        "resource_type": "publication-article",
+        "scheme": "url"
+      },
+      {
+        "identifier": "10.5281/zenodo.18332170",
+        "relation": "isCitedBy",
+        "resource_type": "publication-taxonomictreatment",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "http://treatment.plazi.org/id/03BF8791E9225938FF44F96DFBC0FC92",
+        "relation": "isCitedBy",
+        "resource_type": "publication-taxonomictreatment",
+        "scheme": "url"
+      },
+      {
+        "identifier": "10.5281/zenodo.5933246",
+        "relation": "isCitedBy",
+        "resource_type": "publication-taxonomictreatment",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "http://treatment.plazi.org/id/03BF8791E9235938FF44FC05FD3FFABB",
+        "relation": "isCitedBy",
+        "resource_type": "publication-taxonomictreatment",
+        "scheme": "url"
+      },
+      {
+        "identifier": "10.5281/zenodo.5933248",
+        "relation": "isCitedBy",
+        "resource_type": "publication-taxonomictreatment",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "http://treatment.plazi.org/id/03BF8791E9235938FF44FA73FD3FF819",
+        "relation": "isCitedBy",
+        "resource_type": "publication-taxonomictreatment",
+        "scheme": "url"
+      },
+      {
+        "identifier": "10.5281/zenodo.5933250",
+        "relation": "isCitedBy",
+        "resource_type": "publication-taxonomictreatment",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "http://treatment.plazi.org/id/03BF8791E925593DFF44F937FD3FFE8E",
+        "relation": "isCitedBy",
+        "resource_type": "publication-taxonomictreatment",
+        "scheme": "url"
+      },
+      {
+        "identifier": "10.5281/zenodo.18332176",
+        "relation": "isCitedBy",
+        "resource_type": "publication-taxonomictreatment",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "http://treatment.plazi.org/id/03BF8791E926593DFF44FE20FF15FAB8",
+        "relation": "isCitedBy",
+        "resource_type": "publication-taxonomictreatment",
+        "scheme": "url"
+      },
+      {
+        "identifier": "10.5281/zenodo.18332178",
+        "relation": "isCitedBy",
+        "resource_type": "publication-taxonomictreatment",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "http://treatment.plazi.org/id/03BF8791E926593CFF44FA73FF3CFDD7",
+        "relation": "isCitedBy",
+        "resource_type": "publication-taxonomictreatment",
+        "scheme": "url"
+      },
+      {
+        "identifier": "10.5281/zenodo.18332186",
+        "relation": "isCitedBy",
+        "resource_type": "publication-taxonomictreatment",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "http://treatment.plazi.org/id/03BF8791E927593CFF44FDD6FD62FA01",
+        "relation": "isCitedBy",
+        "resource_type": "publication-taxonomictreatment",
+        "scheme": "url"
+      },
+      {
+        "identifier": "10.5281/zenodo.5933252",
+        "relation": "isCitedBy",
+        "resource_type": "publication-taxonomictreatment",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "http://treatment.plazi.org/id/03BF8791E9275933FF44F9A7FF1EFA9B",
+        "relation": "isCitedBy",
+        "resource_type": "publication-taxonomictreatment",
+        "scheme": "url"
+      }
+    ],
+    "resource_type": {
+      "title": "Figure",
+      "type": "image",
+      "subtype": "figure"
+    },
+    "journal": {
+      "issue": "4",
+      "pages": "475-488",
+      "title": "Zootaxa",
+      "volume": "4668"
+    },
+    "license": {
+      "id": "notspecified"
+    },
+    "communities": [
+      {
+        "id": "biosyslit"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "3449865"
+          }
+        }
+      ]
+    },
+    "notes": "Published as part of <i>Zhang, Jing, Shen, Jinhui, Cong, Qian &amp; Grishin, Nick V., 2019, Genomic analysis of the tribe Emesidini (Lepidoptera: Riodinidae), pp. 475-488 in Zootaxa 4668 (4)</i> on page 480, DOI: 10.11646/zootaxa.4668.4.2, <a href=\"http://zenodo.org/record/3449862\">http://zenodo.org/record/3449862</a>"
+  },
+  "title": "FIGURE 2 in Genomic analysis of the tribe Emesidini (Lepidoptera: Riodinidae)",
+  "links": {
+    "self": "https://zenodo.org/api/records/3449866",
+    "self_html": "https://zenodo.org/records/3449866",
+    "preview_html": "https://zenodo.org/records/3449866?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.3449866",
+    "self_doi": "https://doi.org/10.5281/zenodo.3449866",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.3449866",
+    "reserve_doi": "https://zenodo.org/api/records/3449866/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/3449865",
+    "parent_html": "https://zenodo.org/records/3449865",
+    "parent_doi": "https://doi.org/10.5281/zenodo.3449865",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.3449865",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:3449866/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:3449866/sequence/default",
+    "files": "https://zenodo.org/api/records/3449866/files",
+    "media_files": "https://zenodo.org/api/records/3449866/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:3449866:figure.png/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:3449866:figure.png/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:3449866:figure.png/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:3449866:figure.png/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:3449866:figure.png/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:3449866:figure.png/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/3449866/versions/latest",
+    "latest_html": "https://zenodo.org/records/3449866/latest",
+    "versions": "https://zenodo.org/api/records/3449866/versions",
+    "draft": "https://zenodo.org/api/records/3449866/draft",
+    "access_links": "https://zenodo.org/api/records/3449866/access/links",
+    "access_grants": "https://zenodo.org/api/records/3449866/access/grants",
+    "access_users": "https://zenodo.org/api/records/3449866/access/users",
+    "access_request": "https://zenodo.org/api/records/3449866/access/request",
+    "access": "https://zenodo.org/api/records/3449866/access",
+    "communities": "https://zenodo.org/api/records/3449866/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/3449866/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/3449866/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/3449866/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/3449866/quota-increase",
+    "requests": "https://zenodo.org/api/records/3449866/requests"
+  },
+  "updated": "2026-01-22T00:35:13.721500+00:00",
+  "recid": "3449866",
+  "revision": 12,
+  "files": [
+    {
+      "id": "a89ab7a0-f6c2-440f-bd64-8d978a7a3948",
+      "key": "figure.png",
+      "size": 5257663,
+      "checksum": "md5:91857ef85574efab829e36d5dcab91f5",
+      "links": {
+        "self": "https://zenodo.org/api/records/3449866/files/figure.png/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "1161"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 1029,
+    "unique_downloads": 730,
+    "views": 152,
+    "unique_views": 147,
+    "version_downloads": 1028,
+    "version_unique_downloads": 729,
+    "version_unique_views": 147,
+    "version_views": 152
+  },
+  "state": "done",
+  "submitted": true
+}

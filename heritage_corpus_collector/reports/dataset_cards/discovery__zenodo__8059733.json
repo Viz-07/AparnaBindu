@@ -1,0 +1,151 @@
+{
+  "created": "2023-12-07T10:35:07.804865+00:00",
+  "modified": "2023-12-07T10:35:08.050603+00:00",
+  "id": 8059733,
+  "conceptrecid": "8059732",
+  "doi": "10.5281/zenodo.8059733",
+  "conceptdoi": "10.5281/zenodo.8059732",
+  "doi_url": "https://doi.org/10.5281/zenodo.8059733",
+  "metadata": {
+    "title": "The best of both worlds: Bringing together community knowledge and design with institutional archives",
+    "doi": "10.5281/zenodo.8059733",
+    "publication_date": "2022-10-07",
+    "description": "<p>The best of both worlds: Bringing together community knowledge and design with institutional archives</p>\n\n<p>Vera Ferreira, Buachut Watyam, Siripen Ungsitpoonporn, &amp; Mandana Seyfeddinipur</p>\n\n<p>Presented 7 October 2022 at the Berlin-Brandenburg Academy of Sciences and Humanities Where Do We Need to Go From Here? Language Documentation and Archiving in the International Decade of Indigenous Languages</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Vera Ferreira",
+        "affiliation": null
+      },
+      {
+        "name": "Buachut Watyam",
+        "affiliation": null
+      },
+      {
+        "name": "Siripen Ungsitipoonporn",
+        "affiliation": null,
+        "orcid": "0000-0002-7685-8498"
+      },
+      {
+        "name": "Mandana Seyfeddinipur",
+        "affiliation": null,
+        "orcid": "0000-0001-8197-5368"
+      }
+    ],
+    "keywords": [
+      "linguistics",
+      "language documentation",
+      "language archive"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://youtu.be/D0NvKmSxr98",
+        "relation": "isIdenticalTo",
+        "resource_type": "video",
+        "scheme": "url"
+      }
+    ],
+    "language": "eng",
+    "resource_type": {
+      "title": "Video/Audio",
+      "type": "video"
+    },
+    "meeting": {
+      "title": "Where Do We Need to Go From Here? Language Documentation and Archiving Conference",
+      "dates": "5.-7. October 2022",
+      "place": "Berlin, Germany",
+      "url": "http://langdoc.org",
+      "session": "3",
+      "session_part": "4"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "communities": [
+      {
+        "id": "langdoc"
+      },
+      {
+        "id": "lang-doc"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "8059732"
+          }
+        }
+      ]
+    }
+  },
+  "title": "The best of both worlds: Bringing together community knowledge and design with institutional archives",
+  "links": {
+    "self": "https://zenodo.org/api/records/8059733",
+    "self_html": "https://zenodo.org/records/8059733",
+    "preview_html": "https://zenodo.org/records/8059733?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.8059733",
+    "self_doi": "https://doi.org/10.5281/zenodo.8059733",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.8059733",
+    "reserve_doi": "https://zenodo.org/api/records/8059733/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/8059732",
+    "parent_html": "https://zenodo.org/records/8059732",
+    "parent_doi": "https://doi.org/10.5281/zenodo.8059732",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.8059732",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:8059733/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:8059733/sequence/default",
+    "files": "https://zenodo.org/api/records/8059733/files",
+    "media_files": "https://zenodo.org/api/records/8059733/media-files",
+    "latest": "https://zenodo.org/api/records/8059733/versions/latest",
+    "latest_html": "https://zenodo.org/records/8059733/latest",
+    "versions": "https://zenodo.org/api/records/8059733/versions",
+    "draft": "https://zenodo.org/api/records/8059733/draft",
+    "access_links": "https://zenodo.org/api/records/8059733/access/links",
+    "access_grants": "https://zenodo.org/api/records/8059733/access/grants",
+    "access_users": "https://zenodo.org/api/records/8059733/access/users",
+    "access_request": "https://zenodo.org/api/records/8059733/access/request",
+    "access": "https://zenodo.org/api/records/8059733/access",
+    "communities": "https://zenodo.org/api/records/8059733/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/8059733/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/8059733/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/8059733/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/8059733/quota-increase",
+    "requests": "https://zenodo.org/api/records/8059733/requests"
+  },
+  "updated": "2023-12-07T10:35:08.050603+00:00",
+  "recid": "8059733",
+  "revision": 4,
+  "files": [
+    {
+      "id": "c2e691af-0da9-49ea-ba95-2f675efe9968",
+      "key": "The Best of Both Worlds.mp4",
+      "size": 49564531,
+      "checksum": "md5:f3d8ffb3fb6ff88bdf8be3a7422a1d7a",
+      "links": {
+        "self": "https://zenodo.org/api/records/8059733/files/The%20Best%20of%20Both%20Worlds.mp4/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "569431"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 31,
+    "unique_downloads": 27,
+    "views": 98,
+    "unique_views": 96,
+    "version_downloads": 31,
+    "version_unique_downloads": 27,
+    "version_unique_views": 96,
+    "version_views": 98
+  },
+  "state": "done",
+  "submitted": true
+}

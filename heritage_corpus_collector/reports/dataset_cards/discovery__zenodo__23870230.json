@@ -1,0 +1,153 @@
+{
+  "created": "2026-11-01T22:39:19.363794+00:00",
+  "modified": "2026-11-12T23:53:18.366513+00:00",
+  "id": 23870230,
+  "conceptrecid": "23870229",
+  "doi": "10.5281/zenodo.23870230",
+  "conceptdoi": "10.5281/zenodo.23870229",
+  "doi_url": "https://doi.org/10.5281/zenodo.23870230",
+  "metadata": {
+    "title": "Kolam Tribe : Traditional Healing Practices (With special reference to Yavatmal district of Maharashtra)",
+    "doi": "10.5281/zenodo.23870230",
+    "publication_date": "2024-07-15",
+    "description": "The Kolam tribe, originating mainly from the Indian states of Maharashtra and Telangana, is primarily found in districts like Yavatmal, Chandrapur, and Nanded in Maharashtra, with Yavatmal boasting the largest population of  Kolams. Their language, Kolami, lacks a script, and they are predominantly of Dravidian descent. Originally inhabiting the Kolammal hills of South India, they later migrated to Vidarbha and Marathwada regions of Maharashtra and adjacent states like Telangana. In Maharashtra, they are classified under Particularly Vulnerable Tribal Groups (PVTG) based on various factors such as culture, language, indigenous knowledge, and population.\nThe research paper presented here focuses on the traditional medical knowledge of the Kolam tribe in the Yavatmal district of Maharashtra. It delves into an in-depth examination of the medicines utilized by the Kolam tribe for treating various ailments, including the preparation methods and application techniques. Over decades, the Kolam tribe has developed a rich medical system, honing their treatment practices.\nThis research paper specifically explores the firsthand observations of four doctors/Vaidyas within Kolam villages in the Maregaon tehsil of Yavatmal district. The study draws from detailed accounts of 12 patients who sought treatment from these Vaidyas. Through personal observations and interviews, the article sheds light on the medicinal remedies prescribed by Vaidyas for 16 specific diseases.\nThe fieldwork for this research paper was conducted as part of a project funded by the Tribal Research and Training Institute, Pune. It was undertaken within the Anthropology department of Mahatma Gandhi International Hindi University, Wardha.",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Singh, Gunjan",
+        "affiliation": "Post-doctoral fellow (ICSSR), Tribal studies department, Central Tribal University of Andhra Pradesh, India"
+      }
+    ],
+    "keywords": [
+      "Kolam Tribe",
+      "Traditional Medicine System",
+      "Traditional Healer",
+      "Medicinal Plant."
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://shisrrj.com/SHISRRJ24741",
+        "relation": "isVersionOf",
+        "resource_type": "publication-article",
+        "scheme": "url"
+      }
+    ],
+    "references": [
+      "Kunwar, R. M., Nepal, B. K., Kshhetri, H. B., Rai, S. K., &Bussmann, R. W. (2006). Ethnomedicine in Himalaya: a case study from Dolpa, Humla, Jumla and Mustang districts of Nepal. Journal of ethnobiology and ethnomedicine, 2(1), 1-6.",
+      "Erickson, P. I. (2007). Ethnomedicine. Waveland press.",
+      "Quinlan, M. B. (2011). Ethnomedicine. A companion to medical anthropology, 379-403.",
+      "Anyinam, C. (1995). Ecology and ethnomedicine: exploring links between current environmental crisis and indigenous medical practices. Social science & medicine, 40(3), 321-329.",
+      "Briggs, C. L., &Nichter, M. (2018). Ethnomedicine. The International Encyclopedia of Anthropology, 1-3.",
+      "Dass, S., &Mathur, M. (2009). Herbal drugs: ethnomedicine to modern medicine (pp. 7-32). K. G. Ramawat (Ed.). New York, NY, USA:: Springer.",
+      "Hebbar, S. S., Harsha, V. H., Shripathi, V., &Hegde, G. R. (2004). Ethnomedicine of Dharwad district in Karnataka, India—plants used in oral health care. Journal of ethnopharmacology, 94(2-3), 261-266.",
+      "Chander, M. P., Kartick, C., Gangadhar, J., &Vijayachari, P. (2014). Ethno medicine and healthcare practices among Nicobarese of Car Nicobar–An indigenous tribe of Andaman and Nicobar Islands. Journal of ethnopharmacology, 158, 18-24.",
+      "Anis, M., Sharma, M. P., &Iqbal, M. (2000). Herbal ethnomedicine of the Gwalior forest division in Madhya Pradesh, India. Pharmaceutical Biology, 38(4), 241-253.",
+      "Nichter, M. (Ed.). (2021). Anthropological approaches to the study of ethnomedicine. Routledge.",
+      "Ellena, R., &Nongkynrih, K. A. (2017). Changing gender roles and relations in food provisioning among matrilineal Khasi and patrilineal Chakhesang Indigenous rural People of North-East India. Maternal & child nutrition, 13 Suppl 3(Suppl 3), e12560. https://doi.org/10.1111/mcn.12560",
+      "https://caritasindia.org/GlobalProgramIndia/wp-content/uploads/2022/04/ITK-Odisha.pdf",
+      "PDF",
+      "Google Scholar"
+    ],
+    "language": "eng",
+    "resource_type": {
+      "title": "Journal article",
+      "type": "publication",
+      "subtype": "article"
+    },
+    "journal": {
+      "issue": "4",
+      "pages": "01-10",
+      "title": "Shodhshauryam International Scientific Refereed Research Journal",
+      "volume": "7"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "23870229"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Kolam Tribe : Traditional Healing Practices (With special reference to Yavatmal district of Maharashtra)",
+  "links": {
+    "self": "https://zenodo.org/api/records/23870230",
+    "self_html": "https://zenodo.org/records/23870230",
+    "preview_html": "https://zenodo.org/records/23870230?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.23870230",
+    "self_doi": "https://doi.org/10.5281/zenodo.23870230",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.23870230",
+    "reserve_doi": "https://zenodo.org/api/records/23870230/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/23870229",
+    "parent_html": "https://zenodo.org/records/23870229",
+    "parent_doi": "https://doi.org/10.5281/zenodo.23870229",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.23870229",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:23870230/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:23870230/sequence/default",
+    "files": "https://zenodo.org/api/records/23870230/files",
+    "media_files": "https://zenodo.org/api/records/23870230/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:23870230:SHISRRJ24741.pdf/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:23870230:SHISRRJ24741.pdf/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:23870230:SHISRRJ24741.pdf/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:23870230:SHISRRJ24741.pdf/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:23870230:SHISRRJ24741.pdf/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:23870230:SHISRRJ24741.pdf/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/23870230/versions/latest",
+    "latest_html": "https://zenodo.org/records/23870230/latest",
+    "versions": "https://zenodo.org/api/records/23870230/versions",
+    "draft": "https://zenodo.org/api/records/23870230/draft",
+    "access_links": "https://zenodo.org/api/records/23870230/access/links",
+    "access_grants": "https://zenodo.org/api/records/23870230/access/grants",
+    "access_users": "https://zenodo.org/api/records/23870230/access/users",
+    "access_request": "https://zenodo.org/api/records/23870230/access/request",
+    "access": "https://zenodo.org/api/records/23870230/access",
+    "communities": "https://zenodo.org/api/records/23870230/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/23870230/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/23870230/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/23870230/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/23870230/quota-increase",
+    "requests": "https://zenodo.org/api/records/23870230/requests"
+  },
+  "updated": "2026-11-12T23:53:18.366513+00:00",
+  "recid": "23870230",
+  "revision": 5,
+  "files": [
+    {
+      "id": "6767afcb-a8dc-46a2-a909-961b886472a8",
+      "key": "SHISRRJ24741.pdf",
+      "size": 531266,
+      "checksum": "md5:c1cc6898719e3cc25645fe7e86d9ab75",
+      "links": {
+        "self": "https://zenodo.org/api/records/23870230/files/SHISRRJ24741.pdf/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "1474007"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 19,
+    "unique_downloads": 19,
+    "views": 13,
+    "unique_views": 12,
+    "version_downloads": 19,
+    "version_unique_downloads": 19,
+    "version_unique_views": 12,
+    "version_views": 13
+  },
+  "state": "done",
+  "submitted": true
+}

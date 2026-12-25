@@ -1,0 +1,41 @@
+{
+  "ref": "siddharthmagesh/rangoli-detection-dataset",
+  "metadata": {
+    "info": {
+      "datasetId": 8312156,
+      "datasetSlug": "rangoli-detection-dataset",
+      "ownerUser": "siddharthmagesh",
+      "usabilityRating": 0.8125,
+      "totalViews": 376,
+      "totalDownloads": 33,
+      "title": "Rangoli Detection Dataset",
+      "subtitle": "A dataset for detecting Rangoli patterns in images",
+      "description": "## Rangoli Detection Dataset\n\n### Description\n\nThe **Rangoli Detection Dataset** is a collection of images designed for training and evaluating object detection models to identify Rangoli patterns. Rangoli is a traditional Indian art form created on floors using colored powders, rice, or flower petals, especially during festivals. This dataset aims to facilitate the development of computer vision applications that can automatically detect and analyze Rangoli designs.\n\nThe dataset is organized into **version1**, which includes images annotated with bounding boxes around Rangoli patterns. These annotations are provided in a format compatible with popular object detection frameworks, enabling straightforward integration into machine learning pipelines.\n\n### Key Features\n\n* **Task**: Object Detection (Identifying Rangoli patterns)\n* **Annotations**: Bounding boxes with class labels\n* **Classes**: 1 (Rangoli)\n* **Data Type**: Images with annotation files\n* **Use Cases**:\n\n  * Training object detection models (e.g., YOLO, Faster R-CNN, SSD)\n  * Developing applications for cultural heritage preservation\n  * Automated analysis of Rangoli designs in various settings\n\n### License\n\nReleased under the **MIT License**, making it freely available for academic, research, and commercial use.\n",
+      "keywords": [
+        "computer vision",
+        "image",
+        "yolo",
+        "object detection",
+        "yolov8"
+      ],
+      "licenses": [
+        {
+          "name": "MIT"
+        }
+      ],
+      "expectedUpdateFrequency": "never",
+      "userSpecifiedSources": "The images for this dataset were manually captured using Android mobile phones from various locations and events where Rangoli patterns are commonly created, such as festivals and cultural gatherings across Chennai, India. Photos were taken under real-world conditions with diverse lighting, backgrounds, and Rangoli designs to ensure variability and realism. This approach ensures the dataset reflects authentic scenarios for detecting Rangoli patterns."
+    }
+  },
+  "title": "Rangoli Detection Dataset",
+  "subtitle": "A dataset for detecting Rangoli patterns in images",
+  "license_name": "MIT",
+  "total_bytes": 41613534,
+  "last_updated": "2025-09-21 01:23:50.063000",
+  "usability_rating": 0.8125,
+  "download_count": 33,
+  "creator_name": "Siddharth Magesh",
+  "url": "https://www.kaggle.com/datasets/siddharthmagesh/rangoli-detection-dataset",
+  "current_version_number": 1,
+  "saved": "2026-12-25T13:31:07Z"
+}

@@ -1,0 +1,45 @@
+[
+  {
+    "source": "wm_muggu_search",
+    "status": "ok",
+    "images": 20,
+    "limit": 20,
+    "stats": {
+      "saved": 20,
+      "examined": 20,
+      "scopes": 1,
+      "truncated_by_limit": true,
+      "duplicates": 0,
+      "failed": 0
+    }
+  },
+  {
+    "source": "wm_pulli_kolam_search",
+    "status": "ok",
+    "images": 18,
+    "limit": 20,
+    "stats": {
+      "saved": 18,
+      "examined": 18,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "duplicates": 0,
+      "failed": 0
+    }
+  },
+  {
+    "source": "wm_margazhi_kolam_search",
+    "status": "ok",
+    "images": 0,
+    "limit": 20,
+    "stats": {
+      "skipped_existing": 16,
+      "examined": 0,
+      "scopes": 1,
+      "truncated_by_limit": false,
+      "saved": 0,
+      "duplicates": 0,
+      "failed": 0
+    }
+  }
+]

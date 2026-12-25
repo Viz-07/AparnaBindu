@@ -1,0 +1,81 @@
+{
+  "time": "2026-12-25T17:35:21Z",
+  "records": 27688,
+  "records_with_missing_required": 7932,
+  "records_with_missing_recommended": 27688,
+  "recommended_gap_counts": {
+    "region": 24767,
+    "art_form": 24767,
+    "design_type": 27688,
+    "shape": 27688,
+    "tags": 3255,
+    "date": 25451,
+    "attribution": 55,
+    "artist": 25248,
+    "search_term": 25163,
+    "platform_id": 61,
+    "description": 24177,
+    "title": 4
+  },
+  "rights_status_counts": {
+    "restricted": 253,
+    "unknown": 25162,
+    "open": 2262,
+    "all-rights-reserved": 11
+  },
+  "duplicate_source_image_id_rows": 0,
+  "required_fields": [
+    "image_id",
+    "source",
+    "source_type",
+    "original_url",
+    "source_page",
+    "license",
+    "rights_status",
+    "download_date",
+    "sha256",
+    "file_path",
+    "width",
+    "height",
+    "format",
+    "bytes",
+    "license_family"
+  ],
+  "recommended_fields": [
+    "attribution",
+    "artist",
+    "title",
+    "description",
+    "date",
+    "region",
+    "art_form",
+    "design_type",
+    "shape",
+    "tags",
+    "search_term",
+    "platform_id",
+    "rights_evidence"
+  ],
+  "strict": false,
+  "unique_images_by_best_license_family": {
+    "other-open": 17177,
+    "unknown": 7453,
+    "by-sa": 1908,
+    "by-nc-nd": 628,
+    "by": 200,
+    "cc0": 105,
+    "by-nc-sa": 98,
+    "by-nc": 56,
+    "pd": 49,
+    "arr": 11,
+    "by-nd": 2,
+    "gfdl": 1
+  },
+  "synthetic_flags": {
+    "(blank)": 13406,
+    "true": 14270,
+    "likely": 12
+  },
+  "sightings": 37825,
+  "sightings_without_master_row": 0
+}

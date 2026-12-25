@@ -1,0 +1,15 @@
+{
+  "platform": "kaggle",
+  "id": "ashish369/rangoli-images",
+  "title": "rangoli_images",
+  "licence": "Unknown",
+  "bytes": 544352673,
+  "url": "https://www.kaggle.com/datasets/ashish369/rangoli-images",
+  "matched_term": "rangoli",
+  "text_match": true,
+  "reason": "family term: rangoli",
+  "subtitle": "collection of handmade rangoli images (256x256)",
+  "updated": "2021-04-29 16:06:29.047000",
+  "sample_files": "256x256/img1.jpg | 256x256/img10.jpg | 256x256/img100.jpg | 256x256/img1000.jpg | 256x256/img10000.jpg",
+  "has_images": true
+}

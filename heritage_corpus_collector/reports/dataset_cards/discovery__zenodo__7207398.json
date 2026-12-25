@@ -1,0 +1,134 @@
+{
+  "created": "2022-10-15T09:22:58.229928+00:00",
+  "modified": "2024-07-15T22:12:18.308085+00:00",
+  "id": 7207398,
+  "conceptrecid": "7207397",
+  "doi": "10.5281/zenodo.7207398",
+  "conceptdoi": "10.5281/zenodo.7207397",
+  "doi_url": "https://doi.org/10.5281/zenodo.7207398",
+  "metadata": {
+    "title": "DOCUMENTATION OF ETHNOVETERINARY PRACTICES AMONG THE KOLAMS OF YAVTAMAL DISTRICT",
+    "doi": "10.5281/zenodo.7207398",
+    "publication_date": "2022-10-15",
+    "description": "<p><strong>ABSTRACT</strong></p>\n\n<p>&nbsp;</p>\n\n<p>The study was carried out to compile the ethnoveterinary practices among the Kolam population . The kolam dominant areas were selected for investigation.&nbsp; This unique ethnic group have divers heritage and great ethnoveterinary knowledge. The total of 17 remedies were recorded. Some ethnoveterinary uses, which are quite interesting and additions to the existing knowledge. Total 32 plants species belonging to 22 families were recorded. This plant species need attention on account of their restricted availability, their threatened status and ethnobotanical significance.</p>\n\n<p><strong>REFERENCES</strong></p>\n\n<ol>\n\t<li>Cook, T. 1967 (Rpr.) <em>The Flora of the Presidency of Bombay. </em>Vol. I,II,III. Botanical Survey of India. Calcutta.</li>\n\t<li>Deogakar, S.G. and Leena Deogakar Baxi 2003. <em>The Kolam tribes.</em> Concept publication company. New Dehli.</li>\n\t<li>Mc Corkle, C.M. 1986. An introduction to ethnoveterinary research and development. <em>J Ethnobiol</em>. 6:129-149.&nbsp;</li>\n\t<li>Naik,V.N., 1998. <em>The flora of Marathawada. </em>Amrut prakashan<em>. </em>Aurngabad</li>\n\t<li>Roy, Burmen, J.J. 2003. <em>Tribal medicine</em>. Mittal Publications, New Dehli</li>\n\t<li>Russell and Hiralal 1973. <em>Tribes and castes of centre provience of India</em>. Vol. III. Cosmo publication . Delhi. p 520.</li>\n\t<li>Singh, N.P. and Karthikeyan, S.&nbsp; 2000. <em>Flora of Maharashtra State.</em> Vol. I, II, III. Botanical Survey of India. Calcutta.</li>\n\t<li>Vinatha Naini and Estari Mamidala, 2013. An ethnobotanical study of plants used for the treatment of diabetes in the Warangal district, Andhra Pradesh, India. Biolife, 1(1), 24-28.</li>\n</ol>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Manjusha Wath",
+        "affiliation": "Department of Botany Government Vidarbha Institute of Science and Humanities,  Amravati 444604, India"
+      },
+      {
+        "name": "Sangeeta Jambu",
+        "affiliation": "Department of Botany Government Vidarbha Institute of Science and Humanities,  Amravati 444604, India"
+      },
+      {
+        "name": "Virani Ramjan",
+        "affiliation": "Department of Zoology, S. M. College Pandharkawada, Dist. Yavatmal India"
+      }
+    ],
+    "keywords": [
+      "Ethnobotany, Kolams, Yavatmal district"
+    ],
+    "language": "eng",
+    "resource_type": {
+      "title": "Journal article",
+      "type": "publication",
+      "subtype": "article"
+    },
+    "journal": {
+      "issue": "2",
+      "pages": "538-542",
+      "title": "Biolife",
+      "volume": "2"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "7207397"
+          }
+        }
+      ]
+    }
+  },
+  "title": "DOCUMENTATION OF ETHNOVETERINARY PRACTICES AMONG THE KOLAMS OF YAVTAMAL DISTRICT",
+  "links": {
+    "self": "https://zenodo.org/api/records/7207398",
+    "self_html": "https://zenodo.org/records/7207398",
+    "preview_html": "https://zenodo.org/records/7207398?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.7207398",
+    "self_doi": "https://doi.org/10.5281/zenodo.7207398",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.7207398",
+    "reserve_doi": "https://zenodo.org/api/records/7207398/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/7207397",
+    "parent_html": "https://zenodo.org/records/7207397",
+    "parent_doi": "https://doi.org/10.5281/zenodo.7207397",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.7207397",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:7207398/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:7207398/sequence/default",
+    "files": "https://zenodo.org/api/records/7207398/files",
+    "media_files": "https://zenodo.org/api/records/7207398/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:7207398:308n.pdf/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:7207398:308n.pdf/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:7207398:308n.pdf/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:7207398:308n.pdf/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:7207398:308n.pdf/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:7207398:308n.pdf/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/7207398/versions/latest",
+    "latest_html": "https://zenodo.org/records/7207398/latest",
+    "versions": "https://zenodo.org/api/records/7207398/versions",
+    "draft": "https://zenodo.org/api/records/7207398/draft",
+    "access_links": "https://zenodo.org/api/records/7207398/access/links",
+    "access_grants": "https://zenodo.org/api/records/7207398/access/grants",
+    "access_users": "https://zenodo.org/api/records/7207398/access/users",
+    "access_request": "https://zenodo.org/api/records/7207398/access/request",
+    "access": "https://zenodo.org/api/records/7207398/access",
+    "communities": "https://zenodo.org/api/records/7207398/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/7207398/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/7207398/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/7207398/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/7207398/quota-increase",
+    "requests": "https://zenodo.org/api/records/7207398/requests"
+  },
+  "updated": "2024-07-15T22:12:18.308085+00:00",
+  "recid": "7207398",
+  "revision": 5,
+  "files": [
+    {
+      "id": "d4d952a0-875a-4642-9e33-9cfb9ef28ade",
+      "key": "308n.pdf",
+      "size": 443246,
+      "checksum": "md5:4300e1404b580feddd6c655347132caf",
+      "links": {
+        "self": "https://zenodo.org/api/records/7207398/files/308n.pdf/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "405301"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 166,
+    "unique_downloads": 161,
+    "views": 213,
+    "unique_views": 209,
+    "version_downloads": 166,
+    "version_unique_downloads": 161,
+    "version_unique_views": 209,
+    "version_views": 213
+  },
+  "state": "done",
+  "submitted": true
+}

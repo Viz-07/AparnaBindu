@@ -1,0 +1,149 @@
+{
+  "created": "2019-11-15T11:17:42.627365+00:00",
+  "modified": "2024-07-22T16:19:19.948820+00:00",
+  "id": 3543335,
+  "conceptrecid": "3543334",
+  "doi": "10.5281/zenodo.3543335",
+  "conceptdoi": "10.5281/zenodo.3543334",
+  "doi_url": "https://doi.org/10.5281/zenodo.3543335",
+  "metadata": {
+    "title": "Ageism in Health Care (session). \"Medication Use in Older Patients and Aspects of Ageism\" (oral presentation). Symposium at the Final dissemination and policy meeting of the EU COST Action IS1402 project \"Towards a World for all Ages\" (for policy makers, NGOs, press, researchers). European Commission of Regions, Brussels, Belgium, Oct 26th, 2018",
+    "doi": "10.5281/zenodo.3543335",
+    "publication_date": "2018-10-26",
+    "description": "<p>Policy dissemination even of the EU COST Action IS1402 project and Age Platform Europe organized at the European Commission of Regions, Brussels, Belgium on Oct 26th, 2018 under the heading &ldquo;Towards a World for all Ages&ldquo;. This policy event was held for policy makers, NGOs, research institutions and researchers.(presenters at the sessions Medication use and aspects of ageism- Alpana Mair-&nbsp; Scottish government, Chair of the EU SIMPATHY project studying differences between national health systems in strategies established to manage polypharmacy in older patients and Daniela Fialov&aacute;-&nbsp;Charles University in Prague, University Educational Centre in Clinical Pharmacy, Czech Republic- presented results of the EU ADHOC project, EU SHELTER project and goals on the newly starting ESR7 EUROAGEISM H2020 projects). All ESRs of the&nbsp;EUROAGEISM H2020 (newly starting project)&nbsp;participated at this event.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Fialová, Daniela",
+        "affiliation": "Charles University in Prague, Czech Republic"
+      }
+    ],
+    "keywords": [
+      "ageism",
+      "medication use",
+      "aged",
+      "policy event",
+      "European Commission of Regions",
+      "Age Platform Europe",
+      "EU COST Action IS1402"
+    ],
+    "language": "eng",
+    "resource_type": {
+      "title": "Annotation collection",
+      "type": "publication",
+      "subtype": "annotationcollection"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "grants": [
+      {
+        "code": "764632",
+        "internal_id": "10.13039/501100000780::764632",
+        "funder": {
+          "name": "European Commission",
+          "doi": "10.13039/501100000780",
+          "acronym": "EC"
+        },
+        "title": "An international, multi-disciplinary, multi-sectoral training network on ageism",
+        "acronym": "EuroAgeism",
+        "program": "H2020-EU.1.3.",
+        "url": "https://cordis.europa.eu/projects/764632"
+      }
+    ],
+    "communities": [
+      {
+        "id": "euroageism"
+      },
+      {
+        "id": "eu"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "3543334"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Ageism in Health Care (session). \"Medication Use in Older Patients and Aspects of Ageism\" (oral presentation). Symposium at the Final dissemination and policy meeting of the EU COST Action IS1402 project \"Towards a World for all Ages\" (for policy makers, NGOs, press, researchers). European Commission of Regions, Brussels, Belgium, Oct 26th, 2018",
+  "links": {
+    "self": "https://zenodo.org/api/records/3543335",
+    "self_html": "https://zenodo.org/records/3543335",
+    "preview_html": "https://zenodo.org/records/3543335?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.3543335",
+    "self_doi": "https://doi.org/10.5281/zenodo.3543335",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.3543335",
+    "reserve_doi": "https://zenodo.org/api/records/3543335/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/3543334",
+    "parent_html": "https://zenodo.org/records/3543334",
+    "parent_doi": "https://doi.org/10.5281/zenodo.3543334",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.3543334",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:3543335/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:3543335/sequence/default",
+    "files": "https://zenodo.org/api/records/3543335/files",
+    "media_files": "https://zenodo.org/api/records/3543335/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:3543335:AGE%20PLATFORM%20and%20EU%20COST%20Action%20Brussels%20program%20and%20speaker%20sinfo_FINAL.pdf/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:3543335:AGE%20PLATFORM%20and%20EU%20COST%20Action%20Brussels%20program%20and%20speaker%20sinfo_FINAL.pdf/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:3543335:AGE%20PLATFORM%20and%20EU%20COST%20Action%20Brussels%20program%20and%20speaker%20sinfo_FINAL.pdf/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:3543335:AGE%20PLATFORM%20and%20EU%20COST%20Action%20Brussels%20program%20and%20speaker%20sinfo_FINAL.pdf/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:3543335:AGE%20PLATFORM%20and%20EU%20COST%20Action%20Brussels%20program%20and%20speaker%20sinfo_FINAL.pdf/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:3543335:AGE%20PLATFORM%20and%20EU%20COST%20Action%20Brussels%20program%20and%20speaker%20sinfo_FINAL.pdf/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/3543335/versions/latest",
+    "latest_html": "https://zenodo.org/records/3543335/latest",
+    "versions": "https://zenodo.org/api/records/3543335/versions",
+    "draft": "https://zenodo.org/api/records/3543335/draft",
+    "access_links": "https://zenodo.org/api/records/3543335/access/links",
+    "access_grants": "https://zenodo.org/api/records/3543335/access/grants",
+    "access_users": "https://zenodo.org/api/records/3543335/access/users",
+    "access_request": "https://zenodo.org/api/records/3543335/access/request",
+    "access": "https://zenodo.org/api/records/3543335/access",
+    "communities": "https://zenodo.org/api/records/3543335/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/3543335/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/3543335/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/3543335/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/3543335/quota-increase",
+    "requests": "https://zenodo.org/api/records/3543335/requests"
+  },
+  "updated": "2024-07-22T16:19:19.948820+00:00",
+  "recid": "3543335",
+  "revision": 9,
+  "files": [
+    {
+      "id": "3178b083-2df5-4290-816e-2cc299976bb7",
+      "key": "AGE PLATFORM and EU COST Action Brussels program and speaker sinfo_FINAL.pdf",
+      "size": 730469,
+      "checksum": "md5:c47491a6fea3d972bc5fcd66acd3464f",
+      "links": {
+        "self": "https://zenodo.org/api/records/3543335/files/AGE%20PLATFORM%20and%20EU%20COST%20Action%20Brussels%20program%20and%20speaker%20sinfo_FINAL.pdf/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "82468"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 94,
+    "unique_downloads": 90,
+    "views": 113,
+    "unique_views": 102,
+    "version_downloads": 94,
+    "version_unique_downloads": 90,
+    "version_unique_views": 102,
+    "version_views": 113
+  },
+  "state": "done",
+  "submitted": true
+}

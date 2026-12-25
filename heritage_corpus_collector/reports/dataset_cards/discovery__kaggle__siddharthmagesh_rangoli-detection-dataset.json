@@ -1,0 +1,15 @@
+{
+  "platform": "kaggle",
+  "id": "siddharthmagesh/rangoli-detection-dataset",
+  "title": "Rangoli Detection Dataset",
+  "licence": "MIT",
+  "bytes": 41613534,
+  "url": "https://www.kaggle.com/datasets/siddharthmagesh/rangoli-detection-dataset",
+  "matched_term": "flower rangoli",
+  "text_match": true,
+  "reason": "family term: Rangoli",
+  "subtitle": "A dataset for detecting Rangoli patterns in images",
+  "updated": "2025-09-21 01:23:50.063000",
+  "sample_files": "Rangoli-Detection-Dataset/.git/HEAD | Rangoli-Detection-Dataset/.git/config | Rangoli-Detection-Dataset/.git/description | Rangoli-Detection-Dataset/.git/hooks/applypatch-msg.sample | Rangoli-Detection-Dataset/.git/hooks/commit-msg.sample",
+  "has_images": true
+}
