@@ -914,6 +914,7 @@ sources:
   id: kaggle_ar1tr0_alpona_gen
   type: kaggle
   dataset: ar1tr0/alpona-gen
+  is_synthetic: true
 - limit: 0
   art_form: ''
   region: ''

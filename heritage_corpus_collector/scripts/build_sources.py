@@ -43,7 +43,8 @@ PILOT_SEARCH_IDS = {"pulli kolam": "wm_pulli_kolam_search", "margazhi kolam": "w
 DATASET_BLOCK = {"zenodo": {"10348664", "14662424", "16570628", "18704620", "20336461", "23022904", "3449866",
                             "4742876", "8123319"}}  # 3-D model, butterfly figures, software (see dataset_candidates.csv)
 SYNTHETIC_DATASETS = {"seshadrisivakumar/one-stroke-dotted-pulli-kolam", "sumit-06/kolam-text-to-image",
-                      "sumit-06/kolam-text-to-image-2", "sumit-06/kolam-text-to-image-3"}
+                      "sumit-06/kolam-text-to-image-2", "sumit-06/kolam-text-to-image-3",
+                      "ar1tr0/alpona-gen"}  # card: "generated synthetically", 13,000 images
 
 
 def slug(text: str) -> str:
