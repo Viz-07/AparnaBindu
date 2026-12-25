@@ -1,0 +1,12 @@
+Dear Editor,
+
+We submit our manuscript entitled "Reading a Kolam Image: Structure, Confidence, Cost, and Error Geography in Heritage Image Classification" for consideration in Signal, Image and Video Processing.
+
+The paper presents a multi-dimensional empirical evaluation of twelve-class Kolam heritage image classification (3,236 images under a duplicate-aware nested five-fold protocol with zero cross-class conflicts). Moving beyond top-1 accuracy leaderboards, we analyse an anchor ConvNeXt-Tiny and seven strong challengers across structural discrimination, calibration and selective prediction (including a new supergroup-conditional triage analysis showing strong floral vs. animal disparity), computational cost, and 4x4 cultural error geography supported by qualitative Grad-CAM and cluster-deduplicated error inspection.
+
+This manuscript is original, unpublished, and not under review elsewhere. All authors approve the submission and declare no competing interests. Code and manifests are available at https://github.com/Viz-07/AparnaBindu.
+
+Sincerely,
+Vishal SN (Corresponding Author)
+MS Ramaiah University of Applied Sciences, Bengaluru 560058, India
+Email: vsnnambiar@gmail.com | ORCID: 0009-0002-9102-4122

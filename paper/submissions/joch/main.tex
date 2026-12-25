@@ -1,0 +1,362 @@
+\documentclass[3p,times,review]{elsarticle}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage{placeins}
+\usepackage{lineno}
+\emergencystretch=2em
+
+\graphicspath{{../../figures/}{./}}
+\journal{Journal of Cultural Heritage}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  citecolor=blue!60!black,
+  urlcolor=blue!60!black
+}
+
+\begin{document}
+\begin{frontmatter}
+
+\title{Reading a Kolam Image: Structure, Confidence, Cost, and Error Geography in Heritage Image Classification}
+
+\begin{abstract}
+Evaluating a vision classifier for cultural heritage imagery requires more than measuring its overall classification accuracy. This study examines the classification of 12 Kolam motif classes using a dataset of 3,236 images, with 117 near duplicate clusters preserved within nested five fold splits. No cross class label conflicts were identified. A ConvNeXt Tiny baseline was compared with seven competing models across four dimensions: structural discrimination, confidence and selective prediction, computational cost, and cultural error distribution. At seed 42, \texttt{msstat\_convnext} achieved the highest mean fold accuracy of 85.81\% and macro F1 score of 84.30\%, with a statistically significant improvement over the baseline. However, comparisons with the other leading models did not establish reliable differences in performance. The results also demonstrate that classification accuracy does not necessarily reflect prediction reliability. While \texttt{sym\_convnext} achieved the lowest expected calibration error of 0.0210 and accepted 58.3\% of images at the 95\% accuracy threshold, \texttt{dca\_convnext} accepted only 5.7\% despite achieving slightly higher classification accuracy. Further analysis revealed differences in acceptance rates and prediction reliability across cultural supergroups, particularly between animal and floral motifs. Classification errors were concentrated around floral, geometric, and kambi motifs, reflecting their visual similarities. The findings highlight the importance of evaluating classification systems through multiple complementary measures. A six item reporting checklist is proposed to support more reliable evaluation of cultural heritage image classification systems.
+\end{abstract}
+
+\begin{keyword}
+Kolam \sep rangoli \sep cultural heritage classification \sep duplicate-aware evaluation \sep calibration \sep selective prediction \sep explainable AI
+\end{keyword}
+\end{frontmatter}
+
+\linenumbers
+
+\section{Introduction}
+
+Kolam is a South Indian floor art tradition that includes monochrome line drawings, colourful powder compositions, street photographs, and stylised digital illustrations. Automated motif recognition can support digital archiving, image retrieval, and scholarly curation. However, classification remains challenging because motifs such as flower, geometric, kambi, and loops often contain similar curved strokes, radial arrangements, and overlapping ornamentation (Fig.~\ref{fig:dataset}). Earlier studies of Kolam and rangoli have demonstrated that convolutional and attention based networks can recognise these motifs~\cite{sasithradevi2024kolamnet,sasithradevi2025festivalnet}. However, results reported using different datasets and data splits do not establish whether relatively small differences in model rankings are reliable. They also provide limited evidence about the balance between accuracy, confidence calibration, review requirements, and the types of cultural motifs that are most frequently misclassified.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{fig_dataset_examples_curated.png}
+\caption{Curated dataset overview showing two visually diverse exemplars per class grouped by supergroup (\emph{animal}, \emph{floral}, \emph{geometric}, \emph{symbol}; total $N{=}3{,}236$). The \emph{om} exemplar includes a traditional auspicious swastika motif, a common element of South Asian ritual art.}
+\label{fig:dataset}
+\end{figure*}
+
+Overall accuracy provides only one measure of a classifier's performance. For heritage imagery, it is also important to understand which motifs can be distinguished reliably, how confidence scores relate to prediction correctness, what computational resources are required, and whether errors are concentrated within particular cultural groups. These considerations become particularly relevant when classification systems are used to organise and retrieve heritage image collections, where incorrect predictions may influence subsequent curation decisions.
+
+This study addresses these questions through a fixed benchmark evaluated using a duplicate aware nested five fold protocol. ConvNeXt Tiny serves as the baseline and is compared with seven competing models across four dimensions: structural discrimination, confidence and decision behaviour, computational cost, and cultural error distribution. Rather than introducing another classification architecture or dataset, the investigation examines the reliability and practical implications of existing model evaluations.
+
+\section{Research aim}
+
+This study investigates the reliability of automated Kolam classification, with particular attention to the types of cultural heritage imagery for which model predictions can be trusted. The investigation uses a fixed benchmark comprising 12 Kolam motif classes, organised into four cultural supergroups. Classifier performance is examined across four dimensions: structural discrimination; confidence, calibration, and selective decision behaviour; computational cost; and the distribution of classification errors across cultural supergroups. The study also examines how these dimensions influence the practical use of classifiers in heritage image classification. The intended outcome is a reporting framework that can assist researchers and practitioners in evaluating classification systems beyond conventional accuracy based comparisons.
+
+\section{Materials and Methods}
+
+\subsection{Corpus and Four-Group Taxonomy}
+
+The corpus contains 3,236 web collected images across 12 motif classes: butterfly (104), cow (288), creeper (347), elephant (252), fish (146), flower (512), footprint (287), geometric (290), kambi (145), loops (449), om (105), and peacock (311). These classes are organised into four human defined cultural supergroups: animal (n = 1,101), floral (n = 859), geometric (n = 884), and symbol (n = 392).
+
+The 12 class taxonomy follows existing community curated and web curated Kolam labels. It includes both depicted motifs, such as butterfly, cow, and peacock, and structural or compositional types, such as kambi, loops, and geometric~\cite{sasithradevi2024kolamnet}. This difference in label granularity is relevant when interpreting the classification errors involving floral, geometric, and kambi motifs.
+
+\subsection{Near-Duplicate Audit and Nested Protocol}
+
+Near duplicate detection was conducted using a 32 $\times$ 32 grayscale thumbnail descriptor, including horizontally flipped versions, with a cosine similarity threshold of 0.98. Candidate groups containing images from different classes were examined again using a stricter threshold of 0.995.
+
+The audit identified 117 near duplicate clusters containing 244 images, representing 7.5\% of the complete dataset (Fig.~\ref{fig:dups}). No cross class label conflicts were identified. All models used the same nested five fold \texttt{StratifiedGroupKFold} split, ensuring that images belonging to the same duplicate cluster remained within a single fold.
+
+The training procedure was also kept consistent across the evaluated models. It used AdamW~\cite{loshchilov2019decoupled}, cosine learning rate decay~\cite{loshchilov2017sgdr}, label smoothing of 0.1~\cite{szegedy2016rethinking,muller2019label}, dropout~\cite{srivastava2014dropout}, and stochastic depth~\cite{huang2016stochastic}. Early stopping was based on a 15\% inner validation split. An input resolution of 380 $\times$ 380 pixels and random seed 42 were used unless otherwise specified. The data split was completed before training time augmentation was applied.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_duplicate_montage.png}
+\caption{Sample near-duplicate clusters kept intact within folds via \texttt{StratifiedGroupKFold}. Zero cross-class conflicts were found across all 117 clusters.}
+\label{fig:dups}
+\end{figure}
+
+\subsection{Main Eight-Model Set}
+
+The main comparison includes eight models. ConvNeXt Tiny serves as the baseline architecture~\cite{liu2022convnet}. Five variants use the same backbone with additional design choices. \texttt{sym\_convnext} (M1) incorporates a Fourier or spectral symmetry summary~\cite{rippel2015spectral}. \texttt{msstat\_convnext} (M2) uses multi scale mean and standard deviation pooling. \texttt{gabor\_convnext} (M3) applies fixed Gabor orientation filters~\cite{daugman1985gabor}. \texttt{taxo\_convnext} (M4) uses a factorised supergroup to class prediction head, while \texttt{dca\_convnext} (M5) incorporates channel attention~\cite{woo2018cbam}.
+
+The comparison also includes the compact \texttt{convnext\_nano} backbone~\cite{tan2019efficientnet} and \texttt{kolam\_hybrid}, which combines ConvNeXt and Vision Transformer components~\cite{dosovitskiy2021vit}. Additional baselines, including \texttt{convnext\_tiny\_224}, \texttt{vit\_small}, \texttt{efficientnet\_b4}, and \texttt{efficientnet\_b0}, together with the shared recipe re implementations \texttt{dcam\_net} and \texttt{multiscale\_dcca}, are documented in Appendix A.
+
+\subsection{Evaluation Metrics and Statistical Tests}
+
+Model performance was assessed using five fold mean and standard deviation for accuracy and macro F1. Paired macro F1 comparisons were evaluated using 2,000 bootstrap resamples. Statistical significance was assessed using Holm adjusted McNemar tests~\cite{dietterich1998approximate,mcnemar1947note,holm1979simple,efron1993bootstrap}. The minimum detectable accuracy difference was calculated at 80\% statistical power using a two sided significance level of 0.05.
+
+Cluster equal weighted accuracy was also calculated to give each of the 3,109 duplicate clusters equal importance. Prediction calibration was assessed using expected calibration error, maximum calibration error, and the Brier score. Selective prediction performance was evaluated using the area under the risk coverage curve and coverage at the global maximum softmax probability threshold corresponding to 95\% accuracy.
+
+The same global confidence threshold was subsequently examined within each cultural supergroup to determine whether acceptance rates and prediction reliability differed across groups. Seed sensitivity was investigated by repeating the baseline, M2, and M5 experiments using seeds 7 and 21 in addition to seed 42.
+
+\section{Results}
+
+\subsection{Structural Discrimination}
+
+The main eight model benchmark is summarised in Table~\ref{tab:main}. At seed 42, \texttt{msstat\_convnext} achieved the highest mean fold accuracy of 85.81$\pm$1.91\% and macro F1 of 84.30$\pm$2.11\%. Its pooled macro F1 was 2.00 percentage points higher than that of the baseline, with a Holm adjusted p value of 0.0125. \texttt{dca\_convnext} also performed better than the baseline, with an improvement of 1.42 percentage points and a Holm adjusted p value of 0.0448. Both results remained significant in the cluster robust bootstrap sensitivity analysis.
+
+\begin{table*}[t]
+\centering
+\caption{Main eight-model benchmark (five-fold mean $\pm$ sd, seed 42; pooled $N{=}3{,}236$). $\Delta$F1 is pooled macro-F1 vs.~anchor (95\% bootstrap CI, Holm-adjusted McNemar $p$). Mean-fold F1 is the average of per-fold macro-F1; pooled macro-F1 used for $\Delta$F1 can differ slightly (e.g., anchor: 82.28 mean-fold vs.~82.31 pooled). MDD is the minimum detectable accuracy difference vs.~anchor at 80\% power ($\alpha{=}0.05$). Cluster-equal-weighted accuracy differs from pooled image-level accuracy by $\le$0.32~pp for every model.}
+\label{tab:main}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lccccccrr@{}}
+\toprule
+Model & Role & Params (M) & Lat.~(ms) & Mean Acc.~(\%) & Mean-fold F1 (\%) & $\Delta$F1 vs.~anchor [95\% CI] & Holm $p$ & MDD (pp) \\
+\midrule
+\texttt{msstat\_convnext} & M2 & 28.12 & 13.32 & \textbf{85.81$\pm$1.91} & \textbf{84.30$\pm$2.11} & +2.00 [+0.79, +3.28] & 0.0125 & 1.51 \\
+\texttt{dca\_convnext} & M5 & 27.91 & 12.53 & 85.59$\pm$1.26 & 83.65$\pm$1.79 & +1.42 [+0.19, +2.67] & 0.0448 & 1.53 \\
+\texttt{gabor\_convnext} & M3 & 27.90 & 12.08 & 85.43$\pm$1.11 & 83.56$\pm$1.22 & +1.34 [+0.05, +2.62] & 0.0757 & 1.49 \\
+\texttt{convnext\_nano} & base & \textbf{14.96} & \textbf{9.54} & 85.30$\pm$1.13 & 83.23$\pm$1.59 & +0.90 [$-$0.46, +2.23] & 0.203 & 1.61 \\
+\texttt{sym\_convnext} & M1 & 27.86 & 12.05 & 85.10$\pm$0.22 & 83.49$\pm$0.79 & +1.29 [$-$0.02, +2.67] & 0.332 & 1.60 \\
+\texttt{taxo\_convnext} & M4 & 27.86 & 12.85 & 85.01$\pm$1.44 & 82.99$\pm$1.78 & +0.78 [$-$0.59, +2.26] & 0.332 & 1.66 \\
+\texttt{convnext\_tiny} & anchor & 27.83 & 12.18 & 84.09$\pm$1.86 & 82.28$\pm$1.55 & -- & -- & -- \\
+\texttt{kolam\_hybrid} & hybrid & 32.04 & 12.78 & 83.90$\pm$1.83 & 81.99$\pm$1.67 & $-$0.28 [$-$1.67, +1.14] & 0.793 & 1.65 \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+The five other leading challengers were also compared directly with \texttt{msstat\_convnext}. These comparisons did not establish reliable differences, with all Holm adjusted p values at or above 0.784. Across 3,236 images, 9.2\% to 11.3\% of paired predictions were discordant. At 80\% power, the benchmark could detect paired accuracy differences of approximately 1.49 to 1.66 percentage points. Smaller differences should therefore be treated as inconclusive rather than as evidence that the models are equivalent.
+
+Cluster equal weighted accuracy differed from pooled image level accuracy by only 0.05 to 0.32 percentage points across the eight models. This indicates that the duplicate aware split did not substantially inflate the headline performance estimates.
+
+The seed sensitivity analysis provides an additional qualification to the model rankings~\cite{bouthillier2021variance,picard2021torch} (Table~\ref{tab:seed}). At seed 7, the baseline achieved 86.36\% accuracy and was effectively tied with M2 at 86.37\%. At seed 21, M5 achieved the highest accuracy at 86.25\%, while M2 fell to 83.52\%. Across the three seeds, M5 showed the smallest variation, with 85.78$\pm$0.41\% accuracy and 83.79$\pm$0.32\% macro F1. The results indicate that the ranking observed at seed 42 should not be interpreted as evidence of a consistently superior architecture.
+
+\begin{table}[t]
+\centering
+\caption{Seed sensitivity for the three models rerun with seeds 42, 7, and 21 (per-fold mean accuracy over five folds; 3-seed mean $\pm$ sample sd). The remaining five focus models were evaluated at seed 42 only. Macro-F1 follows the same ordering (M5: 83.65/83.56/84.15; 3-seed 83.79$\pm$0.32).}
+\label{tab:seed}
+\scriptsize
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Model & Seed 42 & Seed 7 & Seed 21 & 3-seed mean$\pm$sd \\
+\midrule
+\texttt{msstat\_convnext} & 85.81 & 86.37 & 83.52 & 85.23$\pm$1.51 \\
+\texttt{dca\_convnext} & 85.59 & 85.51 & 86.25 & 85.78$\pm$0.41 \\
+\texttt{convnext\_tiny} & 84.09 & 86.36 & 84.91 & 85.12$\pm$1.15 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Pooled per class recall also differed considerably across motifs (Fig.~\ref{fig:recall}). The om class had a mean recall of 69.0\%, while kambi had a mean recall of 69.2\%. These were the most difficult classes to recognise. In comparison, loops and cow achieved recall values of 94.0\% and 95.0\%, respectively.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_per_class_recall.png}
+\caption{Pooled per-class recall with 95\% Wilson confidence intervals~\cite{wilson1927probable} across seven models.}
+\label{fig:recall}
+\end{figure}
+
+Compared with the baseline, \texttt{msstat\_convnext} improved recall for butterfly by 7.7 percentage points, flower by 7.6 points, om by 5.7 points, and elephant by 4.4 points. The largest reductions were 2.1 points for geometric, kambi, and fish. Row normalised confusion matrices further show that flower, geometric, and kambi remain difficult to distinguish (Supplementary Fig.~S2).
+
+\subsection{Confidence and Selective Prediction}
+
+The calibration and selective prediction results show that top one accuracy does not, by itself, determine prediction reliability (Table~\ref{tab:cal}; Supplementary Figs.~S3 and S4)~\cite{guo2017calibration,ovadia2019uncertainty,kumar2019verified,angelopoulos2021conformal}.
+
+\begin{table}[t]
+\centering
+\caption{Pooled calibration, confidence gap ($\bar{c}_{\text{ok}}{-}\bar{c}_{\text{err}}$), and selective prediction ($N{=}3{,}236$).}
+\label{tab:cal}
+\scriptsize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lccccccr@{}}
+\toprule
+Model & Top-2 & ECE & MCE & Brier & $\Delta\bar{c}$ & AURC & cov@95 \\
+\midrule
+\texttt{sym\_convnext} & \textbf{92.99} & \textbf{0.0210} & 0.2551 & 0.2351 & 0.182 & \textbf{0.0571} & \textbf{58.3\%} \\
+\texttt{msstat\_convnext} & 92.34 & 0.0674 & \textbf{0.1595} & \textbf{0.2292} & 0.193 & 0.0605 & 54.9\% \\
+\texttt{gabor\_convnext} & 92.06 & 0.0491 & 0.2261 & 0.2330 & 0.151 & 0.0614 & 51.1\% \\
+\texttt{convnext\_nano} & 92.52 & 0.0604 & 0.2637 & 0.2356 & 0.177 & 0.0628 & 51.5\% \\
+\texttt{kolam\_hybrid} & 91.63 & 0.0464 & 0.8139 & 0.2502 & 0.178 & 0.0636 & 46.6\% \\
+\texttt{convnext\_tiny} & 92.68 & 0.0609 & 0.3123 & 0.2432 & \textbf{0.199} & 0.0654 & 41.4\% \\
+\texttt{taxo\_convnext} & 92.00 & 0.0702 & 0.3162 & 0.2446 & 0.175 & 0.0678 & 8.0\% \\
+\texttt{dca\_convnext} & 92.09 & 0.0418 & 0.8038 & 0.2331 & 0.149 & 0.0714 & 5.7\% \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\texttt{sym\_convnext} achieved the lowest expected calibration error of 0.0210, the highest top two accuracy of 92.99\%, the lowest AURC of 0.0571, and the greatest coverage at the 95\% accuracy threshold. It accepted 58.3\% of the dataset, corresponding to 1,886 images.
+
+In comparison, \texttt{dca\_convnext} achieved slightly higher classification accuracy but showed substantial overconfidence among its highest confidence predictions. Its maximum calibration error was 0.8038, and its smallest confidence gap was 0.149. Coverage at the 95\% accuracy threshold consequently fell to only 5.7\%, representing 185 images. \texttt{taxo\_convnext} achieved a coverage of 8.0\%.
+
+The results demonstrate that a model can perform well in terms of overall accuracy while remaining unsuitable for automatic acceptance of a large proportion of its predictions. Confidence calibration and selective prediction therefore provide information that cannot be obtained from classification accuracy alone.
+
+\subsection{Supergroup-Conditional Triage}
+
+Auditing each model's \emph{global} 95\%-accuracy threshold per supergroup reveals substantial disparity~\cite{geifman2017selective,hendrycks2017baseline,angelopoulos2021conformal} (Fig.~\ref{fig:triage}; Supplementary Table~S1). For \texttt{sym\_convnext} ($\tau{=}0.880$), the acceptance rate was 69.9\% for \emph{animal} images, with a reliability of 97.1\%, compared with 45.8\% acceptance and 93.6\% reliability for \emph{floral} images. For \texttt{msstat\_convnext} ($\tau{=}0.833$), acceptance drops from 65.6\% (\emph{animal}, 97.2\% accurate) to 37.3\% (\emph{floral}, 89.7\% accurate)---a 28.3 pp automation drop paired with a 7.5 pp reliability drop. Supplementary Table~S1 contrasts the two models with the largest policy-relevant gap; full per-supergroup results for all models are in the repository supplement.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.90\textwidth]{fig_supergroup_triage.png}
+\caption{Supergroup-conditional triage for five representative models at each model's global 95\%-accuracy threshold. (a) Acceptance rate: percentage of each supergroup's images accepted. (b) Reliability: percentage of accepted images that are correctly classified (diverging scale centred on the 95\% target; red below, blue above). Every cell is labelled; separate colour scales emphasize that the two metrics are not interchangeable.}
+\label{fig:triage}
+\end{figure*}
+
+\subsection{Computational Cost and Operating Point}
+
+The parameter and accuracy comparison in Fig.~\ref{fig:pareto} shows that \texttt{convnext\_nano} offers the lowest cost operating point among the evaluated models. It achieved 85.30\% accuracy with 14.96 million parameters and a T4 inference latency of 9.54 ms. Compared with the baseline, it uses 46\% fewer parameters and has 22\% lower latency.
+
+Reducing the baseline input resolution to 224 pixels through \texttt{convnext\_tiny\_224} lowered latency to 6.77 ms. However, accuracy also decreased by 1.07 percentage points to 83.02\%. Under the evaluated conditions, the compact architecture operating at 380 pixels therefore provided a more favourable balance between accuracy and inference cost than reducing the input resolution of the baseline.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.94\textwidth]{fig_pareto_cost_accuracy.png}
+\caption{Held-out accuracy--cost operating map for all 14 evaluated models, with a low-cost and Pareto-optimal frontier and a high-performance inset (14--30~M parameters, 75--87\% accuracy). \texttt{convnext\_nano} defines the low-cost frontier.}
+\label{fig:pareto}
+\end{figure*}
+
+\subsection{Cultural Error Geography}
+
+The four by four row normalised supergroup confusion matrices in Fig.~\ref{fig:sg_cm} provide a more detailed view of classification errors across cultural groups. Although the overall cross supergroup error percentage ranged from 71.8\% to 75.1\% among the stronger models, the directional confusion patterns revealed more specific differences.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.94\textwidth]{fig_supergroup_confusion_4x4.png}
+\caption{Row-normalised 4$\times$4 supergroup confusion matrices for the anchor (left), \texttt{msstat\_convnext} (centre), and the mean across all eight focus models (right).}
+\label{fig:sg_cm}
+\end{figure*}
+
+Animal motifs were the most clearly separated, with 93.3\% of predictions retained within the animal group across the eight focus models. The most frequent directional confusions involved floral and geometric motifs. On average, 8.2\% of floral images were classified as geometric, including 11.6\% for the baseline and 8.0\% for M2. Geometric images were classified as floral in 7.4\% of cases, while symbol images were classified as floral in 7.9\% of cases.
+
+The qualitative t-SNE projections~\cite{vandermaaten2008tsne} (Supplementary Fig.~S5), Grad CAM overlays~\cite{selvaraju2017gradcam} from folds 1 and 4 (Supplementary Figs.~S6 and S7), and the cluster deduplicated set of the eight most confident \texttt{msstat\_convnext} errors (Supplementary Fig.~S8) provide additional context. The projections show that well separated clusters coexist with mixed flower, geometric, and kambi neighbourhoods. The Grad CAM overlays indicate that the models often focus on similar motif strokes. Several high confidence errors appear to involve ambiguous labels or images containing more than one motif.
+
+\FloatBarrier
+
+\section{Discussion}
+
+The results show that a single accuracy value is not sufficient to describe the suitability of a classifier for cultural heritage imagery. Although several models achieved broadly comparable classification performance, their calibration, selective prediction behaviour, and computational requirements differed considerably. The distribution of errors also varied across motif classes and cultural supergroups. These differences become important when classifiers are used to support the organisation, retrieval, or curation of heritage image collections, particularly when predictions may be accepted without further human review.
+
+The structural analysis showed that some motifs were consistently more difficult to classify than others. In particular, floral, geometric, and kambi motifs shared visual characteristics that contributed to recurring classification errors. The results suggest that improvements in overall classification performance do not necessarily resolve the underlying difficulty of distinguishing visually similar cultural patterns. The seed sensitivity experiments also indicate that small differences in model rankings should be interpreted cautiously. A model that performs best in one experimental run cannot automatically be considered the most reliable choice across different training conditions.
+
+The confidence analysis further demonstrated that classification accuracy and prediction reliability are not interchangeable. \texttt{sym\_convnext} achieved comparatively strong calibration and selective prediction results, whereas \texttt{dca\_convnext} showed substantial overconfidence despite its competitive classification accuracy. The differences observed across cultural supergroups also indicate that a global confidence threshold may not provide consistent acceptance rates or reliability for every category. Such disparities should be considered when automated predictions are used to support heritage image curation.
+
+Computational efficiency provides another important consideration. \texttt{convnext\_nano} achieved a favourable balance between classification performance, parameter count, and inference latency. This suggests that model selection should account for practical operating requirements rather than relying exclusively on the highest reported accuracy.
+
+Based on these observations, future cultural heritage classification studies should report six elements: duplicate aware data splits with a cross class conflict audit and cluster equal weighted accuracy; paired bootstrap confidence intervals, Holm adjusted statistical tests, and minimum detectable difference analysis; per class recall and confusion patterns; calibration and selective prediction risk; supergroup conditional triage using the global confidence threshold; and computational cost alongside cluster deduplicated error inspection.
+
+Several limitations should be considered when interpreting the findings. The evaluation uses a single web collected dataset containing 12 classes and does not include an external test set. Latency was measured using a single GPU and represents forward pass inference only. Confidence estimates were obtained using uncalibrated maximum softmax probabilities without temperature scaling or conformal prediction. Explainability was assessed qualitatively rather than through formal faithfulness tests. Most models were evaluated using seed 42, while experiments involving three seeds were limited to the baseline, M2, and M5. Consequently, the results do not establish seed stability across all evaluated models.
+
+\section{Conclusion}
+
+The evaluation of Kolam image classifiers across structural discrimination, confidence, computational cost, and cultural error distribution highlights the limitations of relying on accuracy alone. Although the evaluated models achieved broadly comparable classification performance, their calibration and selective prediction behaviour differed considerably. Classification errors were concentrated around visually similar floral, geometric, and kambi motifs, while prediction reliability and acceptance rates also varied across the four cultural supergroups.
+
+These findings support the use of duplicate aware validation, statistical testing, calibration analysis, and supergroup level error assessment alongside conventional accuracy measures. Computational efficiency should also be considered when selecting a model for practical applications. Further research should examine external evaluation datasets, temperature scaling and conformal prediction, as well as insertion and deletion based faithfulness tests for Grad CAM explanations. Such investigations would provide a stronger basis for assessing the reliability of automated classification systems used in cultural heritage documentation and preservation.
+
+\FloatBarrier
+
+\section*{CRediT authorship contribution statement}
+Author roles are provided on the separate title page for double-anonymized review.
+
+\section*{Funding}
+This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors.
+
+\section*{Declaration of competing interest}
+The authors declare no competing interests.
+
+\section*{Data availability}
+Code, split manifests, duplicate-group mappings, and supplementary tables are available upon reasonable request or in the anonymized repository supplied for review.
+
+\noindent\textbf{Authorship confirmation.} All authors have read and approved the submitted version and agree to be accountable for all aspects of the work.
+
+\section*{Declaration of generative AI and AI-assisted technologies in the manuscript preparation process}
+During the preparation of this work the authors used the OpenCode AI assistant to help draft and format the manuscript and its tables. The authors reviewed and edited all content, verified every analysis, number, citation, and claim, and take full responsibility for the manuscript. No AI tool was used to generate data, results, or references.
+
+\FloatBarrier
+\appendix
+\section{Complete Fourteen-Model Pooled Summary}
+
+Table~\ref{tab:app14} archives pooled held-out results for all fourteen trained models under the shared nested five-fold protocol (seed 42). Re-implementations (\texttt{dcam\_net}, \texttt{multiscale\_dcca}) reflect porting into the uniform recipe rather than the original published pipelines.
+
+\begin{table}[h]
+\centering
+\caption{Pooled held-out metrics across all 14 models ($N{=}3{,}236$, seed 42). Cross-grp is the percentage of errors crossing a supergroup boundary; the seven focus models are a subset of this table.}
+\label{tab:app14}
+\scriptsize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Model & Pooled Acc.~(\%) & Pooled Macro-F1 & Cross-grp (\%) & Errors \\
+\midrule
+\texttt{msstat\_convnext} & 85.82 & 84.31 & 74.3 & 459 \\
+\texttt{dca\_convnext} & 85.60 & 83.72 & 75.1 & 466 \\
+\texttt{gabor\_convnext} & 85.44 & 83.65 & 71.8 & 471 \\
+\texttt{convnext\_nano} & 85.29 & 83.21 & 75.0 & 476 \\
+\texttt{sym\_convnext} & 85.11 & 83.60 & 73.0 & 482 \\
+\texttt{taxo\_convnext} & 85.01 & 83.09 & 72.2 & 485 \\
+\texttt{convnext\_tiny} & 84.09 & 82.31 & 73.2 & 515 \\
+\texttt{kolam\_hybrid} & 83.90 & 82.03 & 72.2 & 521 \\
+\texttt{convnext\_tiny\_224} & 83.03 & 80.39 & 71.9 & 549 \\
+\texttt{vit\_small} & 80.28 & 77.17 & 72.6 & 638 \\
+\texttt{efficientnet\_b4} & 77.19 & 73.59 & 68.0 & 738 \\
+\texttt{dcam\_net} (re-impl.) & 76.76 & 73.22 & 69.0 & 752 \\
+\texttt{efficientnet\_b0} & 64.68 & 59.81 & 66.1 & 1143 \\
+\texttt{multiscale\_dcca} (re-impl.) & 27.22 & 21.44 & 72.9 & 2355 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{thebibliography}{99}
+\bibitem{sasithradevi2024kolamnet}
+A. Sasithradevi, Sabarinathan, S. Shoba, S. Mohamed Mansoor Roomi, P. Prakash, KolamNetV2: efficient attention-based deep learning network for tamil heritage art-kolam classification, Heritage Science 12 (1) (2024) 60. \url{https://doi.org/10.1186/s40494-024-01167-8}
+\bibitem{sasithradevi2025festivalnet}
+A. Sasithradevi, Sabari Nathan, S. Mohamed Mansoor Roomi, P. Prakash, FestivalNet: a deep learning architecture to classify the Indian heritage art-rangoli, npj Heritage Science 13 (1) (2025) 687. \url{https://doi.org/10.1038/s40494-025-02229-1}
+\bibitem{liu2022convnet}
+Z. Liu, H. Mao, C.-Y. Wu, C. Feichtenhofer, T. Darrell, S. Xie, A ConvNet for the 2020s, in: Proc. IEEE/CVF CVPR, 2022, pp. 11976--11986.
+\bibitem{dosovitskiy2021vit}
+A. Dosovitskiy, L. Beyer, A. Kolesnikov, D. Weissenborn, X. Zhai, T. Unterthiner, et al., An image is worth 16x16 words: transformers for image recognition at scale, in: Proc. ICLR, 2021.
+\bibitem{tan2019efficientnet}
+M. Tan, Q. Le, EfficientNet: rethinking model scaling for convolutional neural networks, in: Proc. ICML, 2019, pp. 6105--6114.
+\bibitem{woo2018cbam}
+S. Woo, J. Park, J.-Y. Lee, I. S. Kweon, CBAM: convolutional block attention module, in: Proc. ECCV, 2018, pp. 3--19.
+\bibitem{daugman1985gabor}
+J. G. Daugman, Uncertainty relation for resolution in space, spatial frequency, and orientation optimized by two-dimensional visual cortical filters, J. Opt. Soc. Am. A 2 (7) (1985) 1160--1169.
+\bibitem{rippel2015spectral}
+O. Rippel, J. Snoek, R. P. Adams, Spectral representations for convolutional neural networks, in: Proc. NeurIPS, 2015, pp. 2449--2457.
+\bibitem{guo2017calibration}
+C. Guo, G. Pleiss, Y. Sun, K. Q. Weinberger, On calibration of modern neural networks, in: Proc. ICML, 2017, pp. 1321--1330.
+\bibitem{ovadia2019uncertainty}
+Y. Ovadia, E. Fertig, J. Ren, Z. Nado, D. Sculley, S. Nowozin, et al., Can you trust your model's uncertainty? Evaluating predictive uncertainty under dataset shift, in: Proc. NeurIPS, 2019.
+\bibitem{kumar2019verified}
+A. Kumar, P. S. Liang, T. Ma, Verified uncertainty calibration, in: Proc. NeurIPS, 2019.
+\bibitem{angelopoulos2021conformal}
+A. N. Angelopoulos, S. Bates, A gentle introduction to conformal prediction and distribution-free uncertainty quantification, arXiv:2107.07511, 2021.
+\bibitem{geifman2017selective}
+Y. Geifman, R. El-Yaniv, Selective classification for deep neural networks, in: Proc. NeurIPS, 2017, pp. 4878--4887.
+\bibitem{hendrycks2017baseline}
+D. Hendrycks, K. Gimpel, A baseline for detecting misclassified and out-of-distribution examples in neural networks, in: Proc. ICLR, 2017.
+\bibitem{dietterich1998approximate}
+T. G. Dietterich, Approximate statistical tests for comparing supervised classification learning algorithms, Neural Computation 10 (7) (1998) 1895--1923.
+\bibitem{mcnemar1947note}
+Q. McNemar, Note on the sampling error of the difference between correlated proportions or percentages, Psychometrika 12 (2) (1947) 153--157.
+\bibitem{holm1979simple}
+S. Holm, A simple sequentially rejective multiple test procedure, Scandinavian Journal of Statistics 6 (2) (1979) 65--70.
+\bibitem{efron1993bootstrap}
+B. Efron, R. J. Tibshirani, An Introduction to the Bootstrap, Chapman \& Hall, New York, 1993.
+\bibitem{wilson1927probable}
+E. B. Wilson, Probable inference, the law of succession, and statistical inference, J. Amer. Statist. Assoc. 22 (158) (1927) 209--212.
+\bibitem{bouthillier2021variance}
+X. Bouthillier, P. Delaunay, M. Bronzi, A. Trofimov, B. Nichyporuk, J. Szeto, et al., Accounting for variance in machine learning benchmarks, in: Proc. MLSys, 2021.
+\bibitem{picard2021torch}
+D. Picard, torch.manual\_seed(3407) is all you need, arXiv:2109.08203, 2021.
+\bibitem{selvaraju2017gradcam}
+R. R. Selvaraju, M. Cogswell, A. Das, R. Vedantam, D. Parikh, D. Batra, Grad-CAM: visual explanations from deep networks via gradient-based localization, in: Proc. IEEE ICCV, 2017, pp. 618--626.
+\bibitem{vandermaaten2008tsne}
+L. van der Maaten, G. Hinton, Visualizing data using t-SNE, J. Mach. Learn. Res. 9 (2008) 2579--2605.
+\bibitem{loshchilov2019decoupled}
+I. Loshchilov, F. Hutter, Decoupled weight decay regularization, in: Proc. ICLR, 2019.
+\bibitem{loshchilov2017sgdr}
+I. Loshchilov, F. Hutter, SGDR: stochastic gradient descent with warm restarts, in: Proc. ICLR, 2017.
+\bibitem{szegedy2016rethinking}
+C. Szegedy, V. Vanhoucke, S. Ioffe, J. Shlens, Z. Wojna, Rethinking the Inception architecture for computer vision, in: Proc. IEEE CVPR, 2016, pp. 2818--2826.
+\bibitem{muller2019label}
+R. Müller, S. Kornblith, G. Hinton, When does label smoothing help?, in: Proc. NeurIPS, 2019.
+\bibitem{srivastava2014dropout}
+N. Srivastava, G. Hinton, A. Krizhevsky, I. Sutskever, R. Salakhutdinov, Dropout: a simple way to prevent neural networks from overfitting, J. Mach. Learn. Res. 15 (1) (2014) 1929--1958.
+\bibitem{huang2016stochastic}
+G. Huang, Y. Sun, Z. Liu, D. Sedra, K. Q. Weinberger, Deep networks with stochastic depth, in: Proc. ECCV, 2016, pp. 646--661.
+\end{thebibliography}
+
+\end{document}

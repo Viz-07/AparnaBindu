@@ -1,0 +1,6 @@
+k_models,models_included,oracle_acc_pct,n_oracle_correct,n_total
+1,msstat_convnext,85.82,2777,3236
+2,msstat_convnext;dca_convnext,89.77,2905,3236
+4,msstat_convnext;dca_convnext;gabor_convnext;convnext_nano,92.49,2993,3236
+6,msstat_convnext;dca_convnext;gabor_convnext;convnext_nano;sym_convnext;taxo_convnext,94.38,3054,3236
+8,msstat_convnext;dca_convnext;gabor_convnext;convnext_nano;sym_convnext;taxo_convnext;convnext_tiny;kolam_hybrid,94.9,3071,3236

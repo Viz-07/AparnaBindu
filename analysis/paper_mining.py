@@ -23,6 +23,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
+from matplotlib.lines import Line2D
+from matplotlib.patches import Rectangle
 from PIL import Image
 from sklearn.manifold import TSNE
 
@@ -298,66 +300,163 @@ def parse_benchmark_table():
 
 
 def pareto_plot(df):
-    fig, ax = plt.subplots(figsize=(7.5, 5.5))
-    for _, r in df.iterrows():
-        emphasise = r["model"] in ("convnext_nano", "msstat_convnext", "convnext_tiny")
-        ax.scatter(r["params_m"], r["acc"], s=90 if emphasise else 45,
-                   zorder=3, color=COLOR.get(r["model"], "steelblue")
-                   if r["model"] in COLOR else "steelblue",
-                   edgecolor="k" if emphasise else "none", linewidths=0.8)
-        ax.annotate(r["model"], (r["params_m"], r["acc"]),
-                    textcoords="offset points", xytext=(6, 4), fontsize=7.5)
-    # Pareto frontier (max accuracy for given params)
+    """Two-panel accuracy-versus-parameters plot.
+
+    Panel A shows all evaluated models (including low-accuracy baselines);
+    Panel B zooms the 14-30 M, 75-87% region and labels every model there.
+    """
+    df = df.copy()
     df2 = df.sort_values("params_m")
     front = [df2.iloc[0]]
     for _, r in df2.iloc[1:].iterrows():
         if r["acc"] > front[-1]["acc"]:
             front.append(r)
-    fx = [r["params_m"] for r in front]; fy = [r["acc"] for r in front]
-    ax.step(fx, fy, where="post", color="grey", lw=1.2, ls="--", alpha=0.8, zorder=1)
-    ax.set_xlabel("parameters (M)")
-    ax.set_ylabel("held-out accuracy (%)")
-    ax.grid(alpha=0.3)
-    ax.set_xlim(2.5, 37.5)
-    ax.set_ylim(24, 88.5)
-    # fan out labels for the crowded 27-29 M cluster; annotate others in place
-    offsets = {
-        "convnext_nano":   ((16.0, 86.1), None),
-        "convnext_tiny":   ((24.0, 86.8), (27.8, 84.1)),
-        "msstat_convnext": ((30.2, 87.4), (28.1, 85.8)),
-        "dca_convnext":    ((30.2, 86.5), (27.9, 85.6)),
-        "gabor_convnext":  ((30.2, 85.6), (27.9, 85.4)),
-        "sym_convnext":    ((30.2, 84.7), (27.9, 85.1)),
-        "taxo_convnext":   ((30.2, 83.8), (27.9, 85.0)),
-        "kolam_hybrid":    ((30.2, 82.6), (32.0, 83.9)),
-        "convnext_tiny_224": ((30.2, 81.4), (27.8, 83.0)),
-        "vit_small":       ((21.2, 81.8), None),
-        "efficientnet_b4": ((16.0, 78.5), None),
-        "dcam_net":        ((20.5, 75.5), None),
-        "efficientnet_b0": ((4.6, 66.0), None),
-        "multiscale_dcca": ((9.5, 28.6), None),
+    fx = [r["params_m"] for r in front]
+    fy = [r["acc"] for r in front]
+    upper7 = {
+        "convnext_nano", "msstat_convnext", "dca_convnext", "gabor_convnext",
+        "sym_convnext", "taxo_convnext", "convnext_tiny",
     }
-    # clear initial annotations, then draw the curved packed layout
-    ax.clear()
-    ax.grid(alpha=0.3)
-    ax.set_xlabel("parameters (M)"); ax.set_ylabel("held-out accuracy (%)")
-    ax.set_xlim(2.5, 37.5); ax.set_ylim(24, 88.5)
-    ax.step(fx, fy, where="post", color="grey", lw=1.2, ls="--", alpha=0.8, zorder=1)
+
+    def style(model, panel="A"):
+        scale = 1.0 if panel == "A" else 0.82
+        if model in upper7:
+            return "#2b6cb0", 46 * scale, "#102a43", 0.65
+        return "#9ecae1", 32 * scale, "#5b7fa0", 0.55
+
+    plt.rcParams.update({
+        "font.family": "DejaVu Sans",
+        "axes.edgecolor": "#333333",
+        "axes.linewidth": 0.65,
+    })
+    fig = plt.figure(figsize=(7.0, 3.5), facecolor="white")
+    gs = fig.add_gridspec(
+        1, 2, width_ratios=[1.08, 1.0], wspace=0.31,
+        left=0.079, right=0.800, bottom=0.225, top=0.915,
+    )
+    axA = fig.add_subplot(gs[0, 0])
+    axB = fig.add_subplot(gs[0, 1])
+
+    for ax in (axA, axB):
+        ax.grid(True, color="#b9c2cc", alpha=0.35, linewidth=0.5, zorder=0)
+        ax.set_axisbelow(True)
+        ax.step(fx, fy, where="post", color="#555555", lw=1.0,
+                ls=(0, (4, 3)), alpha=0.85, zorder=1)
+        ax.set_xlabel("Parameters (M)", fontsize=7.4, labelpad=2.5)
+
+    axA.set_ylabel("Held-out accuracy (%)", fontsize=7.4, labelpad=3)
+    axA.set_title("A  Overall comparison", loc="left", fontsize=8.6,
+                  fontweight="bold", pad=5)
+    axB.set_title("B  High-performance region", loc="left", fontsize=8.6,
+                  fontweight="bold", pad=5)
+
+    # ---------------- Panel A: all 14 evaluated models
+    axA.set_xlim(1.0, 44.0)
+    axA.set_ylim(20.0, 89.0)
+    axA.set_xticks([5, 10, 15, 20, 25, 30, 35, 40])
+    axA.set_yticks([20, 30, 40, 50, 60, 70, 80])
+    axA.tick_params(labelsize=6.7, length=2.3, width=0.55, pad=2.5)
+
+    # Shade the region shown in Panel B.
+    axA.add_patch(Rectangle(
+        (14.0, 75.0), 16.0, 12.0, facecolor="#4a78a8", alpha=0.055,
+        edgecolor="#6b8fb5", linewidth=0.7, linestyle=(0, (3, 2)),
+        zorder=1.2,
+    ))
+    axA.text(29.80, 87.35, "Panel B", fontsize=6.0, color="#41658a",
+             ha="right", va="bottom", zorder=2)
+
     for _, r in df.iterrows():
-        emphasise = r["model"] in ("msstat_convnext", "convnext_nano", "sym_convnext")
-        ax.scatter(r["params_m"], r["acc"], s=100 if emphasise else 45,
-                   zorder=3, color=COLOR.get(r["model"], "steelblue")
-                   if r["model"] in COLOR else "steelblue",
-                   edgecolor="k" if emphasise else "none", linewidths=0.8)
-        tpos, tail = offsets.get(r["model"], ((r["params_m"] + 0.4, r["acc"] + 0.7), None))
-        ax.annotate(r["model"], xy=(tail if tail is not None else (r["params_m"], r["acc"])),
-                    xytext=tpos, textcoords="data", fontsize=7.5,
-                    arrowprops=(dict(arrowstyle="-", color="0.55", lw=0.6,
-                                     shrinkA=1.5, shrinkB=3)
-                                if tail is not None else None),
-                    va="center", ha="left" if tpos[0] >= r["params_m"] or tail else "right")
-    fig.tight_layout()
-    fig.savefig(FIG / "fig_pareto_cost_accuracy.png", dpi=220)
+        c, s, e, lw = style(r["model"], "A")
+        axA.scatter(r["params_m"], r["acc"], s=s, color=c,
+                    edgecolor=e, linewidths=lw, zorder=3)
+
+    # Labels for models outside the crowded high-performance cluster.
+    labels_a = {
+        "efficientnet_b0": (4.35, 68.0, "left", "center"),
+        "multiscale_dcca": (9.95, 24.4, "left", "center"),
+        "convnext_nano": (14.60, 87.65, "right", "center"),
+        "efficientnet_b4": (14.45, 72.8, "right", "center"),
+        "dcam_net": (20.95, 73.9, "left", "center"),
+        "vit_small": (23.15, 81.25, "left", "center"),
+        "kolam_hybrid": (32.70, 82.0, "left", "center"),
+    }
+    for m, (xt, yt, ha, va) in labels_a.items():
+        r = df[df["model"] == m].iloc[0]
+        axA.annotate(
+            m, xy=(r["params_m"], r["acc"]), xytext=(xt, yt),
+            textcoords="data", fontsize=6.3, ha=ha, va=va,
+            color="#1f2933", zorder=4,
+            arrowprops=dict(arrowstyle="-", color="#7a7a7a", lw=0.45,
+                            shrinkA=1.2, shrinkB=2.2),
+        )
+
+    # ---------------- Panel B: high-performance region (14-30 M, 75-87%)
+    axB.set_xlim(14.0, 30.0)
+    axB.set_ylim(75.0, 87.0)
+    axB.set_xticks([14, 16, 18, 20, 22, 24, 26, 28, 30])
+    axB.set_yticks([75, 78, 81, 84, 87])
+    axB.tick_params(labelsize=6.7, length=2.3, width=0.55, pad=2.5)
+
+    for _, r in df.iterrows():
+        if 14.0 <= r["params_m"] <= 30.0 and 75.0 <= r["acc"] <= 87.0:
+            c, s, e, lw = style(r["model"], "B")
+            axB.scatter(r["params_m"], r["acc"], s=s, color=c,
+                        edgecolor=e, linewidths=lw, zorder=3)
+
+    labels_b = {
+        "convnext_nano": (15.45, 86.05, "left", "#172533", 6.3),
+        "efficientnet_b4": (16.35, 79.35, "left", "#4a5a68", 6.0),
+        "dcam_net": (20.70, 75.55, "left", "#4a5a68", 6.0),
+        "vit_small": (22.45, 81.15, "left", "#4a5a68", 6.0),
+        "convnext_tiny_224": (26.85, 81.75, "right", "#4a5a68", 6.0),
+    }
+    for m, (xt, yt, ha, col, fs) in labels_b.items():
+        r = df[df["model"] == m].iloc[0]
+        axB.annotate(
+            m, xy=(r["params_m"], r["acc"]), xytext=(xt, yt),
+            textcoords="data", fontsize=fs, ha=ha, va="center",
+            color=col, zorder=4,
+            arrowprops=dict(arrowstyle="-", color="#7a7a7a", lw=0.45,
+                            shrinkA=1.0, shrinkB=2.0),
+        )
+
+    # Six tightly packed upper models: right-margin labels with leader lines.
+    right_labels = [
+        ("msstat_convnext", 86.60),
+        ("dca_convnext", 85.95),
+        ("gabor_convnext", 85.30),
+        ("sym_convnext", 84.65),
+        ("taxo_convnext", 84.00),
+        ("convnext_tiny", 83.30),
+    ]
+    for m, yt in right_labels:
+        r = df[df["model"] == m].iloc[0]
+        axB.annotate(
+            m, xy=(r["params_m"], r["acc"]), xytext=(30.18, yt),
+            textcoords="data", fontsize=6.3, ha="left", va="center",
+            color="#172533", annotation_clip=False, zorder=5,
+            arrowprops=dict(arrowstyle="-", color="#5b6b7a", lw=0.5,
+                            shrinkA=1.0, shrinkB=2.0),
+        )
+
+    # Shared legend below the panels.
+    handles = [
+        Line2D([0], [0], color="#2b6cb0", marker="o", markersize=4.1,
+               markeredgecolor="#102a43", markeredgewidth=0.65, lw=0,
+               label="Upper-cluster models (Panel B)"),
+        Line2D([0], [0], color="#9ecae1", marker="o", markersize=3.5,
+               markeredgecolor="#5b7fa0", markeredgewidth=0.55, lw=0,
+               label="Other baselines"),
+        Line2D([0], [0], color="#555555", lw=1.0, ls=(0, (4, 3)),
+               label="Pareto frontier"),
+    ]
+    fig.legend(handles=handles, loc="lower center", bbox_to_anchor=(0.43, 0.012),
+               ncol=3, fontsize=6.35, frameon=False, handlelength=1.8,
+               handletextpad=0.5, columnspacing=1.8, borderaxespad=0.0)
+
+    fig.savefig(FIG / "fig_pareto_cost_accuracy.png", dpi=300,
+                facecolor="white")
     plt.close(fig)
 
 

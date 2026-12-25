@@ -1,0 +1,12 @@
+Dear Editor,
+
+Please find enclosed our Letter manuscript entitled "Reading a Kolam Image: Structure, Confidence, Cost, and Error Geography in Heritage Image Classification" for consideration in Pattern Recognition Letters.
+
+While deep-learning benchmarks for cultural-heritage art typically report single-number accuracy leaderboards, practitioners deploying these systems face intertwined constraints on calibration, human-in-the-loop review budgets, computational cost, and subgroup error structure. Using a duplicate-aware nested five-fold protocol (N = 3,236 Kolam images; 117 near-duplicate clusters; zero cross-class conflicts), we evaluate an anchor ConvNeXt-Tiny alongside seven strong challengers across four complementary dimensions. Our key findings show that: (i) the top tier is statistically tied relative to the benchmark's minimum detectable difference (1.49-1.66 pp at 80% power), (ii) accuracy does not predict selective-prediction utility (coverage at 95% accuracy spans 5.7% to 58.3%), (iii) a single global 95% confidence threshold produces substantial supergroup disparity between floral and animal motifs, and (iv) residual errors cluster across floral-geometric-kambi supergroup boundaries.
+
+This manuscript is original, has not been published previously, and is not under consideration elsewhere. All authors have approved the manuscript and declare no competing interests. Code and manifests are publicly available at https://github.com/Viz-07/AparnaBindu.
+
+Sincerely,
+Vishal SN (Corresponding Author)
+MS Ramaiah University of Applied Sciences, Bengaluru 560058, India
+Email: vsnnambiar@gmail.com | ORCID: 0009-0002-9102-4122
