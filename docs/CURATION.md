@@ -49,6 +49,27 @@ Before labelling, freeze schema v1 after reviewing `reports/unmapped_terms.csv`.
 - mahabali → an Onam motif
 - complexity / continuity → possibly a new level
 
+**Do not trust the old `kolam_folders/` labels.** Files there are badly named, or still have default names, and the class labels are noisy. Use those images only as *relevance* exemplars ("this is a kolam"), never as label ground truth. They get relabelled under L1–L7 like everything else.
+
+**Model split (free/local only):**
+- **Surface levels** (L2 motif, L5 colour, L4 medium): SigLIP zero-shot (`google/siglip-so400m-patch14-384`, local).
+  - Its sigmoid gives an independent score per label, which suits multi-hot.
+  - Prompt with descriptive templates ("a floor rangoli made of white rice flour"), not bare words.
+- **Cultural/structural levels** (L1 structure, L3 symmetry, L6 occasion, L7 region): a local VLM, Qwen2.5-VL-7B on one 20 GB GPU.
+  - Fallback: a free-tier API model such as Gemini Flash, for cross-checks.
+  - Use structured JSON with a 1-line definition of each value in the prompt.
+  - Per level, the output carries `confidence` and `visual_evidence` (making the model cite what it sees cuts down invented regional labels).
+  - Every level offers `unknown` / `pan-regional`; never force a guess.
+- **L6 and L7 are optional levels.** They come mostly from text metadata (`label_hints`). Coverage will be partial, and P1 says so.
+- **Thresholds:**
+  - Per-label cut-offs are calibrated on the gold set. Starting band: accept > 0.65, reject < 0.25, review in between. Zero-shot scores are not calibrated out of the box.
+  - Spot-check about 5% of high-confidence labels.
+- **Review tooling:**
+  - FiftyOne (local) for bulk triage, filtering by one predicted tag at a time.
+  - Label Studio for the ~1,000-image gold set and the agreement study.
+- **Low-res sources** (e.g. 256-px Kaggle sets) get a `low_res` flag; don't guess fine material or dot-grid labels from them.
+- **Annotators are learning.** Write a visual guide (2–3 example images for each value) and run a 200-image calibration pilot before the gold set.
+
 1. **Free priors:**
    - `label_hints` from text (L6 occasion and L7 region come mostly from text, not pixels)
    - L5 colour by pixel clustering

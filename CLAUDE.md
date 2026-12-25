@@ -17,6 +17,34 @@ Long-term: a multi-label classifier with explanations, then an app (sketch, phot
 | `kolam_folders/` | Old 12-class, 3,236-image dataset with **no recorded sources** | read-only |
 | `../kolam_archive/` | Things moved out of the repo during cleanup (see `MOVED.txt`) | ignore |
 
+## Team & compute (many people use this agent; don't assume who is typing)
+- A team of 12, led by the project head:
+  - 2 annotators (not experts yet, learning the kolam types)
+  - 2 data analysts
+  - 3 literature / paper writers
+  - 4 mentors (advice, college support, venue contacts; they don't do hands-on work)
+- Tasks should be sized so they can be handed to these roles.
+- **No funding.** Use free or local models only.
+- **Local box (shared with a roommate):** 2× RTX 4000 Ada 20 GB, 80-core Xeon, 256 GB RAM, 4× 320 GB NVMe. Rules:
+  - Use **one GPU** (`CUDA_VISIBLE_DEVICES=0`).
+  - Cap threads at about 32.
+  - Leave disk headroom.
+  - Long jobs should checkpoint and be easy to stop.
+- Past venues:
+  - ICMLDE 5.0: passed round 1, then cut for space.
+  - ICTCS 2026: accepted, but the team withdrew because the conference looked mediocre.
+
+## Git workflow
+- Day-to-day work happens on **`dev/integration`** (local; it merges every feature branch).
+- Feature branches are pushed for review:
+  - `chore/repo-cleanup-harness`
+  - `feat/corpus-collector`
+  - `paper0/joch-submission`
+  - new ones as `feat/<topic>`
+- **Never `git switch` while a job runs.** Files tracked only on other branches vanish from disk; this broke a consolidation run once.
+- To commit to a feature branch, use `git worktree add ../kolam-wt-<branch> <branch>`, or commit on `dev/integration` and cherry-pick.
+- Datasets, images, weights and large CSVs never go to GitHub.
+
 ## Commands
 - Python: `.venv/Scripts/python.exe` (Windows, Git Bash). Set `PYTHONIOENCODING=utf-8` for scripts that print Indic text.
 - Collector tests: `.venv/Scripts/python.exe heritage_corpus_collector/tests/smoke_test.py` (offline mock server; must stay green).

@@ -13,3 +13,7 @@ Format: `date — decision — why — (decided by)`. Append only. Check this fi
 - 2026-12-25 — 12-week window for papers (P1 corpus+labelling, P2 classification+explanation); afterwards only revisions — (user)
 - 2026-12-25 — Lightweight harness: CLAUDE.md + docs/ + /handoff; no graphify or skill packs — avoid bloat — (user + agent)
 - 2026-12-25 — Repo cleanup moves items to `../kolam_archive/2026-12-25_cleanup/` (see MOVED.txt) instead of deleting them — reversible — (agent, user asked for cleanup)
+- 2026-12-25 — Feature-branch workflow: push `chore/repo-cleanup-harness`, `feat/corpus-collector`, `paper0/joch-submission`; local work on `dev/integration`; no datasets on GitHub — too many commits on main; repo size — (user)
+- 2026-12-25 — Labelling: SigLIP zero-shot for surface levels + local Qwen2.5-VL (fallback: free Gemini Flash) for structure/symmetry/occasion/region; FiftyOne triage + Label Studio gold set — no funding; local 20 GB GPU available — (user + agent)
+- 2026-12-25 — L6 occasion / L7 region are optional levels, sourced mostly from text metadata — not visually determinable — (user)
+- 2026-12-25 — Old `kolam_folders/` labels are unreliable (bad/default filenames); use only as relevance exemplars and relabel under L1–L7 — (user)

@@ -1,31 +1,44 @@
 # Status
 
-**Last updated:** 2026-12-25 · **Phase:** Week 0–1 of `ROADMAP.md` (collection finishing → consolidation → curation)
+**Last updated:** 2026-12-25 · **Phase:** Week 0–1 of `ROADMAP.md` (collection done → consolidation done → curation next)
 
 ## Where we are
-- **P0** (14-model benchmark on the old 3,236 images) has been submitted to J. Cultural Heritage. We're waiting for reviews. Frozen in `paper/`, `analysis/`, `_results_local/`.
-- **The new corpus collector** (`heritage_corpus_collector/`) is built and tested (smoke test 45/45). The full collection run is nearly done.
-  - Wikimedia: 105 sources, complete.
-  - Kaggle / HF / Zenodo / HTML / Europeana (69): complete.
-  - Internet Archive: running.
-  - Openverse (69 terms): queued after it.
-- Repo cleaned 2026-12-25. Stale items were moved to `C:\Users\Dell\Downloads\kolam_archive\2026-12-25_cleanup\` (list in `MOVED.txt`).
+- **P0** (14-model benchmark on the old 3,236 images) has been submitted to J. Cultural Heritage. We're waiting for reviews. It's frozen.
+- **Collection is finished.** Every source in `config/sources.yaml` ran.
+  - Openverse stopped early on its anonymous quota (HTTP 429). It needs an API token, and getting one means registering an email, so ask the user first.
+- **Consolidation is done:** reconcile → build_metadata → validate_images → validate_metadata → term_mining (`heritage_corpus_collector/logs/consolidate2.log`).
+  - `validate_metadata` exits 1 by design: 7,932 records have no licence text (mostly Kaggle ashish369).
+- **Alpona-Gen (Kaggle, 13,000 images) is mathematically generated.** Its dataset card says so. It is flagged `is_synthetic=true` via `scripts/flag_synthetic.py`, and `build_sources.py` will flag it on future runs.
+- Repo cleaned and committed to feature branches. Local work happens on `dev/integration`; see the Git workflow in `CLAUDE.md`.
 
-## Running / in flight
-- Background shell (started from the previous chat) runs `collect_from_config.py --types kaggle,huggingface,zenodo,html,europeana,archive_org`, then `--types openverse`.
-  - Logs: `heritage_corpus_collector/logs/run_datasets.log` and `run_openverse.log`. Each ends with a line `datasets exit N` / `openverse exit N` when it finishes.
-  - Check: `tail -3 heritage_corpus_collector/logs/run_openverse.log`.
-  - If the shell died: rerun the same command. Completed sources are skipped via `reports/source_status.json`.
+## Key numbers (source: `heritage_corpus_collector/metadata/master_metadata.csv`, 2026-12-25)
+| | images |
+|---|---|
+| Unique images (exact-dedup) | **27,688** (37,825 sightings) |
+| Synthetic (`true`) | 14,270: Alpona-Gen 13,000, HF text-to-image ~1,070, Kaggle pulli 118, … |
+| **Non-synthetic** | **13,418** |
+| ↳ open CC/PD (by-sa 1,908, by 200, cc0 105, pd 49, gfdl 1), mostly Wikimedia | **2,263** |
+| ↳ "other-open" (Kaggle MIT): preygle digital line-art 3,816, rangoli-detection 348, … | 4,177 |
+| ↳ unknown licence: Kaggle ashish369 web photos 6,532 (watermarks seen), archive.org, … | 6,783 |
+| ↳ NC / ND / ARR | 195 |
 
-## Key numbers
-- ~27.7k image files on disk under `heritage_corpus_collector/data/` (before reconcile and near-dup; includes synthetic). Source: `find data -type f ! -name '*.json'`, 2026-12-25.
-- Pilot reconcile: 1,054 → 927 unique. Source: `reports/reconcile_exact.json`.
-- Final per-source and per-licence numbers: **TODO after consolidation** → `reports/license_by_source.csv`, `reports/metadata_validation_report.json`.
+Caveats:
+- A Kaggle dataset's MIT licence doesn't prove the uploader owned the images.
+- Near-duplicates haven't been removed yet, so the real unique count will drop further.
+- **Gate check:** real images with clear open rights are about 2.3k, far below the 30–50k target. See "Next actions" item 2.
+
+Term-mining top unmapped terms (`reports/unmapped_terms.csv`): color, style, floor, white, carpet, symmetrical, red, intricate, folk, flour, lines, painting, drawn, nadu, poorana/chowk purana.
 
 ## Next actions (in order)
-1. When both logs show `exit`, run consolidation from `heritage_corpus_collector/`:
-   `retry_failures.py → reconcile_exact.py → build_metadata.py → validate_images.py → validate_metadata.py → term_mining.py`.
-   Put the totals by source × `best_license_family`, the synthetic share and the exclusions here.
-2. Review the top of `reports/unmapped_terms.csv` with the user: candidate schema changes (flower carpet → L4, mahabali → Onam, complexity/continuity as a level?).
-3. Start `CURATION.md` C1 (embeddings + relevance) and C2 (near-dup + P0 provenance recovery).
-4. Commit the cleanup + harness + collector code (`data/`, `logs/` and the big metadata CSVs are gitignored). **Ask the user first.**
+1. Review `reports/unmapped_terms.csv` with the user, then freeze schema v1.
+2. **Decide how to grow the pool of real images:**
+   - **Team field photography during Margazhi (now until 14 Jan) and Pongal.** Own rights (CC BY), and ground-truth date, place and occasion give real L6/L7 labels.
+   - An Openverse token (needs an email).
+   - A free Flickr API key.
+   - The 3 Roboflow CC BY sets.
+   - Asking ashish369 / preygle about their image sources.
+3. CURATION C1 (embeddings + relevance) and C2 (near-dup + P0 provenance recovery; also check how much of ashish369 overlaps the old 3,236). Run it on the local GPU box with `CUDA_VISIBLE_DEVICES=0`.
+4. Assign roles:
+   - Annotators: visual guide + 200-image pilot.
+   - Analysts: C6 composition tables.
+   - Writers: literature definitions for each L1–L7 value.
