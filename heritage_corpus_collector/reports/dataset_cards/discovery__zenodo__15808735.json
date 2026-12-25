@@ -1,0 +1,141 @@
+{
+  "created": "2025-07-04T17:54:38.982456+00:00",
+  "modified": "2025-07-04T17:54:39.416062+00:00",
+  "id": 15808735,
+  "conceptrecid": "15808734",
+  "doi": "10.5281/zenodo.15808735",
+  "conceptdoi": "10.5281/zenodo.15808734",
+  "doi_url": "https://doi.org/10.5281/zenodo.15808735",
+  "metadata": {
+    "title": "CONSERVATION OF ENDANGERED & LIVING HERITAGES AND PRACTICES IN AGRA-BRIJ REGION",
+    "doi": "10.5281/zenodo.15808735",
+    "publication_date": "2025-07-04",
+    "description": "<p><span>Agra &lsquo;The City of Taj&rsquo; and its surroundings have an unique image of rich historical, cultural and archaeological assets with various un-plucked layers of living heritages that Agra in Brij region could offer along with the opportunity to showcase, promote &amp; vote Agra legacy to gain the status of a UNESCO Heritage City by safeguarding the Agra&rsquo;s tangible and intangible socio-cultural, ecological heritage. Despite the facts that the TAJ attracts large number of visitors to the region, the deep understanding of the people and the way of life, their culture, traditions, beliefs, social structure and practices discovers and explores the alternative trends in Agra tourism which offer some of antiquities, artifacts and various art forms of heritages are now in danger by adaptation of new way of amenity life. There is much historical evidence that Agra-Brij was the birthplace of various tangible &amp; intangible heritages, art forms &amp; practices (e.g. Sangeetaur Gayan: Bhagat Gayanshaili, Haveli Sangeet, Dhrupad, Agra Gharana, Bhagat Natika, Nritya (Raas or Raasleela), Kathak, Agra Bazaar, Urdu &amp; Brij poetry. Manuscripts, Handloom, Hastshilpkala: Pottery &amp; Clay work, Leather craft, Sculptures, Dona-pattal making, Inlay work, zardozi, pitradura, Wooden stick &amp; Paper-mud Baskets, Sanjhi Art, Carpet &amp; cotton Darries making by using natural vegetable dyes, Awagamankesaadhan: Ikka, Tonga, Baghi, Camel &amp; elephant ride, Mughlai and Traditional Rural Ethnic Khanpaan etc.) and its way of living influence by Mughals, British, Rural, Brij and its multi fold religious cultures. This motivates us to conserve &amp; promote the endangered (Practices at risk) &amp; living heritages for future generations and to strengthen the city&rsquo;s original identity.</span></p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "U N Shukla* & Sanjog Singh**",
+        "affiliation": null
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "2581-6292",
+        "relation": "isPublishedIn",
+        "scheme": "issn"
+      }
+    ],
+    "dates": [
+      {
+        "type": "accepted"
+      }
+    ],
+    "references": [
+      "2581 - 6292"
+    ],
+    "resource_type": {
+      "title": "Publication",
+      "type": "publication"
+    },
+    "journal": {
+      "issue": "2",
+      "pages": "39-46",
+      "title": "Indo American Journal of Multidisciplinary Research and Review",
+      "volume": "9"
+    },
+    "alternate_identifiers": [
+      {
+        "identifier": "2581-6292"
+      }
+    ],
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "15808734"
+          }
+        }
+      ]
+    }
+  },
+  "title": "CONSERVATION OF ENDANGERED & LIVING HERITAGES AND PRACTICES IN AGRA-BRIJ REGION",
+  "links": {
+    "self": "https://zenodo.org/api/records/15808735",
+    "self_html": "https://zenodo.org/records/15808735",
+    "preview_html": "https://zenodo.org/records/15808735?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.15808735",
+    "self_doi": "https://doi.org/10.5281/zenodo.15808735",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.15808735",
+    "reserve_doi": "https://zenodo.org/api/records/15808735/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/15808734",
+    "parent_html": "https://zenodo.org/records/15808734",
+    "parent_doi": "https://doi.org/10.5281/zenodo.15808734",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.15808734",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:15808735/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:15808735/sequence/default",
+    "files": "https://zenodo.org/api/records/15808735/files",
+    "media_files": "https://zenodo.org/api/records/15808735/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:15808735:39-46.pdf/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:15808735:39-46.pdf/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:15808735:39-46.pdf/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:15808735:39-46.pdf/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:15808735:39-46.pdf/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:15808735:39-46.pdf/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/15808735/versions/latest",
+    "latest_html": "https://zenodo.org/records/15808735/latest",
+    "versions": "https://zenodo.org/api/records/15808735/versions",
+    "draft": "https://zenodo.org/api/records/15808735/draft",
+    "access_links": "https://zenodo.org/api/records/15808735/access/links",
+    "access_grants": "https://zenodo.org/api/records/15808735/access/grants",
+    "access_users": "https://zenodo.org/api/records/15808735/access/users",
+    "access_request": "https://zenodo.org/api/records/15808735/access/request",
+    "access": "https://zenodo.org/api/records/15808735/access",
+    "communities": "https://zenodo.org/api/records/15808735/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/15808735/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/15808735/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/15808735/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/15808735/quota-increase",
+    "requests": "https://zenodo.org/api/records/15808735/requests"
+  },
+  "updated": "2025-07-04T17:54:39.416062+00:00",
+  "recid": "15808735",
+  "revision": 4,
+  "files": [
+    {
+      "id": "5a9ce532-b2c5-41b9-aea6-9475d3f05041",
+      "key": "39-46.pdf",
+      "size": 566550,
+      "checksum": "md5:ace49ed98d78ee1b103a7c3301674306",
+      "links": {
+        "self": "https://zenodo.org/api/records/15808735/files/39-46.pdf/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "24258"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 46,
+    "unique_downloads": 40,
+    "views": 108,
+    "unique_views": 106,
+    "version_downloads": 46,
+    "version_unique_downloads": 40,
+    "version_unique_views": 106,
+    "version_views": 108
+  },
+  "state": "done",
+  "submitted": true
+}

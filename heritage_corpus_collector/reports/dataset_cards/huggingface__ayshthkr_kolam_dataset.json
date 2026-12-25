@@ -1,0 +1,18 @@
+{
+  "repo_id": "ayshthkr/kolam_dataset",
+  "sha": "1f25db2d7b7dfe1306bbf2a5a678b0d0cc077f47",
+  "card_data": {},
+  "tags": [
+    "size_categories:1K<n<10K",
+    "format:imagefolder",
+    "modality:image",
+    "library:datasets",
+    "library:mlcroissant",
+    "region:us"
+  ],
+  "downloads": 6,
+  "author": "ayshthkr",
+  "last_modified": "2025-09-15 17:08:06+00:00",
+  "citation": "",
+  "saved": "2026-12-25T13:33:20Z"
+}

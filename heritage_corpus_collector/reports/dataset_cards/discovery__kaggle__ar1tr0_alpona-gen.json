@@ -1,0 +1,15 @@
+{
+  "platform": "kaggle",
+  "id": "ar1tr0/alpona-gen",
+  "title": "Alpona-Gen",
+  "licence": "MIT",
+  "bytes": 1075785716,
+  "url": "https://www.kaggle.com/datasets/ar1tr0/alpona-gen",
+  "matched_term": "alpana",
+  "text_match": true,
+  "reason": "family term: Alpona",
+  "subtitle": "A collection of alponas (a traditional Bengali Art form) to train models.",
+  "updated": "2025-10-09 14:40:40",
+  "sample_files": "output-alponagen-v1/output/image_0.png | output-alponagen-v1/output/image_1.png | output-alponagen-v1/output/image_10.png | output-alponagen-v1/output/image_100.png | output-alponagen-v1/output/image_1000.png",
+  "has_images": true
+}

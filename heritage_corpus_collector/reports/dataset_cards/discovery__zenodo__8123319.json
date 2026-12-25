@@ -1,0 +1,119 @@
+{
+  "created": "2023-07-07T07:23:19.042444+00:00",
+  "modified": "2023-07-08T02:26:49.196591+00:00",
+  "id": 8123319,
+  "conceptrecid": "8123318",
+  "doi": "10.5281/zenodo.8123319",
+  "conceptdoi": "10.5281/zenodo.8123318",
+  "doi_url": "https://doi.org/10.5281/zenodo.8123319",
+  "metadata": {
+    "title": "AlrauneZ/Clogging_AI: Version 1.0",
+    "doi": "10.5281/zenodo.8123319",
+    "publication_date": "2023-07-07",
+    "description": "<p>This project provides all python scripts to reproduce the results of the manuscript \"Prediction of Pore-scale Clogging Using Artificial Intelligence Algorithms\" by Chao Lei, Mandana Samari-Kermani , Hamed Aslannejad, and Alraune Zech.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "AlrauneZ",
+        "affiliation": null
+      },
+      {
+        "name": "Chao Lei",
+        "affiliation": null
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/AlrauneZ/Clogging_AI/tree/v1.0",
+        "relation": "isSupplementTo",
+        "scheme": "url"
+      }
+    ],
+    "version": "v1.0",
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "license": {
+      "id": "other-open"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "8123318"
+          }
+        }
+      ]
+    }
+  },
+  "title": "AlrauneZ/Clogging_AI: Version 1.0",
+  "links": {
+    "self": "https://zenodo.org/api/records/8123319",
+    "self_html": "https://zenodo.org/records/8123319",
+    "preview_html": "https://zenodo.org/records/8123319?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.8123319",
+    "self_doi": "https://doi.org/10.5281/zenodo.8123319",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.8123319",
+    "reserve_doi": "https://zenodo.org/api/records/8123319/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/8123318",
+    "parent_html": "https://zenodo.org/records/8123318",
+    "parent_doi": "https://doi.org/10.5281/zenodo.8123318",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.8123318",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:8123319/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:8123319/sequence/default",
+    "files": "https://zenodo.org/api/records/8123319/files",
+    "media_files": "https://zenodo.org/api/records/8123319/media-files",
+    "latest": "https://zenodo.org/api/records/8123319/versions/latest",
+    "latest_html": "https://zenodo.org/records/8123319/latest",
+    "versions": "https://zenodo.org/api/records/8123319/versions",
+    "draft": "https://zenodo.org/api/records/8123319/draft",
+    "access_links": "https://zenodo.org/api/records/8123319/access/links",
+    "access_grants": "https://zenodo.org/api/records/8123319/access/grants",
+    "access_users": "https://zenodo.org/api/records/8123319/access/users",
+    "access_request": "https://zenodo.org/api/records/8123319/access/request",
+    "access": "https://zenodo.org/api/records/8123319/access",
+    "communities": "https://zenodo.org/api/records/8123319/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/8123319/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/8123319/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/8123319/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/8123319/quota-increase",
+    "requests": "https://zenodo.org/api/records/8123319/requests"
+  },
+  "updated": "2023-07-08T02:26:49.196591+00:00",
+  "recid": "8123319",
+  "revision": 3,
+  "files": [
+    {
+      "id": "9f547f23-85cf-47d6-9bc5-20398950a1b3",
+      "key": "AlrauneZ/Clogging_AI-v1.0.zip",
+      "size": 364268,
+      "checksum": "md5:eaf4d2fe295bb94dc38e7bcd3a976527",
+      "links": {
+        "self": "https://zenodo.org/api/records/8123319/files/AlrauneZ/Clogging_AI-v1.0.zip/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "187805"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 28,
+    "unique_downloads": 27,
+    "views": 152,
+    "unique_views": 145,
+    "version_downloads": 28,
+    "version_unique_downloads": 27,
+    "version_unique_views": 145,
+    "version_views": 152
+  },
+  "state": "done",
+  "submitted": true
+}

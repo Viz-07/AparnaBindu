@@ -1,0 +1,15 @@
+{
+  "platform": "kaggle",
+  "id": "seshadrisivakumar/one-stroke-dotted-pulli-kolam",
+  "title": "One-Stroke Dotted (\"Pulli\") Kolam",
+  "licence": "Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+  "bytes": 61933098,
+  "url": "https://www.kaggle.com/datasets/seshadrisivakumar/one-stroke-dotted-pulli-kolam",
+  "matched_term": "kolam",
+  "text_match": true,
+  "reason": "kolam in dataset id",
+  "subtitle": "Collection of synthetically generated symmetric single-stroke kolams",
+  "updated": "2024-10-21 17:49:13.470000",
+  "sample_files": "Kolam CSV files/Kolam CSV files/kolam109.csv | Kolam CSV files/Kolam CSV files/kolam19.csv | Kolam CSV files/Kolam CSV files/kolam29.csv | Kolam109 Images/Kolam109 Images/kolam109-0.jpg | Kolam109 Images/Kolam109 Images/kolam109-1.jpg",
+  "has_images": true
+}

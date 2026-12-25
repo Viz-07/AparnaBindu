@@ -1,0 +1,138 @@
+{
+  "created": "2025-05-31T09:27:45.560132+00:00",
+  "modified": "2025-05-31T09:27:45.784824+00:00",
+  "id": 15560959,
+  "conceptrecid": "15560958",
+  "doi": "10.5281/zenodo.15560959",
+  "conceptdoi": "10.5281/zenodo.15560958",
+  "doi_url": "https://doi.org/10.5281/zenodo.15560959",
+  "metadata": {
+    "title": "Economic Empowerment Through GI Tagged Folk Art: Assessing the Livelihood Impact of Aipan Artisans in the Nainital District of the Uttarakhand Himalayas",
+    "doi": "10.5281/zenodo.15560959",
+    "publication_date": "2025-05-31",
+    "description": "<p><strong><span>Abstract: </span></strong><span>This study investigates the economic empowerment of artisans practicing Aipan, a traditional and vibrant ritualistic folk-art form of the Kumaun region, and focused on artisans of Nainital district in Kumaon Himalayas. The research assesses the livelihood impact of the GI tag &lsquo;Aipan&rsquo; art (a traditional local art of Kumaon). The study employs mixed-methods approach, it utilizes structured interviews with the respondent artisans and market analysis of Aipan art to evaluate the economic contributions of this art to respondent&rsquo;s household income, employment opportunities etc. Furthermore, the study also explores the challenges faced by respondents, which includes challenges to market access, availability of raw material, mechanism of fair pricing, and need for skill development among them. The study adopts both primary and secondary data for making it meaningful.</span></p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Oli, Divya",
+        "affiliation": "Junior Research Fellow, Department of Economics, Kumaon University, Nainital"
+      },
+      {
+        "name": "Lohani, Jitendra Kumar",
+        "affiliation": "Assistant Professor, Department of Economics, Kumaon University, Nainital"
+      },
+      {
+        "name": "Pande, Rajnish",
+        "affiliation": "Professor, Department of Economics, Kumaon University, Nainital"
+      }
+    ],
+    "keywords": [
+      "GI Tag, Folk Art, Aipan Art, Uttarakhand, Himalayas, Economic Empowerment, Livelihood Impact."
+    ],
+    "resource_type": {
+      "title": "Journal article",
+      "type": "publication",
+      "subtype": "article"
+    },
+    "journal": {
+      "issue": "3",
+      "pages": "24-30",
+      "title": "Indiana Journal of Economics and Business Management",
+      "volume": "5"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "communities": [
+      {
+        "id": "indiana-ijebm"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "15560958"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Economic Empowerment Through GI Tagged Folk Art: Assessing the Livelihood Impact of Aipan Artisans in the Nainital District of the Uttarakhand Himalayas",
+  "links": {
+    "self": "https://zenodo.org/api/records/15560959",
+    "self_html": "https://zenodo.org/records/15560959",
+    "preview_html": "https://zenodo.org/records/15560959?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.15560959",
+    "self_doi": "https://doi.org/10.5281/zenodo.15560959",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.15560959",
+    "reserve_doi": "https://zenodo.org/api/records/15560959/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/15560958",
+    "parent_html": "https://zenodo.org/records/15560958",
+    "parent_doi": "https://doi.org/10.5281/zenodo.15560958",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.15560958",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:15560959/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:15560959/sequence/default",
+    "files": "https://zenodo.org/api/records/15560959/files",
+    "media_files": "https://zenodo.org/api/records/15560959/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:15560959:IJEBM%205(3)%2024-30.pdf/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:15560959:IJEBM%205(3)%2024-30.pdf/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:15560959:IJEBM%205(3)%2024-30.pdf/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:15560959:IJEBM%205(3)%2024-30.pdf/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:15560959:IJEBM%205(3)%2024-30.pdf/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:15560959:IJEBM%205(3)%2024-30.pdf/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/15560959/versions/latest",
+    "latest_html": "https://zenodo.org/records/15560959/latest",
+    "versions": "https://zenodo.org/api/records/15560959/versions",
+    "draft": "https://zenodo.org/api/records/15560959/draft",
+    "access_links": "https://zenodo.org/api/records/15560959/access/links",
+    "access_grants": "https://zenodo.org/api/records/15560959/access/grants",
+    "access_users": "https://zenodo.org/api/records/15560959/access/users",
+    "access_request": "https://zenodo.org/api/records/15560959/access/request",
+    "access": "https://zenodo.org/api/records/15560959/access",
+    "communities": "https://zenodo.org/api/records/15560959/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/15560959/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/15560959/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/15560959/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/15560959/quota-increase",
+    "requests": "https://zenodo.org/api/records/15560959/requests"
+  },
+  "updated": "2025-05-31T09:27:45.784824+00:00",
+  "recid": "15560959",
+  "revision": 4,
+  "files": [
+    {
+      "id": "e7be0ad9-e3f0-4d33-aece-96e85443fd46",
+      "key": "IJEBM 5(3) 24-30.pdf",
+      "size": 248490,
+      "checksum": "md5:15051e000d72f97d35f7e47ef6451dd9",
+      "links": {
+        "self": "https://zenodo.org/api/records/15560959/files/IJEBM%205(3)%2024-30.pdf/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "360988"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 76,
+    "unique_downloads": 70,
+    "views": 187,
+    "unique_views": 178,
+    "version_downloads": 76,
+    "version_unique_downloads": 70,
+    "version_unique_views": 178,
+    "version_views": 187
+  },
+  "state": "done",
+  "submitted": true
+}

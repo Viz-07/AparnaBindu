@@ -1,0 +1,163 @@
+{
+  "created": "2026-04-28T08:19:23.114885+00:00",
+  "modified": "2026-04-28T08:19:23.523139+00:00",
+  "id": 19845563,
+  "conceptrecid": "19845562",
+  "doi": "10.5281/zenodo.19845563",
+  "conceptdoi": "10.5281/zenodo.19845562",
+  "doi_url": "https://doi.org/10.5281/zenodo.19845563",
+  "metadata": {
+    "title": "MENTAL HEALTH AND ACADEMIC ACHIEVEMENT OF VISUALLY IMPAIRED AND ORTHOPEDICALLY CHALLENGED STUDENTS: A COMPARATIVE STUDY ON UNDERGRADUATE COLLEGE GOING STUDENTS",
+    "doi": "10.5281/zenodo.19845563",
+    "publication_date": "2026-04-15",
+    "description": "<p>The present study was undertaken to study and compare the visually impaired and Orthopedically challenged &nbsp;students on various dimensions of mental health and academic achievement. 100 visually impaired and 100 orthopedically challenged students were selected for the present investigation. The investigators used Alpana Sen Gupta`s Mental Health Battery for the collection of data. The collected data was analyzed by some statistical techniques. Some interesting conclusion has been drawn from the present study. The visually impaired and orthopedically challenged students showed somewhat similar mental health, but a significant mean difference was found between two groups of students on their academic achievement.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Dr. Javeed Ahmad Puju",
+        "affiliation": "Assistant Professor (CDOE), University of Kashmir"
+      },
+      {
+        "name": "Mrs. Asra Showkat",
+        "affiliation": "Ph. D. Research Scholar, School of Education & Behavioural Sciences, University of Kashmir"
+      }
+    ],
+    "keywords": [
+      "Mental Health",
+      "Academic Achievement",
+      "Orthopedically Challenged Students",
+      "Visually Impaired"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "2454-9916",
+        "relation": "isPublishedIn",
+        "resource_type": "publication-journal",
+        "scheme": "eissn"
+      }
+    ],
+    "references": [
+      "Pruitt, A. E. (2002). How the physically handicapped learn to read. The Reading Teacher, 7, 131–137. International Reading Association. http://www.jstor.org/stable/30020396",
+      "Llewellyn, A., & Cheung, M. (2005). Self-esteem of children with physical disabilities: Problems and dilemmas of research. Journal of Developmental and Physical Disabilities. Division of Psychology, Health Science, University of Wolverhampton, England.",
+      "Archana, K. P. (2002). Correlates of academic achievement. Indian Journal of Educational Research, 21, 75–76.",
+      "Cairns, E., & Lewis, C. A. (2002). Collective memories, political violence and mental health in Northern Ireland. American Journal of Psychology.",
+      "Faria, F. (2002). Managing mentally and physically challenged students. Journal of the National Medical Association, 101(12).",
+      "Gulnaz. (2004). A study of mental health and academic achievement of adolescent boys and girls (Unpublished M.Phil. dissertation). University of Kashmir.",
+      "Baker, H. J. (2000). A study of physically and mentally exceptional children. Review of Educational Research, 6, 514–523. American Educational Research Association.",
+      "Pathrose, A. P., & Ramaa, S. (2020). Relation of academic stress on academic achievement of visually impaired students. International Journal of Indian Psychology.",
+      "Shahed, S., Ilyas, Z., & Hashmi, A. M. (2016). Academic performance, self-efficacy and perceived social support of visually impaired students. Annals of King Edward Medical University.",
+      "Yoshida, T., Ichikawa, T., Ishikawa, T., & Hori, M. (1998). Mental health of visually and hearing impaired students from the viewpoint of the University Personality Inventory. Psychiatry and Clinical Neurosciences."
+    ],
+    "language": "eng",
+    "resource_type": {
+      "title": "Journal article",
+      "type": "publication",
+      "subtype": "article"
+    },
+    "journal": {
+      "issue": "04",
+      "pages": "01-04",
+      "title": "INTERNATIONAL EDUCATION AND RESEARCH JOURNAL - IERJ",
+      "volume": "12"
+    },
+    "alternate_identifiers": [
+      {
+        "identifier": "https://ierj.in/journal/index.php/ierj/article/view/5256"
+      }
+    ],
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "communities": [
+      {
+        "id": "ierj-2454-9916-vol-12-no-04-april-issue-2026"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "19845562"
+          }
+        }
+      ]
+    }
+  },
+  "title": "MENTAL HEALTH AND ACADEMIC ACHIEVEMENT OF VISUALLY IMPAIRED AND ORTHOPEDICALLY CHALLENGED STUDENTS: A COMPARATIVE STUDY ON UNDERGRADUATE COLLEGE GOING STUDENTS",
+  "links": {
+    "self": "https://zenodo.org/api/records/19845563",
+    "self_html": "https://zenodo.org/records/19845563",
+    "preview_html": "https://zenodo.org/records/19845563?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.19845563",
+    "self_doi": "https://doi.org/10.5281/zenodo.19845563",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.19845563",
+    "reserve_doi": "https://zenodo.org/api/records/19845563/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/19845562",
+    "parent_html": "https://zenodo.org/records/19845562",
+    "parent_doi": "https://doi.org/10.5281/zenodo.19845562",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.19845562",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:19845563/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:19845563/sequence/default",
+    "files": "https://zenodo.org/api/records/19845563/files",
+    "media_files": "https://zenodo.org/api/records/19845563/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:19845563:01-Dr.%20Javeed%20Ahmad%20Puju%20-%20Print%20-IERJ2114423159.pdf/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:19845563:01-Dr.%20Javeed%20Ahmad%20Puju%20-%20Print%20-IERJ2114423159.pdf/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:19845563:01-Dr.%20Javeed%20Ahmad%20Puju%20-%20Print%20-IERJ2114423159.pdf/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:19845563:01-Dr.%20Javeed%20Ahmad%20Puju%20-%20Print%20-IERJ2114423159.pdf/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:19845563:01-Dr.%20Javeed%20Ahmad%20Puju%20-%20Print%20-IERJ2114423159.pdf/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:19845563:01-Dr.%20Javeed%20Ahmad%20Puju%20-%20Print%20-IERJ2114423159.pdf/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/19845563/versions/latest",
+    "latest_html": "https://zenodo.org/records/19845563/latest",
+    "versions": "https://zenodo.org/api/records/19845563/versions",
+    "draft": "https://zenodo.org/api/records/19845563/draft",
+    "access_links": "https://zenodo.org/api/records/19845563/access/links",
+    "access_grants": "https://zenodo.org/api/records/19845563/access/grants",
+    "access_users": "https://zenodo.org/api/records/19845563/access/users",
+    "access_request": "https://zenodo.org/api/records/19845563/access/request",
+    "access": "https://zenodo.org/api/records/19845563/access",
+    "communities": "https://zenodo.org/api/records/19845563/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/19845563/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/19845563/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/19845563/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/19845563/quota-increase",
+    "requests": "https://zenodo.org/api/records/19845563/requests"
+  },
+  "updated": "2026-04-28T08:19:23.523139+00:00",
+  "recid": "19845563",
+  "revision": 3,
+  "files": [
+    {
+      "id": "dba016a7-3ef1-461f-9356-de223c1d1972",
+      "key": "01-Dr. Javeed Ahmad Puju - Print -IERJ2114423159.pdf",
+      "size": 966913,
+      "checksum": "md5:72cdb72b5eebadcdd08aad1f689ba4f8",
+      "links": {
+        "self": "https://zenodo.org/api/records/19845563/files/01-Dr.%20Javeed%20Ahmad%20Puju%20-%20Print%20-IERJ2114423159.pdf/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "1563024"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 48,
+    "unique_downloads": 42,
+    "views": 79,
+    "unique_views": 72,
+    "version_downloads": 48,
+    "version_unique_downloads": 42,
+    "version_unique_views": 72,
+    "version_views": 79
+  },
+  "state": "done",
+  "submitted": true
+}

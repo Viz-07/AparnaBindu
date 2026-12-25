@@ -1,0 +1,41 @@
+{
+  "ref": "ar1tr0/alpona-gen",
+  "metadata": {
+    "info": {
+      "datasetId": 8439593,
+      "datasetSlug": "alpona-gen",
+      "ownerUser": "ar1tr0",
+      "usabilityRating": 0.75,
+      "totalViews": 461,
+      "totalVotes": 3,
+      "totalDownloads": 7,
+      "title": "Alpona-Gen",
+      "subtitle": "A collection of alponas (a traditional Bengali Art form) to train models.",
+      "description": "![cover alpona image](https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F23022859%2Fbc745decc2850fd96c3ea29734efedd8%2Freadme-cover.png?generation=1760021707186339&alt=media)\n\nAlpana or alpona (Bengali: আলপনা) is a Bengali folk art style consisting of colored motifs, patterns, and symbols that are painted on floors and walls with paints made from rice flour, on religious occasions. \n\nThe Alpona-Gen dataset was generated synthetically, if you wish to curate your own dataset of images go [here](https://github.com/sortira/alpona-gen)\n\nThis dataset contains 13000 mathematically generated alpona images of dimensions 1024x1024 with the traditional colour palette of clay and white which can be used for various tasks including but not limited to generation. \n\nThe mathematical algorithm for generation is simple, we consider a fixed number of layers, implemented via concentric circles. In between two concentric circles, the region is defined as a \"layer\". Several artistic styles are defined to be implemented in the layer, some giving more fill-like style, some giving more outline-like style. The algorithm randomly fills each layer inside to outside with a bias towards fill-like styles.\n\n",
+      "keywords": [
+        "culture and humanities",
+        "art",
+        "image",
+        "image generator",
+        "synthetic"
+      ],
+      "licenses": [
+        {
+          "name": "MIT"
+        }
+      ],
+      "expectedUpdateFrequency": "quarterly"
+    }
+  },
+  "title": "Alpona-Gen",
+  "subtitle": "A collection of alponas (a traditional Bengali Art form) to train models.",
+  "license_name": "MIT",
+  "total_bytes": 1075785716,
+  "last_updated": "2025-10-09 14:40:40",
+  "usability_rating": 0.75,
+  "download_count": 7,
+  "creator_name": "ar1tr0",
+  "url": "https://www.kaggle.com/datasets/ar1tr0/alpona-gen",
+  "current_version_number": 1,
+  "saved": "2026-12-25T13:47:16Z"
+}

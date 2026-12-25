@@ -1,0 +1,123 @@
+{
+  "created": "2025-12-06T06:55:58.465606+00:00",
+  "modified": "2025-12-06T06:55:59.171073+00:00",
+  "id": 17837378,
+  "conceptrecid": "17837377",
+  "doi": "10.5281/zenodo.17837378",
+  "conceptdoi": "10.5281/zenodo.17837377",
+  "doi_url": "https://doi.org/10.5281/zenodo.17837378",
+  "metadata": {
+    "title": "Graph-Theoretic Insights into Traditional Rangoli Design",
+    "doi": "10.5281/zenodo.17837378",
+    "publication_date": "2025-12-06",
+    "description": "<p><span lang=\"EN-US\">Rangoli is the traditional art form that is drawn in the early morning and evening in front of the house and pooja places. According to Hindu faiths, it signifies positivity, beauty, health, happiness, and liveliness in a household and is drawn to welcome Lakshmi, the goddess of wealth and good luck. Rangoli is used to decorate both inside and outside of one&rsquo;s house. It serves as a form of floor decoration, and expresses one&rsquo;s creativity. It is often looked as a type of self-portraiture, it remains largely unchanged over the years, which many find beautiful and pleasing. </span><span lang=\"EN-US\">The purpose of rangoli is beyond decoration.</span><span lang=\"EN-US\"> The paper presents an analysis of rangoli designs using graph theory. The graph theoretic principles such as planarity, connectivity, Euler graphs are used to understand, analyze and classifying rangoli designs.<span>&nbsp; </span>Thus, it helps in understanding cultural designs through graph theory.</span></p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Vijayalaxmi S Suvarna",
+        "affiliation": "Department of Mathematics & Statistics H R College of Commerce & Economics Mumbai"
+      }
+    ],
+    "keywords": [
+      "Rangoli, Graph theory, vertices, edges, connectivity."
+    ],
+    "resource_type": {
+      "title": "Publication",
+      "type": "publication"
+    },
+    "journal": {
+      "issue": "6",
+      "title": "International Journal of Science, Engineering and Technology",
+      "volume": "13"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "17837377"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Graph-Theoretic Insights into Traditional Rangoli Design",
+  "links": {
+    "self": "https://zenodo.org/api/records/17837378",
+    "self_html": "https://zenodo.org/records/17837378",
+    "preview_html": "https://zenodo.org/records/17837378?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.17837378",
+    "self_doi": "https://doi.org/10.5281/zenodo.17837378",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17837378",
+    "reserve_doi": "https://zenodo.org/api/records/17837378/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/17837377",
+    "parent_html": "https://zenodo.org/records/17837377",
+    "parent_doi": "https://doi.org/10.5281/zenodo.17837377",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17837377",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:17837378/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:17837378/sequence/default",
+    "files": "https://zenodo.org/api/records/17837378/files",
+    "media_files": "https://zenodo.org/api/records/17837378/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:17837378:IJSET_V13_issue6_240.pdf/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:17837378:IJSET_V13_issue6_240.pdf/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:17837378:IJSET_V13_issue6_240.pdf/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:17837378:IJSET_V13_issue6_240.pdf/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:17837378:IJSET_V13_issue6_240.pdf/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:17837378:IJSET_V13_issue6_240.pdf/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/17837378/versions/latest",
+    "latest_html": "https://zenodo.org/records/17837378/latest",
+    "versions": "https://zenodo.org/api/records/17837378/versions",
+    "draft": "https://zenodo.org/api/records/17837378/draft",
+    "access_links": "https://zenodo.org/api/records/17837378/access/links",
+    "access_grants": "https://zenodo.org/api/records/17837378/access/grants",
+    "access_users": "https://zenodo.org/api/records/17837378/access/users",
+    "access_request": "https://zenodo.org/api/records/17837378/access/request",
+    "access": "https://zenodo.org/api/records/17837378/access",
+    "communities": "https://zenodo.org/api/records/17837378/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/17837378/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/17837378/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/17837378/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/17837378/quota-increase",
+    "requests": "https://zenodo.org/api/records/17837378/requests"
+  },
+  "updated": "2025-12-06T06:55:59.171073+00:00",
+  "recid": "17837378",
+  "revision": 3,
+  "files": [
+    {
+      "id": "e70a854e-d788-4730-a06c-a8e022aeb942",
+      "key": "IJSET_V13_issue6_240.pdf",
+      "size": 581528,
+      "checksum": "md5:2c193d4e93d7f630f7ed1ab2fcf20609",
+      "links": {
+        "self": "https://zenodo.org/api/records/17837378/files/IJSET_V13_issue6_240.pdf/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "1332159"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 28,
+    "unique_downloads": 26,
+    "views": 96,
+    "unique_views": 67,
+    "version_downloads": 28,
+    "version_unique_downloads": 26,
+    "version_unique_views": 67,
+    "version_views": 96
+  },
+  "state": "done",
+  "submitted": true
+}

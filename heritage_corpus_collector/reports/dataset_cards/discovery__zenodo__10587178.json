@@ -1,0 +1,122 @@
+{
+  "created": "2024-01-30T05:46:54.760833+00:00",
+  "modified": "2024-07-07T09:19:27.944771+00:00",
+  "id": 10587178,
+  "conceptrecid": "10587177",
+  "doi": "10.5281/zenodo.10587178",
+  "conceptdoi": "10.5281/zenodo.10587177",
+  "doi_url": "https://doi.org/10.5281/zenodo.10587178",
+  "metadata": {
+    "title": "Naṭappiyal nōkkil arumpu(ciṟukatai)",
+    "doi": "10.5281/zenodo.10587178",
+    "publication_date": "2024-01-30",
+    "description": "<p><strong><span>Approaches to literature differ from period to period. Thus, in the early period people read and enjoyed literature as it was and as they felt it. Later, a method of approaching the literature with a research perspective emerged among the researchers. Theories may be the result of them. These theories first appeared in the West. However, they were dealt with in Tamil literature only in the 19th century. Contemporary literature is a suitable field for examining these theories. In this way, this article is a study of the current view expressed in the short story \"Arumbu\" which is included in the collection of short stories by Manavaripoo Anthology by Mandana Ponnusamy in the contemporary literature.</span></strong></p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "SUDALAI, THANGAMARI",
+        "affiliation": null
+      }
+    ],
+    "resource_type": {
+      "title": "Journal article",
+      "type": "publication",
+      "subtype": "article"
+    },
+    "journal": {
+      "issue": "2",
+      "pages": "7",
+      "title": "MUTHTHARASI – Art Literary Culture Tamil Journal",
+      "volume": "I"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "10587177"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Naṭappiyal nōkkil arumpu(ciṟukatai)",
+  "links": {
+    "self": "https://zenodo.org/api/records/10587178",
+    "self_html": "https://zenodo.org/records/10587178",
+    "preview_html": "https://zenodo.org/records/10587178?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.10587178",
+    "self_doi": "https://doi.org/10.5281/zenodo.10587178",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.10587178",
+    "reserve_doi": "https://zenodo.org/api/records/10587178/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/10587177",
+    "parent_html": "https://zenodo.org/records/10587177",
+    "parent_doi": "https://doi.org/10.5281/zenodo.10587177",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.10587177",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:10587178/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:10587178/sequence/default",
+    "files": "https://zenodo.org/api/records/10587178/files",
+    "media_files": "https://zenodo.org/api/records/10587178/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:10587178:%E0%AE%A8%E0%AE%9F%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%BF%E0%AE%AF%E0%AE%B2%E0%AF%8D%20%E0%AE%A8%E0%AF%8B%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AF%8D%20%E0%AE%85%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AF%81.pdf/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:10587178:%E0%AE%A8%E0%AE%9F%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%BF%E0%AE%AF%E0%AE%B2%E0%AF%8D%20%E0%AE%A8%E0%AF%8B%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AF%8D%20%E0%AE%85%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AF%81.pdf/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:10587178:%E0%AE%A8%E0%AE%9F%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%BF%E0%AE%AF%E0%AE%B2%E0%AF%8D%20%E0%AE%A8%E0%AF%8B%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AF%8D%20%E0%AE%85%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AF%81.pdf/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:10587178:%E0%AE%A8%E0%AE%9F%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%BF%E0%AE%AF%E0%AE%B2%E0%AF%8D%20%E0%AE%A8%E0%AF%8B%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AF%8D%20%E0%AE%85%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AF%81.pdf/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:10587178:%E0%AE%A8%E0%AE%9F%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%BF%E0%AE%AF%E0%AE%B2%E0%AF%8D%20%E0%AE%A8%E0%AF%8B%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AF%8D%20%E0%AE%85%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AF%81.pdf/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:10587178:%E0%AE%A8%E0%AE%9F%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%BF%E0%AE%AF%E0%AE%B2%E0%AF%8D%20%E0%AE%A8%E0%AF%8B%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AF%8D%20%E0%AE%85%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AF%81.pdf/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/10587178/versions/latest",
+    "latest_html": "https://zenodo.org/records/10587178/latest",
+    "versions": "https://zenodo.org/api/records/10587178/versions",
+    "draft": "https://zenodo.org/api/records/10587178/draft",
+    "access_links": "https://zenodo.org/api/records/10587178/access/links",
+    "access_grants": "https://zenodo.org/api/records/10587178/access/grants",
+    "access_users": "https://zenodo.org/api/records/10587178/access/users",
+    "access_request": "https://zenodo.org/api/records/10587178/access/request",
+    "access": "https://zenodo.org/api/records/10587178/access",
+    "communities": "https://zenodo.org/api/records/10587178/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/10587178/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/10587178/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/10587178/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/10587178/quota-increase",
+    "requests": "https://zenodo.org/api/records/10587178/requests"
+  },
+  "updated": "2024-07-07T09:19:27.944771+00:00",
+  "recid": "10587178",
+  "revision": 6,
+  "files": [
+    {
+      "id": "169f8ca3-55ff-49af-931e-574d89625451",
+      "key": "நடப்பியல் நோக்கில் அரும்பு.pdf",
+      "size": 575081,
+      "checksum": "md5:111f57d3280612afa2c9357407f01d77",
+      "links": {
+        "self": "https://zenodo.org/api/records/10587178/files/%E0%AE%A8%E0%AE%9F%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%BF%E0%AE%AF%E0%AE%B2%E0%AF%8D%20%E0%AE%A8%E0%AF%8B%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AF%8D%20%E0%AE%85%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AF%81.pdf/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "1046030"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 69,
+    "unique_downloads": 68,
+    "views": 81,
+    "unique_views": 81,
+    "version_downloads": 69,
+    "version_unique_downloads": 68,
+    "version_unique_views": 81,
+    "version_views": 81
+  },
+  "state": "done",
+  "submitted": true
+}

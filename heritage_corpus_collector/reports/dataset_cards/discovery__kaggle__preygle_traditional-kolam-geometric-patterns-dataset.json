@@ -1,0 +1,15 @@
+{
+  "platform": "kaggle",
+  "id": "preygle/traditional-kolam-geometric-patterns-dataset",
+  "title": "Traditional Kolam Geometric Patterns Dataset",
+  "licence": "MIT",
+  "bytes": 750045162,
+  "url": "https://www.kaggle.com/datasets/preygle/traditional-kolam-geometric-patterns-dataset",
+  "matched_term": "kolam",
+  "text_match": true,
+  "reason": "kolam in dataset id",
+  "subtitle": "",
+  "updated": "2026-02-12 16:10:27.057000",
+  "sample_files": "Kolam Dataset/generated/lora_outputs/kolam_20250923_030816_83c27fff.png | Kolam Dataset/generated/lora_outputs/kolam_20250923_031021_e3ebfcf1.png | Kolam Dataset/generated/lora_outputs/kolam_20250923_031113_54994315.png | Kolam Dataset/generated/lora_outputs/kolam_20250923_031529_a0c49f77.png | Kolam Dataset/generated/lora_outputs/kolam_20250923_034800_96a68a33.png",
+  "has_images": true
+}

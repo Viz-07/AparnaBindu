@@ -1,0 +1,133 @@
+{
+  "created": "2017-08-28T08:05:49.578253+00:00",
+  "modified": "2024-08-03T08:26:55.719973+00:00",
+  "id": 851866,
+  "conceptrecid": "851865",
+  "doi": "10.5281/zenodo.851866",
+  "conceptdoi": "10.5281/zenodo.851865",
+  "doi_url": "https://doi.org/10.5281/zenodo.851866",
+  "metadata": {
+    "title": "NEW HORIZON FOR AIPAN (FOLK ART OF UTTARAKHAND) MOTIFS THROUGH APPLIQUÉ",
+    "doi": "10.5281/zenodo.851866",
+    "publication_date": "2017-08-28",
+    "description": "<p>The Indian folk arts with printing and embroidery play important role in creating new designs. Escalating demands of consumers requires modification in the fashion industry with respect to design, colour, style and technique. So an attempt was made to develop a design pool using folk art of Uttarakhand (aipan) for applique work. This also provides the opportunity to use the adapted traditional motifs on textiles and to preserve the beautiful traditional folk art. Aipan motifs were adapted for center design, border design, and buti design. Total thirty motifs / designs were developed keeping in mind their suitability for articles like bags, pencil purse and mobile holder. All the developed designs were subjected to visual evaluation for selection of two best designs in each category by the panel of thirty judges to find out the suitability of the developed designs for appliqué work. Thus total six motifs were selected for preparation of the five arrangements for each article. Four final selected arrangements with appliqué work were prepared using different embroidery stitches (slip hemming, couching, buttonhole and chain stitch). Plain red poplin and left-out fabrics were used to prepare articles. Finally articles were prepared by using selected arrangements and these prepared articles were highly appreciated by the consumers.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Monika Negi",
+        "affiliation": "Ph.D Student, Dept of Clothing & Textiles, College of Home Science, G.B.P.U.A.T, Uttarakhand, INDIA"
+      },
+      {
+        "name": "Anita Rani",
+        "affiliation": "Ph.D Student, Dept of Clothing & Textiles, College of Home Science, G.B.P.U.A.T, Uttarakhand, INDIA"
+      },
+      {
+        "name": "Anupriya Singh",
+        "affiliation": "Ph.D. Student, Dept of Clothing & Textiles, College of Home Science, G.B.P.U.A.T, Uttarakhand, INDIA"
+      }
+    ],
+    "keywords": [
+      "Textile designing, Eco fashion, adaptation, Applique, aipan, fusion."
+    ],
+    "resource_type": {
+      "title": "Journal article",
+      "type": "publication",
+      "subtype": "article"
+    },
+    "journal": {
+      "issue": "9",
+      "pages": "36-48",
+      "title": "International Journal of Research – Granthaalayah",
+      "volume": "3"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "851865"
+          }
+        }
+      ]
+    }
+  },
+  "title": "NEW HORIZON FOR AIPAN (FOLK ART OF UTTARAKHAND) MOTIFS THROUGH APPLIQUÉ",
+  "links": {
+    "self": "https://zenodo.org/api/records/851866",
+    "self_html": "https://zenodo.org/records/851866",
+    "preview_html": "https://zenodo.org/records/851866?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.851866",
+    "self_doi": "https://doi.org/10.5281/zenodo.851866",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.851866",
+    "reserve_doi": "https://zenodo.org/api/records/851866/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/851865",
+    "parent_html": "https://zenodo.org/records/851865",
+    "parent_doi": "https://doi.org/10.5281/zenodo.851865",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.851865",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:851866/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:851866/sequence/default",
+    "files": "https://zenodo.org/api/records/851866/files",
+    "media_files": "https://zenodo.org/api/records/851866/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:851866:04_IJRG15_B09_70.pdf/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:851866:04_IJRG15_B09_70.pdf/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:851866:04_IJRG15_B09_70.pdf/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:851866:04_IJRG15_B09_70.pdf/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:851866:04_IJRG15_B09_70.pdf/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:851866:04_IJRG15_B09_70.pdf/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/851866/versions/latest",
+    "latest_html": "https://zenodo.org/records/851866/latest",
+    "versions": "https://zenodo.org/api/records/851866/versions",
+    "draft": "https://zenodo.org/api/records/851866/draft",
+    "access_links": "https://zenodo.org/api/records/851866/access/links",
+    "access_grants": "https://zenodo.org/api/records/851866/access/grants",
+    "access_users": "https://zenodo.org/api/records/851866/access/users",
+    "access_request": "https://zenodo.org/api/records/851866/access/request",
+    "access": "https://zenodo.org/api/records/851866/access",
+    "communities": "https://zenodo.org/api/records/851866/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/851866/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/851866/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/851866/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/851866/quota-increase",
+    "requests": "https://zenodo.org/api/records/851866/requests"
+  },
+  "updated": "2024-08-03T08:26:55.719973+00:00",
+  "recid": "851866",
+  "revision": 8,
+  "files": [
+    {
+      "id": "371645d4-114b-47d4-91e0-587c3ec7220b",
+      "key": "04_IJRG15_B09_70.pdf",
+      "size": 929251,
+      "checksum": "md5:2c0b9887edbb74095936ec9846a97c43",
+      "links": {
+        "self": "https://zenodo.org/api/records/851866/files/04_IJRG15_B09_70.pdf/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "24679"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 188,
+    "unique_downloads": 185,
+    "views": 215,
+    "unique_views": 209,
+    "version_downloads": 187,
+    "version_unique_downloads": 184,
+    "version_unique_views": 208,
+    "version_views": 214
+  },
+  "state": "done",
+  "submitted": true
+}

@@ -1,0 +1,16 @@
+{
+  "platform": "huggingface",
+  "id": "jaitn9876/kolam-training-data",
+  "title": "jaitn9876/kolam-training-data",
+  "licence": "",
+  "bytes": "",
+  "url": "https://huggingface.co/datasets/jaitn9876/kolam-training-data",
+  "matched_term": "kolam",
+  "text_match": true,
+  "reason": "kolam in dataset id",
+  "updated": "2026-08-23 07:14:34+00:00",
+  "subtitle": "",
+  "sample_files": ".gitattributes",
+  "n_files": 1,
+  "has_images": false
+}

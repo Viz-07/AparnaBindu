@@ -1,0 +1,16 @@
+{
+  "platform": "huggingface",
+  "id": "dikshant-2005/KolamImages",
+  "title": "dikshant-2005/KolamImages",
+  "licence": "",
+  "bytes": "",
+  "url": "https://huggingface.co/datasets/dikshant-2005/KolamImages",
+  "matched_term": "kolam",
+  "text_match": true,
+  "reason": "kolam in dataset id",
+  "updated": "2025-09-21 16:12:50+00:00",
+  "subtitle": "modality:image",
+  "sample_files": ".gitattributes | Kolam19 Images/kolam19-0.jpg | Kolam19 Images/kolam19-1.jpg | Kolam19 Images/kolam19-10.jpg | Kolam19 Images/kolam19-100.jpg",
+  "n_files": 401,
+  "has_images": true
+}

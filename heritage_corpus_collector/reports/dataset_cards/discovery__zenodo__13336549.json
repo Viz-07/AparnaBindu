@@ -1,0 +1,139 @@
+{
+  "created": "2024-08-17T16:37:28.307176+00:00",
+  "modified": "2024-08-17T16:37:28.616993+00:00",
+  "id": 13336549,
+  "conceptrecid": "13336548",
+  "doi": "10.5281/zenodo.13336549",
+  "conceptdoi": "10.5281/zenodo.13336548",
+  "doi_url": "https://doi.org/10.5281/zenodo.13336549",
+  "metadata": {
+    "title": "Role of Parental Encouragement Initiatives on Mental Health of Secondary School Students in Meerut District, Uttar Pradesh",
+    "doi": "10.5281/zenodo.13336549",
+    "publication_date": "2024-06-28",
+    "description": "<p>The study examined the Parental Encouragement in relation to Mental Health of Secondary School<br>Students. Survey method was employed and the investigators used stratified random sampling<br>technique. The study was conducted on 200 students District Meerut of Uttar Pradesh. Parental<br>Encouragement Scale developed by Dr. R.R. Sharma and Mental Health Battery (MHB) developed by<br>Dr. Alpana Sen Gupta were used as the tool. T test and correlation was used as the statistical technique<br>for analysing the data.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Santosh Kumar Sharma",
+        "affiliation": "Motherhood University, Roorkee"
+      },
+      {
+        "name": "Renu Sharma",
+        "affiliation": "Motherhood University, Roorkee"
+      }
+    ],
+    "keywords": [
+      "Parental Encouragement",
+      "Mental Health",
+      "Secondary School",
+      "Relationship"
+    ],
+    "version": "REPR - Apr.-May-Jun. 2024",
+    "references": [
+      "Pascoe, M. C., Hetrick, S. E., & Parker, A. G. (2020). The impact of stress on students in secondary school and higher education. International Journal of Adolescence and Youth, 25(1), 104-112.",
+      "Senad, R. R. (2018). A study of mental health among high school students. The International Journal of Indian Psychology, 6(2), 185-191.",
+      "Pengpid, S., & Peltzer, K. (2018). Parental involvement and mental health among school-going adolescents in five Caribbean countries. Journal of Psychology in Africa, 28(5), 394-399."
+    ],
+    "language": "eng",
+    "resource_type": {
+      "title": "Journal article",
+      "type": "publication",
+      "subtype": "article"
+    },
+    "journal": {
+      "issue": "2",
+      "pages": "52-56",
+      "title": "RECENT EDUCATIONAL AND PSYCHOLOGICAL RESEARCHES",
+      "volume": "13"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "13336548"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Role of Parental Encouragement Initiatives on Mental Health of Secondary School Students in Meerut District, Uttar Pradesh",
+  "links": {
+    "self": "https://zenodo.org/api/records/13336549",
+    "self_html": "https://zenodo.org/records/13336549",
+    "preview_html": "https://zenodo.org/records/13336549?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.13336549",
+    "self_doi": "https://doi.org/10.5281/zenodo.13336549",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.13336549",
+    "reserve_doi": "https://zenodo.org/api/records/13336549/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/13336548",
+    "parent_html": "https://zenodo.org/records/13336548",
+    "parent_doi": "https://doi.org/10.5281/zenodo.13336548",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.13336548",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:13336549/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:13336549/sequence/default",
+    "files": "https://zenodo.org/api/records/13336549/files",
+    "media_files": "https://zenodo.org/api/records/13336549/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:13336549:8===52-56.pdf/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:13336549:8===52-56.pdf/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:13336549:8===52-56.pdf/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:13336549:8===52-56.pdf/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:13336549:8===52-56.pdf/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:13336549:8===52-56.pdf/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/13336549/versions/latest",
+    "latest_html": "https://zenodo.org/records/13336549/latest",
+    "versions": "https://zenodo.org/api/records/13336549/versions",
+    "draft": "https://zenodo.org/api/records/13336549/draft",
+    "access_links": "https://zenodo.org/api/records/13336549/access/links",
+    "access_grants": "https://zenodo.org/api/records/13336549/access/grants",
+    "access_users": "https://zenodo.org/api/records/13336549/access/users",
+    "access_request": "https://zenodo.org/api/records/13336549/access/request",
+    "access": "https://zenodo.org/api/records/13336549/access",
+    "communities": "https://zenodo.org/api/records/13336549/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/13336549/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/13336549/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/13336549/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/13336549/quota-increase",
+    "requests": "https://zenodo.org/api/records/13336549/requests"
+  },
+  "updated": "2024-08-17T16:37:28.616993+00:00",
+  "recid": "13336549",
+  "revision": 4,
+  "files": [
+    {
+      "id": "4952391c-c45c-40c6-992b-99ef656f5896",
+      "key": "8===52-56.pdf",
+      "size": 218314,
+      "checksum": "md5:a98aa43de7f43a389e7912bac11b8938",
+      "links": {
+        "self": "https://zenodo.org/api/records/13336549/files/8===52-56.pdf/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "336754"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 54,
+    "unique_downloads": 53,
+    "views": 89,
+    "unique_views": 88,
+    "version_downloads": 54,
+    "version_unique_downloads": 53,
+    "version_unique_views": 88,
+    "version_views": 89
+  },
+  "state": "done",
+  "submitted": true
+}

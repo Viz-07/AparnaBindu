@@ -1,0 +1,162 @@
+{
+  "created": "2024-12-19T18:53:18.915962+00:00",
+  "modified": "2024-12-19T18:53:19.115921+00:00",
+  "id": 13868425,
+  "conceptrecid": "13868424",
+  "doi": "10.5281/zenodo.13868425",
+  "conceptdoi": "10.5281/zenodo.13868424",
+  "doi_url": "https://doi.org/10.5281/zenodo.13868425",
+  "metadata": {
+    "title": "Mobilizing archival collections: The Open Text Collections project",
+    "doi": "10.5281/zenodo.13868425",
+    "publication_date": "2024-09-04",
+    "description": "<p><span><span>Presented by Christian Doehler, Sebastian Nordhoff and Mandana Seyfeddinipur at the Language Documentation and Archiving Conference, Berlin &amp; Online, 4-6 Sept, 2024 </span></span></p>\n<p><span><span>Franz Boas established the &ldquo;Boasian Trilogy&rdquo; in language documentation and description (Himmelmann 1998), consisting of a grammatical description, a dictionary, and a text collection. All three are necessary to get a comprehensive overview of a language, a language portrait, or snapshot in time. More im- portantly, the three components complement each other. While we have good publishing outlets for grammars (e.g. Comprehensive Grammar Library) and dictionaries (e.g. Dictionaria), such is not the case for text collections. This means that only few of them are published, and even fewer follow the FAIR principles of findability, accessibility, interoperability, and reusability (Wilkin- son 2016). The project Open Text Collections (</span><span><a href=\"https://www.youtube.com/redirect?event=video_description&amp;redir_token=QUFFLUhqbjE1OFU1emZWVVlhSExfczZlUUZUZVJ0ZkJKZ3xBQ3Jtc0ttZWRFRkpiRGd2akd3bG5ObkRJdzBYSzZ0VWl6SGpTLVh1emt4Ym9pdDhhMlZRMmZvTEVveHczT3JOVVUwQVU0b0cyemhCLVJXY0ZBaW1SeC01bzZYOHA1T0hETmdnUm9PbE1wRFl4U1ROUlZOdFo4Zw&amp;q=http%3A%2F%2Fopentextcollections.org%2F&amp;v=0rRsD-KoAuM\" target=\"_blank\" rel=\"nofollow noopener\">http://opentextcollections.org</a></span><span>) will remedy this by making high quality text collections from endangered lan- guages available in an open interoperable format. Next to providing pdfs or printed books to the communities themselves, this setup will also provide the data in Cross-Linguistic Data Format (Forkel et al. 2018) for downstream use in NLP applications. Most archive collections are the result of a language documentation project, often part of the collectors&rsquo; dissertation projects. While countless hours are in- vested into the structuring and glossing of texts, in many cases, however, these texts are not made available in a reusable way. Linguists tend to have them somewhere on their hard drive, or uploaded to an archive but there is no gen- erally established way of publishing them, at least not in a format which would feed further research downstream (e.g. linguistic typology, corpus- based lan- guage description, or NLP). This means that these valuable results of language documentation often fail to be discovered. Open Text Collections will provide a quality venue for publishing text collec- tions, following the setup established by Language Science Press. The platform is community-driven and aims at being attractive to both data producers (i.e. language documenters) as well as data users (i.e. language communities, ty- pologists, NLP practitioners). For data producers, the platform will provide rigorous peer review, quality control, and top-notch publishing (pdf and print- on-demand), making sure that the time invested in a text collection will not harm job prospects. For data consumers, different outlets will be available to suit different needs: printed books will be available for communities; a search interface (prototype available at </span><span><a href=\"https://www.youtube.com/redirect?event=video_description&amp;redir_token=QUFFLUhqbW1MVUdUcWtSWTcwbTF0UTJqbHNlUzZlQzlPd3xBQ3Jtc0ttQlR1NXNRQjhjWTlmakEzb3NtTmhxa2ZqRUZQZzBJWFdrUmZlT1l4eWZ4QXNBV0RBZjdBS3poN0IzbklKazQwYzRzZ00yT1lkaUtDazczemxZQ0hOY2Y2QVBELWRoN3JQR2xNSHR6X3VVUG1VYjFPNA&amp;q=https%3A%2F%2Fimtvault.org%2F&amp;v=0rRsD-KoAuM\" target=\"_blank\" rel=\"nofollow noopener\">https://imtvault.org</a></span><span>) will be available for typologists, and all data will be available as CLDF dump for NLP practitioners. By making reuse easy, the research will spread more widely, which in turn is very attractive for the data producers. As of today, there are 5 regional boards and 40+ proposed text collections. This presentation will showcase the platform, its motivations, and its benefits for data producers and consumers. </span></span></p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Doehler, Christian",
+        "affiliation": null
+      },
+      {
+        "name": "Nordhoff, Sebastian",
+        "affiliation": null
+      },
+      {
+        "name": "Seyfeddinipur, Mandana",
+        "affiliation": null
+      }
+    ],
+    "keywords": [
+      "Mobilizing archival collections",
+      "Open Text Collections"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://youtu.be/0rRsD-KoAuM?feature=shared",
+        "relation": "isIdenticalTo",
+        "resource_type": "video",
+        "scheme": "url"
+      }
+    ],
+    "dates": [
+      {
+        "type": "other"
+      }
+    ],
+    "references": [
+      "Forkel, Robert, Johann-Mattis List, Simon Greenhill, Christoph Rzymski, Se- bastian Bank, Michael Cysouw, Harald Hammarström, Martin Haspelmath, Gereon A. Kaiping & Russell D.",
+      "Gray. 2018. Cross-Linguistic Data Formats, advancing data sharing and re-use in comparative linguistics. Sci Data 5. DOI: 10.1038/sdata.2018.205.",
+      "Himmelmann, Nikolaus P. 1998. Documentary and descriptive linguistics. Lin- guistics 36. 161–195.",
+      "Wilkinson, M. et al. 2016. The FAIR guiding principles for scientific data man- agement and stewardship. Sci Data 3. 160018. DOI: 10.1038/sdata.2016. 18."
+    ],
+    "resource_type": {
+      "title": "Presentation",
+      "type": "presentation"
+    },
+    "meeting": {
+      "title": "Language Documentation and Archiving Conference",
+      "acronym": "LD&A",
+      "dates": "4-6 September 2024",
+      "place": "Berlin & Online",
+      "url": "https://langdoc.org/"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "13868424"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Mobilizing archival collections: The Open Text Collections project",
+  "links": {
+    "self": "https://zenodo.org/api/records/13868425",
+    "self_html": "https://zenodo.org/records/13868425",
+    "preview_html": "https://zenodo.org/records/13868425?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.13868425",
+    "self_doi": "https://doi.org/10.5281/zenodo.13868425",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.13868425",
+    "reserve_doi": "https://zenodo.org/api/records/13868425/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/13868424",
+    "parent_html": "https://zenodo.org/records/13868424",
+    "parent_doi": "https://doi.org/10.5281/zenodo.13868424",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.13868424",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:13868425/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:13868425/sequence/default",
+    "files": "https://zenodo.org/api/records/13868425/files",
+    "media_files": "https://zenodo.org/api/records/13868425/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:13868425:LD&A2024_NordhoffSeyfeddinipurD%C3%B6hler.pdf/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:13868425:LD&A2024_NordhoffSeyfeddinipurD%C3%B6hler.pdf/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:13868425:LD&A2024_NordhoffSeyfeddinipurD%C3%B6hler.pdf/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:13868425:LD&A2024_NordhoffSeyfeddinipurD%C3%B6hler.pdf/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:13868425:LD&A2024_NordhoffSeyfeddinipurD%C3%B6hler.pdf/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:13868425:LD&A2024_NordhoffSeyfeddinipurD%C3%B6hler.pdf/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/13868425/versions/latest",
+    "latest_html": "https://zenodo.org/records/13868425/latest",
+    "versions": "https://zenodo.org/api/records/13868425/versions",
+    "draft": "https://zenodo.org/api/records/13868425/draft",
+    "access_links": "https://zenodo.org/api/records/13868425/access/links",
+    "access_grants": "https://zenodo.org/api/records/13868425/access/grants",
+    "access_users": "https://zenodo.org/api/records/13868425/access/users",
+    "access_request": "https://zenodo.org/api/records/13868425/access/request",
+    "access": "https://zenodo.org/api/records/13868425/access",
+    "communities": "https://zenodo.org/api/records/13868425/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/13868425/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/13868425/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/13868425/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/13868425/quota-increase",
+    "requests": "https://zenodo.org/api/records/13868425/requests"
+  },
+  "updated": "2024-12-19T18:53:19.115921+00:00",
+  "recid": "13868425",
+  "revision": 4,
+  "files": [
+    {
+      "id": "2e9ae5af-a7c5-4012-90c7-6b77c4e368a5",
+      "key": "LD&A2024_NordhoffSeyfeddinipurDöhler.mp4",
+      "size": 288380551,
+      "checksum": "md5:9af846218c2b7ef3e49d3ff3fae6a223",
+      "links": {
+        "self": "https://zenodo.org/api/records/13868425/files/LD&A2024_NordhoffSeyfeddinipurD%C3%B6hler.mp4/content"
+      }
+    },
+    {
+      "id": "deb8ae02-7b1d-437e-8910-5623625dfceb",
+      "key": "LD&A2024_NordhoffSeyfeddinipurDöhler.pdf",
+      "size": 3689589,
+      "checksum": "md5:221f6fa5b1afe82752f059e4fca7e96b",
+      "links": {
+        "self": "https://zenodo.org/api/records/13868425/files/LD&A2024_NordhoffSeyfeddinipurD%C3%B6hler.pdf/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "569431"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 132,
+    "unique_downloads": 124,
+    "views": 90,
+    "unique_views": 90,
+    "version_downloads": 132,
+    "version_unique_downloads": 124,
+    "version_unique_views": 90,
+    "version_views": 90
+  },
+  "state": "done",
+  "submitted": true
+}

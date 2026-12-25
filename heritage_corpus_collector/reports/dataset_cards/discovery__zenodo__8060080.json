@@ -1,0 +1,154 @@
+{
+  "created": "2023-11-29T10:08:57.938710+00:00",
+  "modified": "2023-11-29T10:08:58.365350+00:00",
+  "id": 8060080,
+  "conceptrecid": "8060079",
+  "doi": "10.5281/zenodo.8060080",
+  "conceptdoi": "10.5281/zenodo.8060079",
+  "doi_url": "https://doi.org/10.5281/zenodo.8060080",
+  "metadata": {
+    "title": "Bridging the Divide: Connecting Language Activist Efforts and Language Archives",
+    "doi": "10.5281/zenodo.8060080",
+    "publication_date": "2022-10-06",
+    "description": "<p>Bridging the Divide: Connecting Language Activist Efforts and Language Archives</p>\n\n<p>Subhashish Panigrahi, Mandana Seyfeddinipur and Susan Kung at the Language Documentation and Archiving conference in the Berlin-Brandenburg Academy of Sciences and Humanities on October 6. 2022</p>\n\n<p>Language documentation, revitalization, reclamation, and activism efforts take place all over the world. At the local, grassroots, community and international levels, participants have taken agency and self-organised to engage in these activities to create a documentary record of their own languages, to preserve cultural and linguistic richness, and to reclaim ownership of and control over their languages and cultures, ensuring data sovereignty. In academia, linguists have developed theoretical methods for linguistic language documentation and have created language archives housed at universities. Language activists have created language documentation training materials, organised projects in the Wikimedia ecosystem, formed nonprofits and NGOs, and used social media platforms to self-organise and share their materials. However, many of these grassroots efforts lack access to stable archives that can provide long-term digital preservation of these unique and invaluable materials. Simultaneously, language archives based at universities could provide long-term preservation but lack the connection to activists. In this presentation, we showcase some of these community-based efforts, and we argue for the need to bridge the divide between academically based archives and the &quot;real world&quot; in order to ensure that all language documentation efforts will be preserved for the long-term and accessible and available to all peoples well into the future. We also share examples demonstrating how different kinds of archives fit into the needs and expertise levels of different local activist groups. While taking into account some of the existing practices of community-led efforts for sharing materials online that are more convenient and have better visibility among the viewers, we illustrate the skill development and resource allocation that would be required to migrate to long-term archives. We also discuss the current entry-level barriers of archives that need mitigation for forging activism-academic collaborations and paving the path for robust archives while ensuring the agency of speakers.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Subhashish Panigrahi",
+        "affiliation": null,
+        "orcid": "0000-0002-3665-8184"
+      },
+      {
+        "name": "Mandana Seyfeddinipur",
+        "affiliation": null,
+        "orcid": "0000-0001-8197-5368"
+      },
+      {
+        "name": "Susan Kung",
+        "affiliation": null,
+        "orcid": "0000-0002-3582-1613"
+      }
+    ],
+    "keywords": [
+      "linguistics",
+      "language documentation",
+      "language archives",
+      "language activism"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://youtu.be/IOEnFNol-LY",
+        "relation": "isIdenticalTo",
+        "resource_type": "video",
+        "scheme": "url"
+      }
+    ],
+    "language": "eng",
+    "resource_type": {
+      "title": "Video/Audio",
+      "type": "video"
+    },
+    "meeting": {
+      "title": "Where Do We Need to Go From Here? Language Documentation and Archiving Conference",
+      "dates": "5.-7. October 2022",
+      "place": "Berlin, Germany",
+      "url": "http://langdoc.org",
+      "session": "2",
+      "session_part": "6"
+    },
+    "alternate_identifiers": [
+      {
+        "identifier": "elararchive.org/"
+      }
+    ],
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "communities": [
+      {
+        "id": "langdoc"
+      },
+      {
+        "id": "lang-doc"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "8060079"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Bridging the Divide: Connecting Language Activist Efforts and Language Archives",
+  "links": {
+    "self": "https://zenodo.org/api/records/8060080",
+    "self_html": "https://zenodo.org/records/8060080",
+    "preview_html": "https://zenodo.org/records/8060080?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.8060080",
+    "self_doi": "https://doi.org/10.5281/zenodo.8060080",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.8060080",
+    "reserve_doi": "https://zenodo.org/api/records/8060080/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/8060079",
+    "parent_html": "https://zenodo.org/records/8060079",
+    "parent_doi": "https://doi.org/10.5281/zenodo.8060079",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.8060079",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:8060080/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:8060080/sequence/default",
+    "files": "https://zenodo.org/api/records/8060080/files",
+    "media_files": "https://zenodo.org/api/records/8060080/media-files",
+    "latest": "https://zenodo.org/api/records/8060080/versions/latest",
+    "latest_html": "https://zenodo.org/records/8060080/latest",
+    "versions": "https://zenodo.org/api/records/8060080/versions",
+    "draft": "https://zenodo.org/api/records/8060080/draft",
+    "access_links": "https://zenodo.org/api/records/8060080/access/links",
+    "access_grants": "https://zenodo.org/api/records/8060080/access/grants",
+    "access_users": "https://zenodo.org/api/records/8060080/access/users",
+    "access_request": "https://zenodo.org/api/records/8060080/access/request",
+    "access": "https://zenodo.org/api/records/8060080/access",
+    "communities": "https://zenodo.org/api/records/8060080/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/8060080/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/8060080/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/8060080/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/8060080/quota-increase",
+    "requests": "https://zenodo.org/api/records/8060080/requests"
+  },
+  "updated": "2023-11-29T10:08:58.365350+00:00",
+  "recid": "8060080",
+  "revision": 4,
+  "files": [
+    {
+      "id": "5785d720-8758-414c-8a39-0e1392a59835",
+      "key": "Bridging the Divide Connecting Language Activist Efforts and Language Archives(1).mp4",
+      "size": 71169840,
+      "checksum": "md5:10a4bb9dd1c849e7f587398b3ad334c1",
+      "links": {
+        "self": "https://zenodo.org/api/records/8060080/files/Bridging%20the%20Divide%20Connecting%20Language%20Activist%20Efforts%20and%20Language%20Archives(1).mp4/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "569431"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 43,
+    "unique_downloads": 38,
+    "views": 239,
+    "unique_views": 229,
+    "version_downloads": 43,
+    "version_unique_downloads": 38,
+    "version_unique_views": 229,
+    "version_views": 239
+  },
+  "state": "done",
+  "submitted": true
+}

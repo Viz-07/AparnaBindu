@@ -1,0 +1,106 @@
+{
+  "created": "2019-02-28T04:20:23.637638+00:00",
+  "modified": "2024-07-25T02:55:22.719719+00:00",
+  "id": 2532059,
+  "conceptrecid": "2532058",
+  "doi": "10.5281/zenodo.2532059",
+  "conceptdoi": "10.5281/zenodo.2532058",
+  "doi_url": "https://doi.org/10.5281/zenodo.2532059",
+  "metadata": {
+    "title": "Mathematical Aspects of Kolam, a Dravidian Art Form",
+    "doi": "10.5281/zenodo.2532059",
+    "publication_date": "2019-01-04",
+    "description": "<p>Kolam is a non representative ancient art form that is still practiced today in South India which is the land of the Dravidians. I will present a definition of a kolam in terms of tiles and rules for using the tiles, kolam&rsquo;s relation with the grid graph and its spanning subgraphs, representation of a kolam with ordered pairs of (0,1)-matrices, boolean algebra of kolams and enumeration of non isomorphic kolams.</p>",
+    "access_right": "restricted",
+    "creators": [
+      {
+        "name": "Kittappa, Rethinasamy",
+        "affiliation": "Lincoln University PA"
+      }
+    ],
+    "keywords": [
+      "kolam, graph theory"
+    ],
+    "language": "eng",
+    "resource_type": {
+      "title": "Conference paper",
+      "type": "publication",
+      "subtype": "conferencepaper"
+    },
+    "meeting": {
+      "title": "Exchange of Mathematical Ideas",
+      "acronym": "EMI",
+      "dates": "21-22 July 2018",
+      "place": "Prescott, AZ",
+      "url": "http://noetherian.net/conference23/indexc.html"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "2532058"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Mathematical Aspects of Kolam, a Dravidian Art Form",
+  "links": {
+    "self": "https://zenodo.org/api/records/2532059",
+    "self_html": "https://zenodo.org/records/2532059",
+    "preview_html": "https://zenodo.org/records/2532059?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.2532059",
+    "self_doi": "https://doi.org/10.5281/zenodo.2532059",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.2532059",
+    "reserve_doi": "https://zenodo.org/api/records/2532059/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/2532058",
+    "parent_html": "https://zenodo.org/records/2532058",
+    "parent_doi": "https://doi.org/10.5281/zenodo.2532058",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.2532058",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:2532059/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:2532059/sequence/default",
+    "files": "https://zenodo.org/api/records/2532059/files",
+    "media_files": "https://zenodo.org/api/records/2532059/media-files",
+    "latest": "https://zenodo.org/api/records/2532059/versions/latest",
+    "latest_html": "https://zenodo.org/records/2532059/latest",
+    "versions": "https://zenodo.org/api/records/2532059/versions",
+    "draft": "https://zenodo.org/api/records/2532059/draft",
+    "access_links": "https://zenodo.org/api/records/2532059/access/links",
+    "access_grants": "https://zenodo.org/api/records/2532059/access/grants",
+    "access_users": "https://zenodo.org/api/records/2532059/access/users",
+    "access_request": "https://zenodo.org/api/records/2532059/access/request",
+    "access": "https://zenodo.org/api/records/2532059/access",
+    "communities": "https://zenodo.org/api/records/2532059/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/2532059/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/2532059/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/2532059/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/2532059/quota-increase",
+    "requests": "https://zenodo.org/api/records/2532059/requests"
+  },
+  "updated": "2024-07-25T02:55:22.719719+00:00",
+  "recid": "2532059",
+  "revision": 3,
+  "files": [],
+  "swh": null,
+  "owners": [
+    {
+      "id": "58335"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 3,
+    "unique_downloads": 2,
+    "views": 264,
+    "unique_views": 250,
+    "version_downloads": 3,
+    "version_unique_downloads": 2,
+    "version_unique_views": 250,
+    "version_views": 264
+  },
+  "state": "done",
+  "submitted": true
+}
