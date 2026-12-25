@@ -1,0 +1,12 @@
+Dear Editor,
+
+Please find enclosed our manuscript entitled "Reading a Kolam Image: Structure, Confidence, Cost, and Error Geography in Heritage Image Classification" for consideration in Pattern Analysis and Applications.
+
+This empirical study evaluates twelve-class Kolam cultural-heritage classification (3,236 images, 117 near-duplicate clusters kept intact within nested five-fold splits, zero cross-class conflicts) across four complementary dimensions: structural discrimination, calibration and selective prediction (including a supergroup-conditional triage analysis showing strong floral vs. animal disparity), computational cost, and 4x4 cultural error geography with qualitative t-SNE, cross-model Grad-CAM, and cluster-deduplicated error inspection. The complete 14-model benchmark is archived in Appendix A.
+
+This manuscript is original, unpublished, and not under consideration elsewhere. All authors have approved the submission and declare no competing interests. Code and manifests are publicly available at https://github.com/Viz-07/AparnaBindu.
+
+Sincerely,
+Vishal SN (Corresponding Author)
+MS Ramaiah University of Applied Sciences, Bengaluru 560058, India
+Email: vsnnambiar@gmail.com | ORCID: 0009-0002-9102-4122

@@ -1,0 +1,7 @@
+Highlights (Pattern Recognition Letters -- max 85 chars per bullet, 3-5 bullets)
+
+- Four-dimension audit of heritage Kolam classification beyond top-1 accuracy.
+- Top-tier models tie statistically; MDD is 1.49-1.66 pp at 80% power (N=3,236).
+- Accuracy decouples from trust: cov@95 ranges from 5.7% to 58.3% across models.
+- Global 95% triage silently rejects 24-28 pp more floral than animal images.
+- Floral-geometric-kambi crossings dominate 4x4 supergroup confusion matrices.
