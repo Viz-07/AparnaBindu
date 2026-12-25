@@ -1,5 +1,11 @@
 # Kolam Heritage-Art Classification — Benchmark, Analysis, and Paper Repository
 
+> **Project status (Dec 2026):** this README describes **Paper 0** (the 14-model benchmark, submitted to J. Cultural Heritage, now frozen).
+> The project has moved on to a provenance-first corpus and multi-label (L1–L7) work. Start with [`CLAUDE.md`](CLAUDE.md) and
+> [`docs/STATUS.md`](docs/STATUS.md); the plan is in [`docs/ROADMAP.md`](docs/ROADMAP.md) and the new collector is in
+> [`heritage_corpus_collector/`](heritage_corpus_collector/).
+
+
 **Repository:** https://github.com/Viz-07/AparnaBindu  
 **Status:** Research/model repository only. This is not a deployment project, web app, API service, or production pipeline; do not add deployment workflows, hosting configs, or production/preview targets here.
 
@@ -55,7 +61,8 @@ The dataset, duplicate-aware split, and metric suite are **evaluation infrastruc
 ```text
 .
 ├── README.md                          ← you are here: project purpose, map, rules
-├── colab_kolam_model.ipynb            ← earlier Colab experiment notebook (legacy; not the canonical pipeline)
+├── CLAUDE.md / docs/                  ← agent guide, status, roadmap, curation plan, ideas, decisions
+├── heritage_corpus_collector/         ← NEW provenance-first corpus collector (active work)
 ├── .gitattributes                     ← Git LFS rules (`*.pth` checkpoints stored via LFS)
 ├── .gitignore                         ← ignores .env, .venv, _archive, *.log, caches
 │
@@ -130,7 +137,7 @@ The dataset, duplicate-aware split, and metric suite are **evaluation infrastruc
 └── (local-only, not in Git)
     ├── .env                           ← optional HF_TOKEN; never upload
     ├── .venv/                         ← local virtual environment
-    └── _archive/                      ← old superseded outputs; intentionally ignored
+    └── ../kolam_archive/              ← superseded material moved out of the repo (2026-12-25 cleanup)
 ```
 
 ### Fast lookup guide
