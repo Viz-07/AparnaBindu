@@ -1,0 +1,121 @@
+# Hand-written sources copied verbatim into config/sources.yaml by scripts/build_sources.py.
+# HTML galleries need site-specific selectors, so they live here.
+# Excluded on purpose (rights-reserved / request-only / social platforms):
+#   ikolam.com, rangolidesigns.net, vinnskolam.com, rangoliworld.org, telugusampada.com,
+#   Pinterest, Instagram, Facebook, personal artist pages.
+sources:
+- id: dsource_aipan_gallery
+  type: html
+  url: https://www.dsource.in/gallery/aipan-uttarakhand-part-1
+  limit: 0
+  region: Uttarakhand
+  art_form: Aipan
+  license: check per-image; educational resource
+  rights_status: unknown
+  min_side: 64
+  respect_robots: true
+  selectors:
+    license: meta[name='license']
+    artist: meta[name='author']
+  items:
+    container: div.gallary_full
+    image: img
+    title: h1, h2, h3, h4, figcaption, .caption, .title
+    artist: .author, .artist, .credit, .byline
+    description: .description, .caption, p
+    link: a
+  pagination:
+    next: a.next, .next, a[rel='next'], .pagination-next
+    max_pages: 50
+- id: sahapedia_photo_documentation
+  type: html
+  url: https://www.sahapedia.org/kolam-photo-documentation
+  limit: 0
+  region: Tamil Nadu
+  art_form: Kolam
+  license: CC BY-NC-SA unless stated otherwise
+  rights_status: restricted
+  min_side: 64
+  respect_robots: true
+  selectors:
+    license: meta[name='license']
+    artist: meta[name='author']
+  items:
+    container: a.clicka[data-src]
+    image_attr: data-src
+    title: .img-caption, h1, h2, h3, figcaption, .caption, .title
+    artist: .img-photograph-by, .author, .artist, .credit, .byline
+    description: .img-caption, .description, .caption, p
+    sub_html_attr: data-sub-html
+  pagination:
+    next: a.next, .next, a[rel='next'], .pagination-next
+    max_pages: 50
+- id: sahapedia_mylapore_competition
+  type: html
+  url: https://www.sahapedia.org/mylapore-kolam-competition-2018
+  limit: 0
+  region: Tamil Nadu
+  art_form: Kolam
+  license: CC BY-NC-SA unless stated otherwise
+  rights_status: restricted
+  min_side: 64
+  respect_robots: true
+  selectors:
+    license: meta[name='license']
+    artist: meta[name='author']
+  items:
+    container: a.clicka[data-src]
+    image_attr: data-src
+    title: .img-caption, h1, h2, h3, figcaption, .caption, .title
+    artist: .img-photograph-by, .author, .artist, .credit, .byline
+    description: .img-caption, .description, .caption, p
+    sub_html_attr: data-sub-html
+  pagination:
+    next: a.next, .next, a[rel='next'], .pagination-next
+    max_pages: 50
+- id: sahapedia_kolam
+  type: html
+  url: https://www.sahapedia.org/kolam-patterns-and-rituals
+  limit: 0
+  region: Tamil Nadu
+  art_form: Kolam
+  license: CC BY-NC-SA unless stated otherwise
+  rights_status: restricted
+  min_side: 64
+  respect_robots: true
+  selectors:
+    license: meta[name='license']
+    artist: meta[name='author']
+  items:
+    container: .gallery-item, .image-item, figure, .item, .media-item
+    image: img
+    title: h1, h2, h3, h4, figcaption, .caption, .title
+    artist: .author, .artist, .credit, .byline
+    description: .description, .caption, p
+    link: a
+  pagination:
+    next: a.next, .next, a[rel='next'], .pagination-next
+    max_pages: 50
+- id: handicrafts_aipan
+  type: html
+  url: https://handicrafts.gov.in/crafts/All_Crafts/Craft_Categories/Miscellaneous/Folk_Painting/Uttarakhand_Aipan/UttarakhandAipanWebPage.html
+  limit: 0
+  region: Uttarakhand
+  art_form: Aipan
+  license: government site; check terms
+  rights_status: unknown
+  min_side: 64
+  respect_robots: true
+  selectors:
+    license: meta[name='license']
+    artist: meta[name='author']
+  items:
+    container: figure, .image-item, .gallery-item, .item
+    image: img
+    title: h1, h2, h3, h4, figcaption, .caption, .title
+    artist: .author, .artist, .credit
+    description: .description, .caption, p
+    link: a
+  pagination:
+    next: a.next, .next, a[rel='next'], .pagination-next
+    max_pages: 50
