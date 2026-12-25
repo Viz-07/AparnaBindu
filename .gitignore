@@ -42,3 +42,29 @@ desktop.ini
 *.swp
 *.swo
 *~
+
+# LaTeX build artefacts
+*.aux
+*.out
+*.spl
+*.synctex.gz
+*.toc
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Corpus collector: images, logs, checkpoints and large regenerable tables stay local
+heritage_corpus_collector/data/
+heritage_corpus_collector/logs/
+heritage_corpus_collector/reports/checkpoints/
+heritage_corpus_collector/metadata/master_metadata.csv
+heritage_corpus_collector/metadata/sightings.csv
+
+# Built manuscript binaries for venue drafts (regenerate from main.tex); the JOCH record is kept
+paper/submissions/paa/*.pdf
+paper/submissions/paa/*.docx
+paper/submissions/prl/*.pdf
+paper/submissions/prl/*.docx
+paper/submissions/sivp/*.pdf
+paper/submissions/sivp/*.docx
+paper/submissions/joch/latex_source.zip
